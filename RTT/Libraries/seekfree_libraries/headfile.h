@@ -70,7 +70,7 @@
 
 //------RTThreadÍ·ÎÄ¼ş
 #include "rtthread.h"
-
-
+#include <sfud.h>
+#include "sfud_port.h"
 #endif
 

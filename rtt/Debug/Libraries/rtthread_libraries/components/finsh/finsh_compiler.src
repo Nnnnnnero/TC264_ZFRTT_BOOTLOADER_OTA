@@ -1,0 +1,6090 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f cc29760a --dep-file=finsh_compiler.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc26xb -D__CPU_TC26XB__ --core=tc1.6.x --fp-model=+float -D__CPU__=tc26xb -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\CODE -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\FAL -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\FAL\\\\inc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Configurations -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Platform -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Sfr -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B\\\\_Reg -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If\\\\Ccu6If -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\StdIf -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Bsp -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Comm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\General -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Math -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Time -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Asc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Lin -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Spi -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Icu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmBc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmHl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TPwm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TimerWithTrigger -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Cam -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\CStart -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Irq -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Trap -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Dma -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Dsadc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Rdc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Dts -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Eray -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Phy_Pef7071 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Crc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Fft -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\IncrEnc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Pwm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\PwmHl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim\\\\In -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Pwm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\PwmHl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Trig -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Hssl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\I2c -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Driver -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Msc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Can -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Io -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Psi5 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Psi5s -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiMaster -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiSlave -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Sent -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Adc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Impl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\DataHandling -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\InternalMux -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_PinMap -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\bsp -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\components -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\components\\\\finsh -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include\\\\libc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\libcpu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_libraries\\\\board -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_libraries\\\\common -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_peripheral -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\sfud -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\sfud\\\\inc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\USER -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o Libraries/rtthread_libraries/components/finsh/finsh_compiler.src ../Libraries/rtthread_libraries/components/finsh/finsh_compiler.c"
+	.compiler_name		"ctc"
+	;source	'../Libraries/rtthread_libraries/components/finsh/finsh_compiler.c'
+
+	
+$TC16X
+	
+	.sdecl	'.text.finsh_compiler.finsh_compile',code,cluster('finsh_compile')
+	.sect	'.text.finsh_compiler.finsh_compile'
+	.align	2
+	
+; Function finsh_compile
+.L518:
+finsh_compile:	.type	func
+	mov.aa	a12,a4
+.L580:
+	jz.a	a12,.L2
+.L643:
+	ld.w	d15,[a12]16
+.L644:
+	jeq	d15,#0,.L3
+.L645:
+	ld.a	a4,[a12]16
+.L579:
+	call	finsh_compile
+.L3:
+	ld.bu	d0,[a12]
+.L646:
+	mov	d15,#27
+	jlt	d15,d0,.L4
+	mov	d15,#1
+	jlt	d0,d15,.L4
+	sub	d15,d0,d15
+	movh.a	a2,#@his(.1.jmp)
+	lea	a2,[a2]@los(.1.jmp)
+	addsc.a	a2,a2,d15,#2
+	ld.a	a2,[a2]
+	ji	a2
+.L4:
+	j	.L5
+.L581:
+	
+	.sdecl	'.rodata.finsh_compiler..1.jmp',data,rom
+	.sect	'.rodata.finsh_compiler..1.jmp'
+	.align	4
+.1.jmp:	.type	object
+	.word	.L6
+	.word	.L7
+	.word	.L8
+	.word	.L9
+	.word	.L10
+	.word	.L11
+	.word	.L12
+	.word	.L13
+	.word	.L14
+	.word	.L15
+	.word	.L16
+	.word	.L17
+	.word	.L18
+	.word	.L19
+	.word	.L20
+	.word	.L21
+	.word	.L22
+	.word	.L23
+	.word	.L24
+	.word	.L5
+	.word	.L25
+	.word	.L26
+	.word	.L27
+	.word	.L28
+	.word	.L29
+	.word	.L30
+	.word	.L31
+	
+	.sect	'.text.finsh_compiler.finsh_compile'
+.L6:
+	ld.bu	d15,[a12]2
+.L647:
+	jz.t	d15:2,.L32
+.L33:
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	mov	d15,#36
+	st.b	[a2],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L34:
+.L35:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a2,[a15]
+	ld.a	a15,[a12]8
+	ld.w	d15,[a15]8
+	and	d15,#255
+	st.b	[a2],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a2,[a15]
+	ld.a	a15,[a12]8
+	ld.w	d15,[a15]8
+	extr.u	d15,d15,#8,#8
+	st.b	[a2]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a2,[a15]
+	ld.a	a15,[a12]8
+	ld.w	d15,[a15]8
+	extr.u	d15,d15,#16,#8
+	st.b	[a2]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a2,[a15]
+	ld.a	a15,[a12]8
+	ld.w	d15,[a15]8
+	sh	d15,d15,#-24
+	st.b	[a2]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+	j	.L36
+.L32:
+	ld.bu	d15,[a12]2
+.L648:
+	jz.t	d15:1,.L37
+.L554:
+	ld.a	a5,[a12]8
+.L583:
+	jz.a	a5,.L38
+.L649:
+	ld.bu	d15,[a5]8
+.L650:
+	mov	d0,#14
+	jlt	d0,d15,.L39
+	mov	d0,#3
+	jlt	d15,d0,.L39
+	sub	d0,d15,d0
+	movh.a	a2,#@his(.2.jmp)
+	lea	a2,[a2]@los(.2.jmp)
+	addsc.a	a2,a2,d0,#2
+	ld.a	a2,[a2]
+	ji	a2
+.L39:
+	j	.L40
+.L582:
+	
+	.sdecl	'.rodata.finsh_compiler..2.jmp',data,rom
+	.sect	'.rodata.finsh_compiler..2.jmp'
+	.align	4
+.2.jmp:	.type	object
+	.word	.L41
+	.word	.L42
+	.word	.L43
+	.word	.L44
+	.word	.L45
+	.word	.L46
+	.word	.L47
+	.word	.L48
+	.word	.L49
+	.word	.L50
+	.word	.L51
+	.word	.L52
+	
+	.sect	'.text.finsh_compiler.finsh_compile'
+.L41:
+.L42:
+	ld.bu	d15,[a12]2
+.L651:
+	jz.t	d15:3,.L53
+.L54:
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	mov	d15,#36
+	st.b	[a2],d15
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	movh.a	a4,#@his(finsh_compile_pc)
+	lea	a4,[a4]@los(finsh_compile_pc)
+	ld.a	a4,[a4]
+	add.a	a4,#1
+	st.a	[a2],a4
+	j	.L55
+.L53:
+.L56:
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	mov	d15,#37
+	st.b	[a2],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L55:
+.L57:
+.L58:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a5]12
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a5]12
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a5]12
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a5]12
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L652:
+	j	.L59
+.L44:
+.L45:
+	ld.bu	d15,[a12]2
+.L653:
+	jz.t	d15:3,.L60
+.L61:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L62
+.L60:
+.L63:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#38
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L62:
+.L64:
+.L65:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a5]12
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a5]12
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a5]12
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a5]12
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L654:
+	j	.L66
+.L47:
+.L48:
+.L50:
+.L51:
+.L43:
+.L46:
+.L49:
+.L52:
+	ld.bu	d15,[a12]2
+.L655:
+	jz.t	d15:3,.L67
+.L68:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L69
+.L67:
+.L70:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#39
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L69:
+.L71:
+.L72:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a5]12
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a5]12
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a5]12
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a5]12
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L656:
+	j	.L73
+.L40:
+.L73:
+.L66:
+.L59:
+.L38:
+	j	.L74
+.L37:
+	ld.a	a4,[a12]8
+.L585:
+	jz.a	a4,.L75
+.L657:
+	ld.bu	d0,[a4]17
+.L658:
+	mov	d15,#14
+	jlt	d15,d0,.L76
+	mov	d15,#3
+	jlt	d0,d15,.L76
+	sub	d15,d0,d15
+	movh.a	a15,#@his(.3.jmp)
+	lea	a15,[a15]@los(.3.jmp)
+	addsc.a	a15,a15,d15,#2
+	ld.a	a15,[a15]
+	ji	a15
+.L76:
+	j	.L77
+.L584:
+	
+	.sdecl	'.rodata.finsh_compiler..3.jmp',data,rom
+	.sect	'.rodata.finsh_compiler..3.jmp'
+	.align	4
+.3.jmp:	.type	object
+	.word	.L78
+	.word	.L79
+	.word	.L80
+	.word	.L81
+	.word	.L82
+	.word	.L83
+	.word	.L84
+	.word	.L85
+	.word	.L86
+	.word	.L87
+	.word	.L88
+	.word	.L89
+	
+	.sect	'.text.finsh_compiler.finsh_compile'
+.L78:
+.L79:
+	ld.bu	d15,[a12]2
+.L659:
+	jz.t	d15:3,.L90
+.L91:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L92
+.L90:
+.L93:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#37
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L92:
+.L94:
+.L95:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L660:
+	j	.L96
+.L81:
+.L82:
+	ld.bu	d15,[a12]2
+.L661:
+	jz.t	d15:3,.L97
+.L98:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L99
+.L97:
+.L100:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#38
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L99:
+.L101:
+.L102:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L662:
+	j	.L103
+.L84:
+.L85:
+.L87:
+.L88:
+.L80:
+.L83:
+.L86:
+.L89:
+	ld.bu	d15,[a12]2
+.L663:
+	jz.t	d15:3,.L104
+.L105:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L106
+.L104:
+.L107:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#39
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L106:
+.L108:
+.L109:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L664:
+	j	.L110
+.L77:
+.L110:
+.L103:
+.L96:
+.L75:
+.L74:
+.L36:
+	j	.L111
+.L7:
+.L112:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#34
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L113:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.b	d15,[a12]4
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L665:
+	j	.L114
+.L8:
+.L9:
+.L115:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L116:
+.L117:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a12]4
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a12]4
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a12]4
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a12]4
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L666:
+	j	.L118
+.L11:
+.L10:
+.L119:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L120:
+.L121:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a12]4
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a12]4
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a12]4
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	ld.w	d15,[a12]4
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L667:
+	j	.L122
+.L12:
+	ld.bu	d15,[a12]1
+.L668:
+	jne	d15,#1,.L123
+.L124:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L125
+.L123:
+	ld.bu	d15,[a12]1
+.L669:
+	jne	d15,#2,.L126
+.L127:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#2
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L128
+.L126:
+	ld.bu	d15,[a12]1
+.L670:
+	jne	d15,#3,.L129
+.L130:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#3
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L129:
+.L128:
+.L125:
+	j	.L131
+.L13:
+	ld.bu	d15,[a12]1
+.L671:
+	jne	d15,#1,.L132
+.L133:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#4
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L134
+.L132:
+	ld.bu	d15,[a12]1
+.L672:
+	jne	d15,#2,.L135
+.L136:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#5
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L137
+.L135:
+	ld.bu	d15,[a12]1
+.L673:
+	jne	d15,#3,.L138
+.L139:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#6
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L138:
+.L137:
+.L134:
+	j	.L140
+.L14:
+	ld.bu	d15,[a12]1
+.L674:
+	jne	d15,#1,.L141
+.L142:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#13
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L143
+.L141:
+	ld.bu	d15,[a12]1
+.L675:
+	jne	d15,#2,.L144
+.L145:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#14
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L146
+.L144:
+	ld.bu	d15,[a12]1
+.L676:
+	jne	d15,#3,.L147
+.L148:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#15
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L147:
+.L146:
+.L143:
+	j	.L149
+.L15:
+	ld.bu	d15,[a12]1
+.L677:
+	jne	d15,#1,.L150
+.L151:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#7
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L152
+.L150:
+	ld.bu	d15,[a12]1
+.L678:
+	jne	d15,#2,.L153
+.L154:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#8
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L155
+.L153:
+	ld.bu	d15,[a12]1
+.L679:
+	jne	d15,#3,.L156
+.L157:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#9
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L156:
+.L155:
+.L152:
+	j	.L158
+.L16:
+	ld.bu	d15,[a12]1
+.L680:
+	jne	d15,#1,.L159
+.L160:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#10
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L161
+.L159:
+	ld.bu	d15,[a12]1
+.L681:
+	jne	d15,#2,.L162
+.L163:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#11
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L164
+.L162:
+	ld.bu	d15,[a12]1
+.L682:
+	jne	d15,#3,.L165
+.L166:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#12
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L165:
+.L164:
+.L161:
+	j	.L167
+.L17:
+	ld.bu	d15,[a12]1
+.L683:
+	jne	d15,#1,.L168
+.L169:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#16
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L170
+.L168:
+	ld.bu	d15,[a12]1
+.L684:
+	jne	d15,#2,.L171
+.L172:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#17
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L173
+.L171:
+	ld.bu	d15,[a12]1
+.L685:
+	jne	d15,#3,.L174
+.L175:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#18
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L174:
+.L173:
+.L170:
+	j	.L176
+.L18:
+	ld.bu	d15,[a12]1
+.L686:
+	jne	d15,#1,.L177
+.L178:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#19
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L179
+.L177:
+	ld.bu	d15,[a12]1
+.L687:
+	jne	d15,#2,.L180
+.L181:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#20
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L182
+.L180:
+	ld.bu	d15,[a12]1
+.L688:
+	jne	d15,#3,.L183
+.L184:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#21
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L183:
+.L182:
+.L179:
+	j	.L185
+.L19:
+	ld.bu	d15,[a12]1
+.L689:
+	jne	d15,#1,.L186
+.L187:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#22
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L188
+.L186:
+	ld.bu	d15,[a12]1
+.L690:
+	jne	d15,#2,.L189
+.L190:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#23
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L191
+.L189:
+	ld.bu	d15,[a12]1
+.L691:
+	jne	d15,#3,.L192
+.L193:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#24
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L192:
+.L191:
+.L188:
+	j	.L194
+.L20:
+	ld.bu	d15,[a12]1
+.L692:
+	jne	d15,#1,.L195
+.L196:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#25
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L197
+.L195:
+	ld.bu	d15,[a12]1
+.L693:
+	jne	d15,#2,.L198
+.L199:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#26
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L200
+.L198:
+	ld.bu	d15,[a12]1
+.L694:
+	jne	d15,#3,.L201
+.L202:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#27
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L201:
+.L200:
+.L197:
+	j	.L203
+.L21:
+	ld.bu	d15,[a12]1
+.L695:
+	jne	d15,#1,.L204
+.L205:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#28
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L206
+.L204:
+	ld.bu	d15,[a12]1
+.L696:
+	jne	d15,#2,.L207
+.L208:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#29
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L209
+.L207:
+	ld.bu	d15,[a12]1
+.L697:
+	jne	d15,#3,.L210
+.L211:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#30
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L210:
+.L209:
+.L206:
+	j	.L212
+.L22:
+	ld.bu	d15,[a12]1
+.L698:
+	jne	d15,#1,.L213
+.L214:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#31
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L215
+.L213:
+	ld.bu	d15,[a12]1
+.L699:
+	jne	d15,#2,.L216
+.L217:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#32
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+	j	.L218
+.L216:
+	ld.bu	d15,[a12]1
+.L700:
+	jne	d15,#3,.L219
+.L220:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#33
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L219:
+.L218:
+.L215:
+	j	.L221
+.L23:
+	mov	d0,#0
+.L586:
+	ld.w	d15,[a12]16
+.L701:
+	jeq	d15,#0,.L222
+.L702:
+	ld.a	a15,[a12]16
+	ld.a	a15,[a15]12
+.L587:
+	j	.L223
+.L224:
+	add	d0,#1
+.L703:
+	ld.a	a15,[a15]12
+.L223:
+	jnz.a	a15,.L224
+.L225:
+	movh.a	a15,#@his(finsh_compile_pc)
+.L588:
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#44
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L226:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	st.b	[a15],d0
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L222:
+	j	.L227
+.L24:
+	ld.w	d15,[a12]16
+	jeq	d15,#0,.L228
+.L704:
+	ld.a	a15,[a12]16
+.L705:
+	ld.bu	d15,[a15]
+.L706:
+	jne	d15,#1,.L229
+.L707:
+	ld.a	a15,[a12]16
+.L708:
+	ld.bu	d15,[a15]1
+.L709:
+	mov	d0,#1
+	jeq	d15,d0,.L230
+.L710:
+	mov	d0,#2
+	jeq	d15,d0,.L231
+.L711:
+	mov	d0,#3
+	jeq	d15,d0,.L232
+	j	.L233
+.L230:
+.L234:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#40
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L235:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#45
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L712:
+	j	.L236
+.L231:
+.L237:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#41
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L238:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#46
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L713:
+	j	.L239
+.L232:
+.L240:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#42
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L241:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#47
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L714:
+	j	.L242
+.L233:
+	mov	d4,#3
+	call	finsh_error_set
+.L242:
+.L239:
+.L236:
+	j	.L243
+.L229:
+.L228:
+	ld.a	a15,[a12]16
+.L715:
+	ld.bu	d0,[a15]
+.L716:
+	mov	d15,#25
+.L717:
+	jne	d15,d0,.L244
+.L718:
+	ld.a	a15,[a12]16
+.L719:
+	ld.bu	d15,[a15]1
+.L720:
+	and	d15,#15
+.L721:
+	mov	d0,#1
+	jeq	d15,d0,.L245
+.L722:
+	mov	d0,#2
+	jeq	d15,d0,.L246
+.L723:
+	mov	d0,#3
+	jeq	d15,d0,.L247
+	j	.L248
+.L245:
+.L249:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#40
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L250:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#45
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L724:
+	j	.L251
+.L246:
+.L252:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#41
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L253:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#46
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L725:
+	j	.L254
+.L247:
+.L255:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#42
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L256:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#47
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L726:
+	j	.L257
+.L248:
+	mov	d4,#3
+	call	finsh_error_set
+.L257:
+.L254:
+.L251:
+.L244:
+.L243:
+	j	.L258
+.L25:
+	ld.w	d15,[a12]16
+	jeq	d15,#0,.L259
+.L727:
+	ld.a	a15,[a12]16
+.L728:
+	ld.bu	d15,[a15]
+.L729:
+	jne	d15,#1,.L260
+.L561:
+	ld.a	a15,[a12]16
+.L730:
+	ld.a	a4,[a15]8
+.L589:
+	ld.bu	d15,[a12]1
+.L731:
+	mov	d0,#1
+	jeq	d15,d0,.L261
+.L732:
+	mov	d0,#2
+	jeq	d15,d0,.L262
+.L733:
+	mov	d0,#3
+	jeq	d15,d0,.L263
+	j	.L264
+.L261:
+.L265:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#37
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L266:
+.L267:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L268:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#34
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L269:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L270:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L271:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#40
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L272:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#47
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L734:
+	j	.L273
+.L262:
+.L274:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#38
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L275:
+.L276:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L277:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#35
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L278:
+.L279:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#2
+	st.a	[a15],a2
+.L280:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#2
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L281:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#41
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L282:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#47
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L735:
+	j	.L283
+.L263:
+.L284:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#39
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L285:
+.L286:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L287:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L288:
+.L289:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L290:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#3
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L291:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#42
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L292:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#47
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L736:
+	j	.L293
+.L264:
+.L293:
+.L283:
+.L273:
+.L260:
+.L259:
+	j	.L294
+.L26:
+	ld.w	d15,[a12]16
+	jeq	d15,#0,.L295
+.L737:
+	ld.a	a15,[a12]16
+.L738:
+	ld.bu	d15,[a15]
+.L739:
+	jne	d15,#1,.L296
+.L563:
+	ld.a	a15,[a12]16
+.L740:
+	ld.a	a4,[a15]8
+.L590:
+	ld.bu	d15,[a12]1
+.L741:
+	mov	d0,#1
+	jeq	d15,d0,.L297
+.L742:
+	mov	d0,#2
+	jeq	d15,d0,.L298
+.L743:
+	mov	d0,#3
+	jeq	d15,d0,.L299
+	j	.L300
+.L297:
+.L301:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#37
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L302:
+.L303:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L304:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#34
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L305:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L306:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#4
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L307:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#40
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L308:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#47
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L744:
+	j	.L309
+.L298:
+.L310:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#38
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L311:
+.L312:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L313:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#35
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L314:
+.L315:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#2
+	st.a	[a15],a2
+.L316:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#5
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L317:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#41
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L318:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#47
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L745:
+	j	.L319
+.L299:
+.L320:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#39
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L321:
+.L322:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L323:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L324:
+.L325:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L326:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#6
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L327:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#42
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L328:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#47
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L746:
+	j	.L329
+.L300:
+.L329:
+.L319:
+.L309:
+.L296:
+.L295:
+	j	.L330
+.L27:
+	ld.w	d15,[a12]16
+	jeq	d15,#0,.L331
+.L747:
+	ld.a	a15,[a12]16
+.L748:
+	ld.bu	d15,[a15]
+.L749:
+	jne	d15,#1,.L332
+.L565:
+	ld.a	a15,[a12]16
+.L750:
+	ld.a	a4,[a15]8
+.L591:
+	ld.bu	d15,[a12]1
+.L751:
+	mov	d0,#1
+	jeq	d15,d0,.L333
+.L752:
+	mov	d0,#2
+	jeq	d15,d0,.L334
+.L753:
+	mov	d0,#3
+	jeq	d15,d0,.L335
+	j	.L336
+.L333:
+.L337:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L338:
+.L339:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L340:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#37
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L341:
+.L342:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L343:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#34
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L344:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L345:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L346:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#40
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L347:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#43
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L754:
+	j	.L348
+.L334:
+.L349:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L350:
+.L351:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L352:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#38
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L353:
+.L354:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L355:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#35
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L356:
+.L357:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#2
+	st.a	[a15],a2
+.L358:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#2
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L359:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#41
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L360:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#43
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L755:
+	j	.L361
+.L335:
+.L362:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L363:
+.L364:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L365:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#39
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L366:
+.L367:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L368:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L369:
+.L370:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L371:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#3
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L372:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#42
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L373:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#43
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L756:
+	j	.L374
+.L336:
+.L374:
+.L361:
+.L348:
+.L332:
+.L331:
+	j	.L375
+.L28:
+	ld.w	d15,[a12]16
+	jeq	d15,#0,.L376
+.L757:
+	ld.a	a15,[a12]16
+.L758:
+	ld.bu	d15,[a15]
+.L759:
+	jne	d15,#1,.L377
+.L567:
+	ld.a	a15,[a12]16
+.L760:
+	ld.a	a4,[a15]8
+.L592:
+	ld.bu	d15,[a12]1
+.L761:
+	mov	d0,#1
+	jeq	d15,d0,.L378
+.L762:
+	mov	d0,#2
+	jeq	d15,d0,.L379
+.L763:
+	mov	d0,#3
+	jeq	d15,d0,.L380
+	j	.L381
+.L378:
+.L382:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L383:
+.L384:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L385:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#37
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L386:
+.L387:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L388:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#34
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L389:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L390:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#4
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L391:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#40
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L392:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#43
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L764:
+	j	.L393
+.L379:
+.L394:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L395:
+.L396:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L397:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#38
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L398:
+.L399:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L400:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#35
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L401:
+.L402:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#2
+	st.a	[a15],a2
+.L403:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#5
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L404:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#41
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L405:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#43
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L765:
+	j	.L406
+.L380:
+.L407:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L408:
+.L409:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L410:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#39
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L411:
+.L412:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	and	d15,#255
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#8,#8
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	extr.u	d15,d15,#16,#8
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	lea	a2,[a4]20
+	mov.d	d15,a2
+	sh	d15,d15,#-24
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L413:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#36
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L414:
+.L415:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#1
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L416:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#6
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L417:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#42
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L418:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#43
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L766:
+	j	.L419
+.L381:
+.L419:
+.L406:
+.L393:
+.L377:
+.L376:
+	j	.L420
+.L31:
+.L421:
+.L422:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]1,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]2,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#0
+	st.b	[a15]3,d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#4
+	st.a	[a15],a2
+.L767:
+	j	.L423
+.L29:
+	ld.bu	d15,[a12]2
+.L768:
+	jz.t	d15:3,.L424
+.L769:
+	j	.L425
+.L424:
+	ld.bu	d15,[a12]1
+.L770:
+	mov	d0,#1
+	jeq	d15,d0,.L426
+.L771:
+	mov	d0,#2
+	jeq	d15,d0,.L427
+.L772:
+	mov	d0,#3
+	jeq	d15,d0,.L428
+	j	.L429
+.L426:
+.L430:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#45
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L773:
+	j	.L431
+.L427:
+.L432:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#46
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L774:
+	j	.L433
+.L428:
+.L434:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#47
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L775:
+	j	.L435
+.L429:
+	j	.L436
+.L436:
+.L435:
+.L433:
+.L431:
+.L425:
+	j	.L437
+.L30:
+	j	.L438
+.L5:
+	mov	d4,#8
+	call	finsh_error_set
+.L776:
+	j	.L439
+.L439:
+.L438:
+.L437:
+.L423:
+.L420:
+.L375:
+.L330:
+.L294:
+.L258:
+.L227:
+.L221:
+.L212:
+.L203:
+.L194:
+.L185:
+.L176:
+.L167:
+.L158:
+.L149:
+.L140:
+.L131:
+.L122:
+.L118:
+.L114:
+.L111:
+	ld.w	d15,[a12]12
+.L777:
+	jeq	d15,#0,.L440
+.L778:
+	ld.a	a4,[a12]12
+	call	finsh_compile
+.L440:
+.L2:
+	mov	d2,#0
+.L779:
+	j	.L441
+.L441:
+	ret
+.L552:
+	
+__finsh_compile_function_end:
+	.size	finsh_compile,__finsh_compile_function_end-finsh_compile
+.L536:
+	; End of function
+	
+	.sdecl	'.text.finsh_compiler.finsh_type_check',code,cluster('finsh_type_check')
+	.sect	'.text.finsh_compiler.finsh_type_check'
+	.align	2
+	
+; Function finsh_type_check
+.L520:
+finsh_type_check:	.type	func
+	mov.aa	a15,a4
+.L595:
+	mov	d8,d4
+.L597:
+	jz.a	a15,.L442
+.L784:
+	ld.bu	d0,[a15]
+.L785:
+	mov	d15,#19
+.L786:
+	jeq	d15,d0,.L443
+.L787:
+	ld.bu	d0,[a15]
+.L788:
+	mov	d15,#21
+.L789:
+	jeq	d15,d0,.L444
+.L790:
+	ld.bu	d0,[a15]
+.L791:
+	mov	d15,#22
+.L792:
+	jeq	d15,d0,.L445
+.L793:
+	ld.bu	d0,[a15]
+.L794:
+	mov	d15,#26
+.L795:
+	jne	d15,d0,.L446
+.L445:
+.L444:
+.L443:
+	ld.a	a4,[a15]16
+.L594:
+	mov	d4,#8
+.L593:
+	call	finsh_type_check
+.L796:
+	j	.L447
+.L446:
+	ld.bu	d0,[a15]
+.L797:
+	mov	d15,#25
+.L798:
+	jne	d15,d0,.L448
+.L799:
+	jeq	d8,#0,.L449
+.L800:
+	ld.a	a4,[a15]16
+.L599:
+	mov	d4,#0
+.L598:
+	call	finsh_type_check
+.L801:
+	j	.L450
+.L449:
+.L448:
+	ld.a	a4,[a15]16
+.L600:
+	mov	d4,d8
+	call	finsh_type_check
+.L450:
+.L447:
+	ld.a	a4,[a15]12
+.L802:
+	mov	d4,#0
+	call	finsh_type_check
+.L803:
+	ld.bu	d15,[a15]2
+.L804:
+	jeq	d15,#4,.L451
+.L805:
+	ld.bu	d15,[a15]2
+.L806:
+	or	d15,d8
+	st.b	[a15]2,d15
+.L451:
+	ld.w	d15,[a15]16
+.L807:
+	jeq	d15,#0,.L452
+.L808:
+	ld.a	a2,[a15]16
+.L809:
+	ld.bu	d15,[a2]1
+.L810:
+	st.b	[a15]1,d15
+.L811:
+	mov	d2,#0
+.L812:
+	j	.L453
+.L452:
+	ld.bu	d15,[a15]
+.L813:
+	jne	d15,#1,.L454
+.L814:
+	ld.bu	d15,[a15]2
+.L815:
+	jz.t	d15:0,.L455
+.L573:
+	ld.a	a2,[a15]8
+.L601:
+	jz.a	a2,.L456
+.L816:
+	ld.bu	d0,[a2]17
+.L817:
+	mov	d15,#14
+	jlt	d15,d0,.L457
+	mov	d15,#1
+	jlt	d0,d15,.L457
+	sub	d15,d0,d15
+	movh.a	a2,#@his(.4.jmp)
+.L602:
+	lea	a2,[a2]@los(.4.jmp)
+	addsc.a	a2,a2,d15,#2
+	ld.a	a2,[a2]
+	ji	a2
+.L457:
+	j	.L458
+.L596:
+	
+	.sdecl	'.rodata.finsh_compiler..4.jmp',data,rom
+	.sect	'.rodata.finsh_compiler..4.jmp'
+	.align	4
+.4.jmp:	.type	object
+	.word	.L459
+	.word	.L460
+	.word	.L461
+	.word	.L462
+	.word	.L463
+	.word	.L464
+	.word	.L465
+	.word	.L466
+	.word	.L467
+	.word	.L468
+	.word	.L469
+	.word	.L470
+	.word	.L471
+	.word	.L472
+	
+	.sect	'.text.finsh_compiler.finsh_type_check'
+.L459:
+	mov	d15,#0
+.L818:
+	st.b	[a15]1,d15
+.L819:
+	j	.L473
+.L461:
+.L462:
+	mov	d15,#1
+.L820:
+	st.b	[a15]1,d15
+.L821:
+	j	.L474
+.L464:
+.L465:
+	mov	d15,#2
+.L822:
+	st.b	[a15]1,d15
+.L823:
+	j	.L475
+.L467:
+.L468:
+.L470:
+.L471:
+	mov	d15,#3
+.L824:
+	st.b	[a15]1,d15
+.L825:
+	j	.L476
+.L463:
+.L460:
+.L466:
+.L469:
+.L472:
+	mov	d15,#3
+.L826:
+	st.b	[a15]1,d15
+.L827:
+	j	.L477
+.L458:
+	mov	d4,#3
+	call	finsh_error_set
+.L604:
+	j	.L478
+.L478:
+.L477:
+.L476:
+.L475:
+.L474:
+.L473:
+.L456:
+	j	.L479
+.L455:
+	ld.bu	d15,[a15]2
+.L828:
+	jz.t	d15:1,.L480
+.L575:
+	ld.a	a2,[a15]8
+.L605:
+	jz.a	a2,.L481
+.L829:
+	ld.bu	d15,[a2]8
+.L830:
+	mov	d0,#14
+	jlt	d0,d15,.L482
+	mov	d0,#1
+	jlt	d15,d0,.L482
+	sub	d0,d15,d0
+	movh.a	a2,#@his(.5.jmp)
+.L606:
+	lea	a2,[a2]@los(.5.jmp)
+	addsc.a	a2,a2,d0,#2
+	ld.a	a2,[a2]
+	ji	a2
+.L482:
+	j	.L483
+.L603:
+	
+	.sdecl	'.rodata.finsh_compiler..5.jmp',data,rom
+	.sect	'.rodata.finsh_compiler..5.jmp'
+	.align	4
+.5.jmp:	.type	object
+	.word	.L484
+	.word	.L485
+	.word	.L486
+	.word	.L487
+	.word	.L488
+	.word	.L489
+	.word	.L490
+	.word	.L491
+	.word	.L492
+	.word	.L493
+	.word	.L494
+	.word	.L495
+	.word	.L496
+	.word	.L497
+	
+	.sect	'.text.finsh_compiler.finsh_type_check'
+.L484:
+	mov	d15,#0
+.L831:
+	st.b	[a15]1,d15
+.L832:
+	j	.L498
+.L486:
+.L487:
+	mov	d15,#1
+.L833:
+	st.b	[a15]1,d15
+.L834:
+	j	.L499
+.L489:
+.L490:
+	mov	d15,#2
+.L835:
+	st.b	[a15]1,d15
+.L836:
+	j	.L500
+.L492:
+.L493:
+.L495:
+.L496:
+	mov	d15,#3
+.L837:
+	st.b	[a15]1,d15
+.L838:
+	j	.L501
+.L488:
+.L485:
+.L491:
+.L494:
+.L497:
+	mov	d15,#3
+.L839:
+	st.b	[a15]1,d15
+.L840:
+	j	.L502
+.L483:
+	mov	d4,#3
+	call	finsh_error_set
+.L607:
+	j	.L503
+.L503:
+.L502:
+.L501:
+.L500:
+.L499:
+.L498:
+.L481:
+.L480:
+.L479:
+	j	.L504
+.L454:
+	ld.bu	d15,[a15]
+.L841:
+	jne	d15,#2,.L505
+.L842:
+	mov	d15,#1
+.L843:
+	st.b	[a15]1,d15
+.L844:
+	j	.L506
+.L505:
+	ld.bu	d15,[a15]
+.L845:
+	jeq	d15,#3,.L507
+.L846:
+	ld.bu	d15,[a15]
+.L847:
+	jeq	d15,#4,.L508
+.L848:
+	ld.bu	d15,[a15]
+.L849:
+	jeq	d15,#5,.L509
+.L850:
+	ld.bu	d15,[a15]
+.L851:
+	jne	d15,#6,.L510
+.L509:
+.L508:
+.L507:
+	mov	d15,#3
+.L852:
+	st.b	[a15]1,d15
+.L510:
+.L506:
+.L504:
+.L442:
+	mov	d2,#0
+.L853:
+	j	.L511
+.L511:
+.L453:
+	ret
+.L569:
+	
+__finsh_type_check_function_end:
+	.size	finsh_type_check,__finsh_type_check_function_end-finsh_type_check
+.L541:
+	; End of function
+	
+	.sdecl	'.text.finsh_compiler.finsh_compiler_run',code,cluster('finsh_compiler_run')
+	.sect	'.text.finsh_compiler.finsh_compiler_run'
+	.align	2
+	
+	.global	finsh_compiler_run
+; Function finsh_compiler_run
+.L522:
+finsh_compiler_run:	.type	func
+	mov.aa	a12,a4
+.L609:
+	mov	d4,#0
+	mov.aa	a4,a12
+	call	finsh_type_check
+.L608:
+	movh.a	a4,#@his(text_segment)
+	lea	a4,[a4]@los(text_segment)
+.L622:
+	mov	d4,#0
+.L623:
+	mov	d5,#128
+	call	memset
+.L624:
+	movh.a	a4,#@his(finsh_vm_stack)
+	lea	a4,[a4]@los(finsh_vm_stack)
+.L625:
+	mov	d4,#0
+.L626:
+	mov	d5,#256
+	call	memset
+.L627:
+	movh.a	a2,#@his(finsh_compile_sp)
+	lea	a2,[a2]@los(finsh_compile_sp)
+.L628:
+	movh.a	a4,#@his(finsh_vm_stack)
+	lea	a4,[a4]@los(finsh_vm_stack)
+.L629:
+	st.a	[a2],a4
+.L630:
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+.L631:
+	movh.a	a15,#@his(text_segment)
+	lea	a15,[a15]@los(text_segment)
+.L632:
+	st.a	[a2],a15
+.L633:
+	j	.L512
+.L513:
+	mov.aa	a4,a12
+.L610:
+	ld.a	a12,[a12]12
+.L634:
+	mov.a	a15,#0
+.L635:
+	st.a	[a4]12,a15
+.L636:
+	call	finsh_compile
+.L611:
+	jz.a	a12,.L514
+.L515:
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	ld.a	a15,[a15]
+	mov	d15,#43
+	st.b	[a15],d15
+	movh.a	a15,#@his(finsh_compile_pc)
+	lea	a15,[a15]@los(finsh_compile_pc)
+	movh.a	a2,#@his(finsh_compile_pc)
+	lea	a2,[a2]@los(finsh_compile_pc)
+	ld.a	a2,[a2]
+	add.a	a2,#1
+	st.a	[a15],a2
+.L514:
+.L512:
+	jnz.a	a12,.L513
+.L637:
+	mov	d2,#0
+.L638:
+	j	.L516
+.L516:
+	ret
+.L547:
+	
+__finsh_compiler_run_function_end:
+	.size	finsh_compiler_run,__finsh_compiler_run_function_end-finsh_compiler_run
+.L531:
+	; End of function
+	
+	.sdecl	'.bss.finsh_compiler.finsh_compile_sp',data,cluster('finsh_compile_sp')
+	.sect	'.bss.finsh_compiler.finsh_compile_sp'
+	.global	finsh_compile_sp
+	.align	4
+finsh_compile_sp:	.type	object
+	.size	finsh_compile_sp,4
+	.space	4
+	.sdecl	'.bss.finsh_compiler.finsh_compile_pc',data,cluster('finsh_compile_pc')
+	.sect	'.bss.finsh_compiler.finsh_compile_pc'
+	.global	finsh_compile_pc
+	.align	4
+finsh_compile_pc:	.type	object
+	.size	finsh_compile_pc,4
+	.space	4
+	.calls	'finsh_compile','finsh_compile'
+	.calls	'finsh_compile','finsh_error_set'
+	.calls	'finsh_type_check','finsh_type_check'
+	.calls	'finsh_type_check','finsh_error_set'
+	.calls	'finsh_compiler_run','finsh_type_check'
+	.calls	'finsh_compiler_run','memset'
+	.calls	'finsh_compiler_run','finsh_compile'
+	.calls	'finsh_compile','',0
+	.calls	'finsh_type_check','',0
+	.extern	memset
+	.extern	finsh_error_set
+	.extern	finsh_vm_stack
+	.extern	text_segment
+	.calls	'finsh_compiler_run','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L524:
+	.word	1765
+	.half	3
+	.word	.L525
+	.byte	4
+.L523:
+	.byte	1
+	.byte	'../Libraries/rtthread_libraries/components/finsh/finsh_compiler.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L526
+	.byte	2
+	.byte	'void',0,3
+	.word	231
+.L546:
+	.byte	4
+	.byte	'int',0,4,5,4
+	.byte	'unsigned int',0,4,7,5
+	.byte	'memset',0,1,56,17
+	.word	237
+	.byte	1,1,1,1,6,1,56,33
+	.word	237
+	.byte	6,1,56,36
+	.word	242
+	.byte	6,1,56,41
+	.word	249
+	.byte	0
+.L571:
+	.byte	4
+	.byte	'unsigned char',0,1,8,4
+	.byte	'char',0,1,6,4
+	.byte	'short int',0,2,5,4
+	.byte	'long int',0,4,5,7,2,152,1,5,4,8
+	.byte	'char_value',0
+	.word	326
+	.byte	1,2,35,0,8
+	.byte	'short_value',0
+	.word	334
+	.byte	2,2,35,0,8
+	.byte	'int_value',0
+	.word	242
+	.byte	4,2,35,0,8
+	.byte	'long_value',0
+	.word	347
+	.byte	4,2,35,0,8
+	.byte	'ptr',0
+	.word	237
+	.byte	4,2,35,0,0,9,17
+	.word	326
+	.byte	10,16,0,7,3,26,5,4,8
+	.byte	'char_value',0
+	.word	326
+	.byte	1,2,35,0,8
+	.byte	'short_value',0
+	.word	334
+	.byte	2,2,35,0,8
+	.byte	'int_value',0
+	.word	242
+	.byte	4,2,35,0,8
+	.byte	'long_value',0
+	.word	347
+	.byte	4,2,35,0,8
+	.byte	'ptr',0
+	.word	237
+	.byte	4,2,35,0,0,11
+	.byte	'finsh_var',0,3,19,8,24,8
+	.byte	'name',0
+	.word	459
+	.byte	17,2,35,0,8
+	.byte	'type',0
+	.word	309
+	.byte	1,2,35,17,8
+	.byte	'value',0
+	.word	468
+	.byte	4,2,35,20,0
+.L557:
+	.byte	3
+	.word	567
+	.byte	12
+	.word	326
+	.byte	3
+	.word	631
+	.byte	11
+	.byte	'finsh_sysvar',0,2,91,8,16,8
+	.byte	'name',0
+	.word	636
+	.byte	4,2,35,0,8
+	.byte	'desc',0
+	.word	636
+	.byte	4,2,35,4,8
+	.byte	'type',0
+	.word	309
+	.byte	1,2,35,8,8
+	.byte	'var',0
+	.word	237
+	.byte	4,2,35,12,0
+.L555:
+	.byte	3
+	.word	641
+	.byte	13
+	.word	347
+	.byte	1,1,3
+	.word	720
+	.byte	14
+	.byte	'syscall_func',0,4,18,16
+	.word	727
+	.byte	11
+	.byte	'finsh_syscall',0,4,21,8,12,8
+	.byte	'name',0
+	.word	636
+	.byte	4,2,35,0,8
+	.byte	'desc',0
+	.word	636
+	.byte	4,2,35,4,8
+	.byte	'func',0
+	.word	732
+	.byte	4,2,35,8,0,3
+	.word	753
+	.byte	7,2,159,1,5,4,8
+	.byte	'var',0
+	.word	626
+	.byte	4,2,35,0,8
+	.byte	'sysvar',0
+	.word	715
+	.byte	4,2,35,0,8
+	.byte	'syscall',0
+	.word	815
+	.byte	4,2,35,0,0,11
+	.byte	'finsh_node',0,2,146,1,8,20,8
+	.byte	'node_type',0
+	.word	309
+	.byte	1,2,35,0,8
+	.byte	'data_type',0
+	.word	309
+	.byte	1,2,35,1,8
+	.byte	'idtype',0
+	.word	309
+	.byte	1,2,35,2,8
+	.byte	'value',0
+	.word	359
+	.byte	4,2,35,4,8
+	.byte	'id',0
+	.word	820
+	.byte	4,2,35,8,8
+	.byte	'sibling',0
+	.word	.L548-.L524
+	.byte	4,2,35,12,8
+	.byte	'child',0
+	.word	.L548-.L524
+	.byte	4,2,35,16,0
+.L548:
+	.byte	3
+	.word	873
+	.byte	3
+	.word	720
+	.byte	5
+	.byte	'finsh_error_set',0,5,20,5
+	.word	242
+	.byte	1,1,1,1,15
+	.byte	'type',0,5,20,29
+	.word	309
+	.byte	0,14
+	.byte	'__wchar_t',0,6,1,1
+	.word	334
+	.byte	14
+	.byte	'__size_t',0,6,1,1
+	.word	249
+	.byte	16,1,3
+	.word	1091
+	.byte	14
+	.byte	'__codeptr',0,6,1,1
+	.word	1093
+	.byte	14
+	.byte	'__intptr_t',0,6,1,1
+	.word	242
+	.byte	14
+	.byte	'__uintptr_t',0,6,1,1
+	.word	249
+	.byte	14
+	.byte	'rt_uint8_t',0,7,69,41
+	.word	309
+	.byte	4
+	.byte	'unsigned short int',0,2,7,14
+	.byte	'rt_uint16_t',0,7,70,41
+	.word	1174
+	.byte	14
+	.byte	'rt_uint32_t',0,7,71,41
+	.word	249
+	.byte	14
+	.byte	'rt_base_t',0,7,83,41
+	.word	347
+	.byte	4
+	.byte	'unsigned long int',0,4,7,14
+	.byte	'rt_ubase_t',0,7,84,41
+	.word	1254
+	.byte	14
+	.byte	'rt_err_t',0,7,86,41
+	.word	347
+	.byte	14
+	.byte	'rt_tick_t',0,7,88,41
+	.word	249
+	.byte	14
+	.byte	'rt_size_t',0,7,90,41
+	.word	1254
+	.byte	3
+	.word	.L612-.L524
+.L612:
+	.byte	11
+	.byte	'rt_list_node',0,7,229,2,8,8,8
+	.byte	'next',0
+	.word	1347
+	.byte	4,2,35,0,8
+	.byte	'prev',0
+	.word	1347
+	.byte	4,2,35,4,0,14
+	.byte	'rt_list_t',0,7,234,2,29
+	.word	1352
+	.byte	3
+	.word	.L613-.L524
+.L613:
+	.byte	11
+	.byte	'rt_slist_node',0,7,239,2,8,4,8
+	.byte	'next',0
+	.word	1419
+	.byte	4,2,35,0,0,14
+	.byte	'rt_slist_t',0,7,243,2,30
+	.word	1424
+	.byte	14
+	.byte	'uint8_t',0,8,242,1,41
+	.word	309
+	.byte	14
+	.byte	'uint16_t',0,8,246,1,41
+	.word	1174
+	.byte	14
+	.byte	'uint32_t',0,8,254,1,41
+	.word	249
+	.byte	14
+	.byte	'size_t',0,9,34,25
+	.word	249
+	.byte	14
+	.byte	'time_t',0,9,44,25
+	.word	1254
+	.byte	14
+	.byte	'fd_mask',0,10,39,17
+	.word	347
+	.byte	14
+	.byte	'_iob_flag_t',0,11,82,25
+	.word	1174
+	.byte	17
+	.byte	'finsh_value',0,12,17,7,4,8
+	.byte	'char_value',0
+	.word	326
+	.byte	1,2,35,0,8
+	.byte	'short_value',0
+	.word	334
+	.byte	2,2,35,0,8
+	.byte	'long_value',0
+	.word	347
+	.byte	4,2,35,0,8
+	.byte	'ptr',0
+	.word	237
+	.byte	4,2,35,0,0,9,128,2
+	.word	1598
+	.byte	10,63,0,18
+	.byte	'finsh_vm_stack',0,12,28,29
+	.word	1690
+	.byte	1,1,9,128,1
+	.word	309
+	.byte	10,127,0,18
+	.byte	'text_segment',0,12,30,29
+	.word	1725
+	.byte	1,1
+.L577:
+	.byte	3
+	.word	1598
+.L578:
+	.byte	3
+	.word	309
+	.byte	0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L525:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,59,0,3,8,0,0,3,15,0,73,19,0,0,4,36,0,3,8,11,15,62,15,0
+	.byte	0,5,46,1,3,8,58,15,59,15,57,15,73,19,54,15,39,12,63,12,60,12,0,0,6,5,0,58,15,59,15,57,15,73,19,0,0,7,23
+	.byte	1,58,15,59,15,57,15,11,15,0,0,8,13,0,3,8,73,19,11,15,56,9,0,0,9,1,1,11,15,73,19,0,0,10,33,0,47,15,0,0
+	.byte	11,19,1,3,8,58,15,59,15,57,15,11,15,0,0,12,38,0,73,19,0,0,13,21,0,73,19,54,15,39,12,0,0,14,22,0,3,8,58
+	.byte	15,59,15,57,15,73,19,0,0,15,5,0,3,8,58,15,59,15,57,15,73,19,0,0,16,21,0,54,15,0,0,17,23,1,3,8,58,15,59
+	.byte	15,57,15,11,15,0,0,18,52,0,3,8,58,15,59,15,57,15,73,19,63,12,60,12,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L526:
+	.word	.L615-.L614
+.L614:
+	.half	3
+	.word	.L617-.L616
+.L616:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'E:\\AURIX-Studio-1.10.2\\tools\\Compilers\\Tasking_1.1r8\\ctc\\include\\',0
+	.byte	'E:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\components\\\\finsh',0
+	.byte	'E:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include',0
+	.byte	0
+	.byte	'string.h',0,1,0,0
+	.byte	'finsh.h',0,2,0,0
+	.byte	'..\\Libraries\\rtthread_libraries\\components\\finsh\\finsh_var.h',0,0,0,0
+	.byte	'finsh_api.h',0,2,0,0
+	.byte	'..\\Libraries\\rtthread_libraries\\components\\finsh\\finsh_error.h',0,0,0,0
+	.byte	'../Libraries/rtthread_libraries/components/finsh/finsh_compiler.c',0,0,0,0
+	.byte	'rtdef.h',0,3,0,0
+	.byte	'stdint.h',0,1,0,0
+	.byte	'time.h',0,1,0,0
+	.byte	'E:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include\\libc\\libc_fdset.h',0
+	.byte	0,0,0
+	.byte	'stdio.h',0,1,0,0
+	.byte	'..\\Libraries\\rtthread_libraries\\components\\finsh\\finsh_vm.h',0,0,0,0,0
+.L617:
+.L615:
+	.sdecl	'.debug_info',debug,cluster('finsh_compiler_run')
+	.sect	'.debug_info'
+.L527:
+	.word	366
+	.half	3
+	.word	.L528
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/components/finsh/finsh_compiler.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L530,.L529
+	.byte	2
+	.word	.L523
+	.byte	3
+	.byte	'finsh_compiler_run',0,1,247,6,5
+	.word	.L546
+	.byte	1,1,1
+	.word	.L522,.L547,.L521
+	.byte	4
+	.byte	'node',0,1,247,6,43
+	.word	.L548,.L549
+	.byte	5
+	.word	.L522,.L547
+	.byte	6
+	.byte	'sibling',0,1,249,6,24
+	.word	.L548,.L550
+	.byte	5
+	.word	.L513,.L512
+	.byte	6
+	.byte	'current_node',0,1,138,7,28
+	.word	.L548,.L551
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('finsh_compiler_run')
+	.sect	'.debug_abbrev'
+.L528:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('finsh_compiler_run')
+	.sect	'.debug_line'
+.L529:
+	.word	.L619-.L618
+.L618:
+	.half	3
+	.word	.L621-.L620
+.L620:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/components/finsh/finsh_compiler.c',0,0,0,0,0
+.L621:
+	.byte	5,5,7,0,5,2
+	.word	.L522
+	.byte	3,246,6,1,5,28,9
+	.half	.L609-.L522
+	.byte	3,5,1,5,13,9
+	.half	.L608-.L609
+	.byte	3,3,1,5,30,9
+	.half	.L622-.L608
+	.byte	1,5,33,9
+	.half	.L623-.L622
+	.byte	1,5,13,9
+	.half	.L624-.L623
+	.byte	3,1,1,5,32,9
+	.half	.L625-.L624
+	.byte	1,5,35,9
+	.half	.L626-.L625
+	.byte	1,5,5,9
+	.half	.L627-.L626
+	.byte	3,3,1,5,25,9
+	.half	.L628-.L627
+	.byte	1,5,22,9
+	.half	.L629-.L628
+	.byte	1,5,5,9
+	.half	.L630-.L629
+	.byte	3,1,1,5,25,9
+	.half	.L631-.L630
+	.byte	1,5,22,9
+	.half	.L632-.L631
+	.byte	1,5,27,9
+	.half	.L633-.L632
+	.byte	3,4,1,5,22,9
+	.half	.L513-.L633
+	.byte	3,3,1,5,31,9
+	.half	.L610-.L513
+	.byte	3,3,1,5,33,9
+	.half	.L634-.L610
+	.byte	3,3,1,5,31,9
+	.half	.L635-.L634
+	.byte	1,5,23,9
+	.half	.L636-.L635
+	.byte	3,1,1,5,9,9
+	.half	.L611-.L636
+	.byte	3,3,1,5,30,7,9
+	.half	.L515-.L611
+	.byte	1,5,27,9
+	.half	.L512-.L515
+	.byte	3,115,1,5,12,7,9
+	.half	.L637-.L512
+	.byte	3,16,1,5,5,9
+	.half	.L638-.L637
+	.byte	1,5,1,9
+	.half	.L516-.L638
+	.byte	3,1,1,7,9
+	.half	.L531-.L516
+	.byte	0,1,1
+.L619:
+	.sdecl	'.debug_ranges',debug,cluster('finsh_compiler_run')
+	.sect	'.debug_ranges'
+.L530:
+	.word	-1,.L522,0,.L531-.L522,0,0
+	.sdecl	'.debug_info',debug,cluster('finsh_compile')
+	.sect	'.debug_info'
+.L532:
+	.word	519
+	.half	3
+	.word	.L533
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/components/finsh/finsh_compiler.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L535,.L534
+	.byte	2
+	.word	.L523
+	.byte	3
+	.byte	'finsh_compile',0,1,24,12
+	.word	.L546
+	.byte	1,1
+	.word	.L518,.L552,.L517
+	.byte	4
+	.byte	'node',0,1,24,45
+	.word	.L548,.L553
+	.byte	5
+	.word	.L518,.L552
+	.byte	5
+	.word	.L554,.L38
+	.byte	6
+	.byte	'sysvar',0,1,47,42
+	.word	.L555,.L556
+	.byte	0,5
+	.word	.L37,.L36
+	.byte	6
+	.byte	'var',0,1,113,39
+	.word	.L557,.L558
+	.byte	0,5
+	.word	.L23,.L222
+	.byte	6
+	.byte	'parameters',0,1,140,2,21
+	.word	.L546,.L559
+	.byte	6
+	.byte	'sibling',0,1,141,2,36
+	.word	.L548,.L560
+	.byte	0,5
+	.word	.L561,.L259
+	.byte	6
+	.byte	'var',0,1,232,2,35
+	.word	.L557,.L562
+	.byte	0,5
+	.word	.L563,.L295
+	.byte	6
+	.byte	'var',0,1,185,3,35
+	.word	.L557,.L564
+	.byte	0,5
+	.word	.L565,.L331
+	.byte	6
+	.byte	'var',0,1,138,4,35
+	.word	.L557,.L566
+	.byte	0,5
+	.word	.L567,.L376
+	.byte	6
+	.byte	'var',0,1,228,4,35
+	.word	.L557,.L568
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('finsh_compile')
+	.sect	'.debug_abbrev'
+.L533:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('finsh_compile')
+	.sect	'.debug_line'
+.L534:
+	.word	.L640-.L639
+.L639:
+	.half	3
+	.word	.L642-.L641
+.L641:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/components/finsh/finsh_compiler.c',0,0,0,0,0
+.L642:
+	.byte	5,12,7,0,5,2
+	.word	.L518
+	.byte	3,23,1,5,5,9
+	.half	.L580-.L518
+	.byte	3,2,1,5,13,7,9
+	.half	.L643-.L580
+	.byte	3,3,1,5,9,9
+	.half	.L644-.L643
+	.byte	1,5,27,7,9
+	.half	.L645-.L644
+	.byte	3,1,1,5,21,9
+	.half	.L3-.L645
+	.byte	3,3,1,5,9,9
+	.half	.L646-.L3
+	.byte	1,5,25,9
+	.half	.L6-.L646
+	.byte	3,5,1,5,17,9
+	.half	.L647-.L6
+	.byte	1,5,21,7,9
+	.half	.L33-.L647
+	.byte	3,3,1,9
+	.half	.L35-.L33
+	.byte	3,1,1,5,30,9
+	.half	.L32-.L35
+	.byte	3,3,1,5,22,9
+	.half	.L648-.L32
+	.byte	1,5,38,7,9
+	.half	.L554-.L648
+	.byte	3,4,1,5,21,9
+	.half	.L583-.L554
+	.byte	3,1,1,5,39,7,9
+	.half	.L649-.L583
+	.byte	3,2,1,5,25,9
+	.half	.L650-.L649
+	.byte	1,5,37,9
+	.half	.L42-.L650
+	.byte	3,4,1,5,29,9
+	.half	.L651-.L42
+	.byte	1,5,33,7,9
+	.half	.L54-.L651
+	.byte	3,3,1,9
+	.half	.L56-.L54
+	.byte	3,5,1,5,29,9
+	.half	.L58-.L56
+	.byte	3,3,1,9
+	.half	.L652-.L58
+	.byte	3,1,1,5,37,9
+	.half	.L45-.L652
+	.byte	3,4,1,5,29,9
+	.half	.L653-.L45
+	.byte	1,5,33,7,9
+	.half	.L61-.L653
+	.byte	3,3,1,9
+	.half	.L63-.L61
+	.byte	3,5,1,5,29,9
+	.half	.L65-.L63
+	.byte	3,3,1,9
+	.half	.L654-.L65
+	.byte	3,1,1,5,37,9
+	.half	.L52-.L654
+	.byte	3,10,1,5,29,9
+	.half	.L655-.L52
+	.byte	1,5,33,7,9
+	.half	.L68-.L655
+	.byte	3,3,1,9
+	.half	.L70-.L68
+	.byte	3,5,1,5,29,9
+	.half	.L72-.L70
+	.byte	3,3,1,9
+	.half	.L656-.L72
+	.byte	3,1,1,5,21,9
+	.half	.L38-.L656
+	.byte	3,72,1,5,35,9
+	.half	.L37-.L38
+	.byte	3,193,0,1,5,21,9
+	.half	.L585-.L37
+	.byte	3,1,1,5,36,7,9
+	.half	.L657-.L585
+	.byte	3,2,1,5,25,9
+	.half	.L658-.L657
+	.byte	1,5,37,9
+	.half	.L79-.L658
+	.byte	3,4,1,5,29,9
+	.half	.L659-.L79
+	.byte	1,5,33,7,9
+	.half	.L91-.L659
+	.byte	3,3,1,9
+	.half	.L93-.L91
+	.byte	3,5,1,5,29,9
+	.half	.L95-.L93
+	.byte	3,3,1,9
+	.half	.L660-.L95
+	.byte	3,1,1,5,37,9
+	.half	.L82-.L660
+	.byte	3,4,1,5,29,9
+	.half	.L661-.L82
+	.byte	1,5,33,7,9
+	.half	.L98-.L661
+	.byte	3,3,1,9
+	.half	.L100-.L98
+	.byte	3,5,1,5,29,9
+	.half	.L102-.L100
+	.byte	3,3,1,9
+	.half	.L662-.L102
+	.byte	3,1,1,5,37,9
+	.half	.L89-.L662
+	.byte	3,10,1,5,29,9
+	.half	.L663-.L89
+	.byte	1,5,33,7,9
+	.half	.L105-.L663
+	.byte	3,3,1,9
+	.half	.L107-.L105
+	.byte	3,5,1,5,29,9
+	.half	.L109-.L107
+	.byte	3,3,1,9
+	.half	.L664-.L109
+	.byte	3,1,1,5,13,9
+	.half	.L36-.L664
+	.byte	3,5,1,9
+	.half	.L112-.L36
+	.byte	3,4,1,9
+	.half	.L113-.L112
+	.byte	3,1,1,9
+	.half	.L665-.L113
+	.byte	3,1,1,9
+	.half	.L115-.L665
+	.byte	3,4,1,9
+	.half	.L117-.L115
+	.byte	3,1,1,9
+	.half	.L666-.L117
+	.byte	3,1,1,9
+	.half	.L119-.L666
+	.byte	3,4,1,9
+	.half	.L121-.L119
+	.byte	3,1,1,9
+	.half	.L667-.L121
+	.byte	3,1,1,5,21,9
+	.half	.L12-.L667
+	.byte	3,4,1,5,13,9
+	.half	.L668-.L12
+	.byte	1,5,58,7,9
+	.half	.L124-.L668
+	.byte	1,5,26,9
+	.half	.L123-.L124
+	.byte	3,1,1,5,18,9
+	.half	.L669-.L123
+	.byte	1,5,63,7,9
+	.half	.L127-.L669
+	.byte	1,5,26,9
+	.half	.L126-.L127
+	.byte	3,1,1,5,18,9
+	.half	.L670-.L126
+	.byte	1,5,64,7,9
+	.half	.L130-.L670
+	.byte	1,5,13,9
+	.half	.L125-.L130
+	.byte	3,1,1,5,21,9
+	.half	.L13-.L125
+	.byte	3,3,1,5,13,9
+	.half	.L671-.L13
+	.byte	1,5,58,7,9
+	.half	.L133-.L671
+	.byte	1,5,26,9
+	.half	.L132-.L133
+	.byte	3,1,1,5,18,9
+	.half	.L672-.L132
+	.byte	1,5,63,7,9
+	.half	.L136-.L672
+	.byte	1,5,26,9
+	.half	.L135-.L136
+	.byte	3,1,1,5,18,9
+	.half	.L673-.L135
+	.byte	1,5,64,7,9
+	.half	.L139-.L673
+	.byte	1,5,13,9
+	.half	.L134-.L139
+	.byte	3,1,1,5,21,9
+	.half	.L14-.L134
+	.byte	3,3,1,5,13,9
+	.half	.L674-.L14
+	.byte	1,5,58,7,9
+	.half	.L142-.L674
+	.byte	1,5,26,9
+	.half	.L141-.L142
+	.byte	3,1,1,5,18,9
+	.half	.L675-.L141
+	.byte	1,5,63,7,9
+	.half	.L145-.L675
+	.byte	1,5,26,9
+	.half	.L144-.L145
+	.byte	3,1,1,5,18,9
+	.half	.L676-.L144
+	.byte	1,5,64,7,9
+	.half	.L148-.L676
+	.byte	1,5,13,9
+	.half	.L143-.L148
+	.byte	3,1,1,5,21,9
+	.half	.L15-.L143
+	.byte	3,3,1,5,13,9
+	.half	.L677-.L15
+	.byte	1,5,58,7,9
+	.half	.L151-.L677
+	.byte	1,5,26,9
+	.half	.L150-.L151
+	.byte	3,1,1,5,18,9
+	.half	.L678-.L150
+	.byte	1,5,63,7,9
+	.half	.L154-.L678
+	.byte	1,5,26,9
+	.half	.L153-.L154
+	.byte	3,1,1,5,18,9
+	.half	.L679-.L153
+	.byte	1,5,64,7,9
+	.half	.L157-.L679
+	.byte	1,5,13,9
+	.half	.L152-.L157
+	.byte	3,1,1,5,21,9
+	.half	.L16-.L152
+	.byte	3,3,1,5,13,9
+	.half	.L680-.L16
+	.byte	1,5,58,7,9
+	.half	.L160-.L680
+	.byte	1,5,26,9
+	.half	.L159-.L160
+	.byte	3,1,1,5,18,9
+	.half	.L681-.L159
+	.byte	1,5,63,7,9
+	.half	.L163-.L681
+	.byte	1,5,26,9
+	.half	.L162-.L163
+	.byte	3,1,1,5,18,9
+	.half	.L682-.L162
+	.byte	1,5,64,7,9
+	.half	.L166-.L682
+	.byte	1,5,13,9
+	.half	.L161-.L166
+	.byte	3,1,1,5,21,9
+	.half	.L17-.L161
+	.byte	3,4,1,5,13,9
+	.half	.L683-.L17
+	.byte	1,5,58,7,9
+	.half	.L169-.L683
+	.byte	1,5,26,9
+	.half	.L168-.L169
+	.byte	3,1,1,5,18,9
+	.half	.L684-.L168
+	.byte	1,5,63,7,9
+	.half	.L172-.L684
+	.byte	1,5,26,9
+	.half	.L171-.L172
+	.byte	3,1,1,5,18,9
+	.half	.L685-.L171
+	.byte	1,5,64,7,9
+	.half	.L175-.L685
+	.byte	1,5,13,9
+	.half	.L170-.L175
+	.byte	3,1,1,5,21,9
+	.half	.L18-.L170
+	.byte	3,3,1,5,13,9
+	.half	.L686-.L18
+	.byte	1,5,58,7,9
+	.half	.L178-.L686
+	.byte	1,5,26,9
+	.half	.L177-.L178
+	.byte	3,1,1,5,18,9
+	.half	.L687-.L177
+	.byte	1,5,63,7,9
+	.half	.L181-.L687
+	.byte	1,5,26,9
+	.half	.L180-.L181
+	.byte	3,1,1,5,18,9
+	.half	.L688-.L180
+	.byte	1,5,64,7,9
+	.half	.L184-.L688
+	.byte	1,5,13,9
+	.half	.L179-.L184
+	.byte	3,1,1,5,21,9
+	.half	.L19-.L179
+	.byte	3,3,1,5,13,9
+	.half	.L689-.L19
+	.byte	1,5,58,7,9
+	.half	.L187-.L689
+	.byte	1,5,26,9
+	.half	.L186-.L187
+	.byte	3,1,1,5,18,9
+	.half	.L690-.L186
+	.byte	1,5,63,7,9
+	.half	.L190-.L690
+	.byte	1,5,26,9
+	.half	.L189-.L190
+	.byte	3,1,1,5,18,9
+	.half	.L691-.L189
+	.byte	1,5,64,7,9
+	.half	.L193-.L691
+	.byte	1,5,13,9
+	.half	.L188-.L193
+	.byte	3,1,1,5,21,9
+	.half	.L20-.L188
+	.byte	3,3,1,5,13,9
+	.half	.L692-.L20
+	.byte	1,5,58,7,9
+	.half	.L196-.L692
+	.byte	1,5,26,9
+	.half	.L195-.L196
+	.byte	3,1,1,5,18,9
+	.half	.L693-.L195
+	.byte	1,5,63,7,9
+	.half	.L199-.L693
+	.byte	1,5,26,9
+	.half	.L198-.L199
+	.byte	3,1,1,5,18,9
+	.half	.L694-.L198
+	.byte	1,5,64,7,9
+	.half	.L202-.L694
+	.byte	1,5,13,9
+	.half	.L197-.L202
+	.byte	3,1,1,5,21,9
+	.half	.L21-.L197
+	.byte	3,3,1,5,13,9
+	.half	.L695-.L21
+	.byte	1,5,58,7,9
+	.half	.L205-.L695
+	.byte	1,5,26,9
+	.half	.L204-.L205
+	.byte	3,1,1,5,18,9
+	.half	.L696-.L204
+	.byte	1,5,63,7,9
+	.half	.L208-.L696
+	.byte	1,5,26,9
+	.half	.L207-.L208
+	.byte	3,1,1,5,18,9
+	.half	.L697-.L207
+	.byte	1,5,64,7,9
+	.half	.L211-.L697
+	.byte	1,5,13,9
+	.half	.L206-.L211
+	.byte	3,1,1,5,21,9
+	.half	.L22-.L206
+	.byte	3,3,1,5,13,9
+	.half	.L698-.L22
+	.byte	1,5,58,7,9
+	.half	.L214-.L698
+	.byte	1,5,26,9
+	.half	.L213-.L214
+	.byte	3,1,1,5,18,9
+	.half	.L699-.L213
+	.byte	1,5,63,7,9
+	.half	.L217-.L699
+	.byte	1,5,26,9
+	.half	.L216-.L217
+	.byte	3,1,1,5,18,9
+	.half	.L700-.L216
+	.byte	1,5,64,7,9
+	.half	.L220-.L700
+	.byte	1,5,13,9
+	.half	.L215-.L220
+	.byte	3,1,1,5,28,9
+	.half	.L23-.L215
+	.byte	3,8,1,5,21,9
+	.half	.L586-.L23
+	.byte	3,1,1,5,17,9
+	.half	.L701-.L586
+	.byte	1,5,31,7,9
+	.half	.L702-.L701
+	.byte	3,2,1,5,43,9
+	.half	.L587-.L702
+	.byte	3,1,1,5,36,9
+	.half	.L224-.L587
+	.byte	3,2,1,5,35,9
+	.half	.L703-.L224
+	.byte	3,1,1,5,43,9
+	.half	.L223-.L703
+	.byte	3,125,1,5,21,7,9
+	.half	.L225-.L223
+	.byte	3,10,1,9
+	.half	.L226-.L225
+	.byte	3,2,1,5,13,9
+	.half	.L222-.L226
+	.byte	3,5,1,5,17,9
+	.half	.L24-.L222
+	.byte	3,4,1,5,43,9
+	.half	.L704-.L24
+	.byte	1,5,65,9
+	.half	.L705-.L704
+	.byte	1,5,77,9
+	.half	.L706-.L705
+	.byte	1,5,25,7,9
+	.half	.L707-.L706
+	.byte	3,2,1,5,47,9
+	.half	.L708-.L707
+	.byte	1,5,22,9
+	.half	.L709-.L708
+	.byte	3,2,1,9
+	.half	.L710-.L709
+	.byte	3,7,1,9
+	.half	.L711-.L710
+	.byte	3,7,1,5,21,9
+	.half	.L234-.L711
+	.byte	3,115,1,9
+	.half	.L235-.L234
+	.byte	3,3,1,9
+	.half	.L712-.L235
+	.byte	3,1,1,9
+	.half	.L237-.L712
+	.byte	3,3,1,9
+	.half	.L238-.L237
+	.byte	3,3,1,9
+	.half	.L713-.L238
+	.byte	3,1,1,9
+	.half	.L240-.L713
+	.byte	3,3,1,9
+	.half	.L241-.L240
+	.byte	3,3,1,9
+	.half	.L714-.L241
+	.byte	3,1,1,5,37,9
+	.half	.L233-.L714
+	.byte	3,3,1,5,13,9
+	.half	.L236-.L233
+	.byte	3,2,1,5,22,9
+	.half	.L228-.L236
+	.byte	3,1,1,5,44,9
+	.half	.L715-.L228
+	.byte	1,5,59,9
+	.half	.L716-.L715
+	.byte	1,5,18,9
+	.half	.L717-.L716
+	.byte	1,5,26,7,9
+	.half	.L718-.L717
+	.byte	3,2,1,5,48,9
+	.half	.L719-.L718
+	.byte	1,5,61,9
+	.half	.L720-.L719
+	.byte	1,5,22,9
+	.half	.L721-.L720
+	.byte	3,2,1,9
+	.half	.L722-.L721
+	.byte	3,7,1,9
+	.half	.L723-.L722
+	.byte	3,7,1,5,21,9
+	.half	.L249-.L723
+	.byte	3,115,1,9
+	.half	.L250-.L249
+	.byte	3,3,1,9
+	.half	.L724-.L250
+	.byte	3,1,1,9
+	.half	.L252-.L724
+	.byte	3,3,1,9
+	.half	.L253-.L252
+	.byte	3,3,1,9
+	.half	.L725-.L253
+	.byte	3,1,1,9
+	.half	.L255-.L725
+	.byte	3,3,1,9
+	.half	.L256-.L255
+	.byte	3,3,1,9
+	.half	.L726-.L256
+	.byte	3,1,1,5,37,9
+	.half	.L248-.L726
+	.byte	3,3,1,5,13,9
+	.half	.L243-.L248
+	.byte	3,3,1,5,17,9
+	.half	.L25-.L243
+	.byte	3,4,1,5,43,9
+	.half	.L727-.L25
+	.byte	1,5,65,9
+	.half	.L728-.L727
+	.byte	1,5,77,9
+	.half	.L729-.L728
+	.byte	1,5,23,7,9
+	.half	.L561-.L729
+	.byte	3,3,1,5,49,9
+	.half	.L730-.L561
+	.byte	1,5,29,9
+	.half	.L589-.L730
+	.byte	3,5,1,5,22,9
+	.half	.L731-.L589
+	.byte	3,2,1,9
+	.half	.L732-.L731
+	.byte	3,22,1,9
+	.half	.L733-.L732
+	.byte	3,22,1,5,21,9
+	.half	.L265-.L733
+	.byte	3,89,1,9
+	.half	.L267-.L265
+	.byte	3,1,1,9
+	.half	.L268-.L267
+	.byte	3,3,1,9
+	.half	.L269-.L268
+	.byte	3,1,1,9
+	.half	.L270-.L269
+	.byte	3,3,1,9
+	.half	.L271-.L270
+	.byte	3,2,1,9
+	.half	.L272-.L271
+	.byte	3,3,1,9
+	.half	.L734-.L272
+	.byte	3,2,1,9
+	.half	.L274-.L734
+	.byte	3,7,1,9
+	.half	.L276-.L274
+	.byte	3,1,1,9
+	.half	.L277-.L276
+	.byte	3,3,1,9
+	.half	.L279-.L277
+	.byte	3,1,1,9
+	.half	.L280-.L279
+	.byte	3,3,1,9
+	.half	.L281-.L280
+	.byte	3,2,1,9
+	.half	.L282-.L281
+	.byte	3,3,1,9
+	.half	.L735-.L282
+	.byte	3,2,1,9
+	.half	.L284-.L735
+	.byte	3,7,1,9
+	.half	.L286-.L284
+	.byte	3,1,1,9
+	.half	.L287-.L286
+	.byte	3,3,1,9
+	.half	.L289-.L287
+	.byte	3,1,1,9
+	.half	.L290-.L289
+	.byte	3,3,1,9
+	.half	.L291-.L290
+	.byte	3,2,1,9
+	.half	.L292-.L291
+	.byte	3,3,1,9
+	.half	.L736-.L292
+	.byte	3,2,1,5,13,9
+	.half	.L259-.L736
+	.byte	3,3,1,5,17,9
+	.half	.L26-.L259
+	.byte	3,4,1,5,43,9
+	.half	.L737-.L26
+	.byte	1,5,65,9
+	.half	.L738-.L737
+	.byte	1,5,77,9
+	.half	.L739-.L738
+	.byte	1,5,23,7,9
+	.half	.L563-.L739
+	.byte	3,3,1,5,49,9
+	.half	.L740-.L563
+	.byte	1,5,29,9
+	.half	.L590-.L740
+	.byte	3,5,1,5,22,9
+	.half	.L741-.L590
+	.byte	3,2,1,9
+	.half	.L742-.L741
+	.byte	3,22,1,9
+	.half	.L743-.L742
+	.byte	3,22,1,5,21,9
+	.half	.L301-.L743
+	.byte	3,89,1,9
+	.half	.L303-.L301
+	.byte	3,1,1,9
+	.half	.L304-.L303
+	.byte	3,3,1,9
+	.half	.L305-.L304
+	.byte	3,1,1,9
+	.half	.L306-.L305
+	.byte	3,3,1,9
+	.half	.L307-.L306
+	.byte	3,2,1,9
+	.half	.L308-.L307
+	.byte	3,3,1,9
+	.half	.L744-.L308
+	.byte	3,2,1,9
+	.half	.L310-.L744
+	.byte	3,7,1,9
+	.half	.L312-.L310
+	.byte	3,1,1,9
+	.half	.L313-.L312
+	.byte	3,3,1,9
+	.half	.L315-.L313
+	.byte	3,1,1,9
+	.half	.L316-.L315
+	.byte	3,3,1,9
+	.half	.L317-.L316
+	.byte	3,2,1,9
+	.half	.L318-.L317
+	.byte	3,3,1,9
+	.half	.L745-.L318
+	.byte	3,2,1,9
+	.half	.L320-.L745
+	.byte	3,7,1,9
+	.half	.L322-.L320
+	.byte	3,1,1,9
+	.half	.L323-.L322
+	.byte	3,3,1,9
+	.half	.L325-.L323
+	.byte	3,1,1,9
+	.half	.L326-.L325
+	.byte	3,3,1,9
+	.half	.L327-.L326
+	.byte	3,2,1,9
+	.half	.L328-.L327
+	.byte	3,3,1,9
+	.half	.L746-.L328
+	.byte	3,2,1,5,13,9
+	.half	.L295-.L746
+	.byte	3,3,1,5,17,9
+	.half	.L27-.L295
+	.byte	3,4,1,5,43,9
+	.half	.L747-.L27
+	.byte	1,5,65,9
+	.half	.L748-.L747
+	.byte	1,5,77,9
+	.half	.L749-.L748
+	.byte	1,5,23,7,9
+	.half	.L565-.L749
+	.byte	3,3,1,5,49,9
+	.half	.L750-.L565
+	.byte	1,5,29,9
+	.half	.L591-.L750
+	.byte	3,2,1,5,22,9
+	.half	.L751-.L591
+	.byte	3,2,1,9
+	.half	.L752-.L751
+	.byte	3,26,1,9
+	.half	.L753-.L752
+	.byte	3,26,1,5,21,9
+	.half	.L337-.L753
+	.byte	3,82,1,9
+	.half	.L339-.L337
+	.byte	3,1,1,9
+	.half	.L340-.L339
+	.byte	3,3,1,9
+	.half	.L342-.L340
+	.byte	3,1,1,9
+	.half	.L343-.L342
+	.byte	3,3,1,9
+	.half	.L344-.L343
+	.byte	3,1,1,9
+	.half	.L345-.L344
+	.byte	3,3,1,9
+	.half	.L346-.L345
+	.byte	3,2,1,9
+	.half	.L347-.L346
+	.byte	3,3,1,9
+	.half	.L754-.L347
+	.byte	3,1,1,9
+	.half	.L349-.L754
+	.byte	3,8,1,9
+	.half	.L351-.L349
+	.byte	3,1,1,9
+	.half	.L352-.L351
+	.byte	3,3,1,9
+	.half	.L354-.L352
+	.byte	3,1,1,9
+	.half	.L355-.L354
+	.byte	3,3,1,9
+	.half	.L357-.L355
+	.byte	3,1,1,9
+	.half	.L358-.L357
+	.byte	3,3,1,9
+	.half	.L359-.L358
+	.byte	3,2,1,9
+	.half	.L360-.L359
+	.byte	3,3,1,9
+	.half	.L755-.L360
+	.byte	3,1,1,9
+	.half	.L362-.L755
+	.byte	3,8,1,9
+	.half	.L364-.L362
+	.byte	3,1,1,9
+	.half	.L365-.L364
+	.byte	3,3,1,9
+	.half	.L367-.L365
+	.byte	3,1,1,9
+	.half	.L368-.L367
+	.byte	3,3,1,9
+	.half	.L370-.L368
+	.byte	3,1,1,9
+	.half	.L371-.L370
+	.byte	3,3,1,9
+	.half	.L372-.L371
+	.byte	3,2,1,9
+	.half	.L373-.L372
+	.byte	3,3,1,9
+	.half	.L756-.L373
+	.byte	3,1,1,5,13,9
+	.half	.L331-.L756
+	.byte	3,3,1,5,17,9
+	.half	.L28-.L331
+	.byte	3,4,1,5,43,9
+	.half	.L757-.L28
+	.byte	1,5,65,9
+	.half	.L758-.L757
+	.byte	1,5,77,9
+	.half	.L759-.L758
+	.byte	1,5,23,7,9
+	.half	.L567-.L759
+	.byte	3,3,1,5,49,9
+	.half	.L760-.L567
+	.byte	1,5,29,9
+	.half	.L592-.L760
+	.byte	3,2,1,5,22,9
+	.half	.L761-.L592
+	.byte	3,2,1,9
+	.half	.L762-.L761
+	.byte	3,26,1,9
+	.half	.L763-.L762
+	.byte	3,26,1,5,21,9
+	.half	.L382-.L763
+	.byte	3,82,1,9
+	.half	.L384-.L382
+	.byte	3,1,1,9
+	.half	.L385-.L384
+	.byte	3,3,1,9
+	.half	.L387-.L385
+	.byte	3,1,1,9
+	.half	.L388-.L387
+	.byte	3,3,1,9
+	.half	.L389-.L388
+	.byte	3,1,1,9
+	.half	.L390-.L389
+	.byte	3,3,1,9
+	.half	.L391-.L390
+	.byte	3,2,1,9
+	.half	.L392-.L391
+	.byte	3,3,1,9
+	.half	.L764-.L392
+	.byte	3,1,1,9
+	.half	.L394-.L764
+	.byte	3,8,1,9
+	.half	.L396-.L394
+	.byte	3,1,1,9
+	.half	.L397-.L396
+	.byte	3,3,1,9
+	.half	.L399-.L397
+	.byte	3,1,1,9
+	.half	.L400-.L399
+	.byte	3,3,1,9
+	.half	.L402-.L400
+	.byte	3,1,1,9
+	.half	.L403-.L402
+	.byte	3,3,1,9
+	.half	.L404-.L403
+	.byte	3,2,1,9
+	.half	.L405-.L404
+	.byte	3,3,1,9
+	.half	.L765-.L405
+	.byte	3,1,1,9
+	.half	.L407-.L765
+	.byte	3,8,1,9
+	.half	.L409-.L407
+	.byte	3,1,1,9
+	.half	.L410-.L409
+	.byte	3,3,1,9
+	.half	.L412-.L410
+	.byte	3,1,1,9
+	.half	.L413-.L412
+	.byte	3,3,1,9
+	.half	.L415-.L413
+	.byte	3,1,1,9
+	.half	.L416-.L415
+	.byte	3,3,1,9
+	.half	.L417-.L416
+	.byte	3,2,1,9
+	.half	.L418-.L417
+	.byte	3,3,1,9
+	.half	.L766-.L418
+	.byte	3,1,1,5,13,9
+	.half	.L376-.L766
+	.byte	3,3,1,9
+	.half	.L422-.L376
+	.byte	3,3,1,9
+	.half	.L767-.L422
+	.byte	3,1,1,5,21,9
+	.half	.L29-.L767
+	.byte	3,3,1,5,13,9
+	.half	.L768-.L29
+	.byte	1,7,9
+	.half	.L769-.L768
+	.byte	1,5,29,9
+	.half	.L424-.L769
+	.byte	3,6,1,5,22,9
+	.half	.L770-.L424
+	.byte	3,2,1,9
+	.half	.L771-.L770
+	.byte	3,3,1,9
+	.half	.L772-.L771
+	.byte	3,3,1,5,21,9
+	.half	.L430-.L772
+	.byte	3,123,1,9
+	.half	.L773-.L430
+	.byte	3,1,1,9
+	.half	.L432-.L773
+	.byte	3,2,1,9
+	.half	.L774-.L432
+	.byte	3,1,1,9
+	.half	.L434-.L774
+	.byte	3,2,1,9
+	.half	.L775-.L434
+	.byte	3,1,1,9
+	.half	.L429-.L775
+	.byte	3,2,1,5,13,9
+	.half	.L425-.L429
+	.byte	3,3,1,9
+	.half	.L30-.L425
+	.byte	3,4,1,5,29,9
+	.half	.L5-.L30
+	.byte	3,3,1,5,13,9
+	.half	.L776-.L5
+	.byte	3,1,1,9
+	.half	.L111-.L776
+	.byte	3,4,1,5,9,9
+	.half	.L777-.L111
+	.byte	1,5,27,7,9
+	.half	.L778-.L777
+	.byte	3,1,1,5,12,9
+	.half	.L2-.L778
+	.byte	3,3,1,5,5,9
+	.half	.L779-.L2
+	.byte	1,5,1,9
+	.half	.L441-.L779
+	.byte	3,1,1,7,9
+	.half	.L536-.L441
+	.byte	0,1,1
+.L640:
+	.sdecl	'.debug_ranges',debug,cluster('finsh_compile')
+	.sect	'.debug_ranges'
+.L535:
+	.word	-1,.L518,0,.L536-.L518,0,0
+	.sdecl	'.debug_info',debug,cluster('finsh_type_check')
+	.sect	'.debug_info'
+.L537:
+	.word	384
+	.half	3
+	.word	.L538
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/components/finsh/finsh_compiler.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L540,.L539
+	.byte	2
+	.word	.L523
+	.byte	3
+	.byte	'finsh_type_check',0,1,231,5,12
+	.word	.L546
+	.byte	1,1
+	.word	.L520,.L569,.L519
+	.byte	4
+	.byte	'node',0,1,231,5,48
+	.word	.L548,.L570
+	.byte	4
+	.byte	'is_addr',0,1,231,5,62
+	.word	.L571,.L572
+	.byte	5
+	.word	.L520,.L569
+	.byte	5
+	.word	.L573,.L456
+	.byte	6
+	.byte	'var',0,1,145,6,35
+	.word	.L557,.L574
+	.byte	0,5
+	.word	.L575,.L479
+	.byte	6
+	.byte	'sysvar',0,1,189,6,38
+	.word	.L555,.L576
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('finsh_type_check')
+	.sect	'.debug_abbrev'
+.L538:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('finsh_type_check')
+	.sect	'.debug_line'
+.L539:
+	.word	.L781-.L780
+.L780:
+	.half	3
+	.word	.L783-.L782
+.L782:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/components/finsh/finsh_compiler.c',0,0,0,0,0
+.L783:
+	.byte	5,12,7,0,5,2
+	.word	.L520
+	.byte	3,230,5,1,5,5,9
+	.half	.L597-.L520
+	.byte	3,2,1,5,17,7,9
+	.half	.L784-.L597
+	.byte	3,3,1,5,32,9
+	.half	.L785-.L784
+	.byte	1,5,13,9
+	.half	.L786-.L785
+	.byte	1,5,17,7,9
+	.half	.L787-.L786
+	.byte	3,1,1,5,32,9
+	.half	.L788-.L787
+	.byte	1,5,29,9
+	.half	.L789-.L788
+	.byte	1,5,17,7,9
+	.half	.L790-.L789
+	.byte	3,1,1,5,32,9
+	.half	.L791-.L790
+	.byte	1,5,29,9
+	.half	.L792-.L791
+	.byte	1,5,17,7,9
+	.half	.L793-.L792
+	.byte	3,1,1,5,32,9
+	.half	.L794-.L793
+	.byte	1,5,29,9
+	.half	.L795-.L794
+	.byte	1,5,30,7,9
+	.half	.L443-.L795
+	.byte	3,3,1,5,54,9
+	.half	.L594-.L443
+	.byte	1,5,75,9
+	.half	.L796-.L594
+	.byte	1,5,22,9
+	.half	.L446-.L796
+	.byte	3,2,1,5,37,9
+	.half	.L797-.L446
+	.byte	1,5,18,9
+	.half	.L798-.L797
+	.byte	1,5,64,7,9
+	.half	.L799-.L798
+	.byte	1,5,30,7,9
+	.half	.L800-.L799
+	.byte	3,3,1,5,54,9
+	.half	.L599-.L800
+	.byte	1,5,56,9
+	.half	.L801-.L599
+	.byte	1,5,30,9
+	.half	.L448-.L801
+	.byte	3,5,1,5,54,9
+	.half	.L600-.L448
+	.byte	1,5,26,9
+	.half	.L447-.L600
+	.byte	3,4,1,5,52,9
+	.half	.L802-.L447
+	.byte	1,5,17,9
+	.half	.L803-.L802
+	.byte	3,5,1,5,9,9
+	.half	.L804-.L803
+	.byte	1,5,55,7,9
+	.half	.L805-.L804
+	.byte	1,5,64,9
+	.half	.L806-.L805
+	.byte	1,5,13,9
+	.half	.L451-.L806
+	.byte	3,2,1,5,9,9
+	.half	.L807-.L451
+	.byte	1,5,31,7,9
+	.half	.L808-.L807
+	.byte	3,2,1,5,53,9
+	.half	.L809-.L808
+	.byte	1,5,29,9
+	.half	.L810-.L809
+	.byte	1,5,20,9
+	.half	.L811-.L810
+	.byte	3,1,1,5,13,9
+	.half	.L812-.L811
+	.byte	1,5,17,9
+	.half	.L452-.L812
+	.byte	3,3,1,5,9,9
+	.half	.L813-.L452
+	.byte	1,5,21,7,9
+	.half	.L814-.L813
+	.byte	3,2,1,5,13,9
+	.half	.L815-.L814
+	.byte	1,5,31,7,9
+	.half	.L573-.L815
+	.byte	3,4,1,5,17,9
+	.half	.L601-.L573
+	.byte	3,1,1,5,32,7,9
+	.half	.L816-.L601
+	.byte	3,2,1,5,21,9
+	.half	.L817-.L816
+	.byte	1,5,43,9
+	.half	.L459-.L817
+	.byte	3,3,1,5,41,9
+	.half	.L818-.L459
+	.byte	1,5,25,9
+	.half	.L819-.L818
+	.byte	3,1,1,5,43,9
+	.half	.L462-.L819
+	.byte	3,4,1,5,41,9
+	.half	.L820-.L462
+	.byte	1,5,25,9
+	.half	.L821-.L820
+	.byte	3,1,1,5,43,9
+	.half	.L465-.L821
+	.byte	3,4,1,5,41,9
+	.half	.L822-.L465
+	.byte	1,5,25,9
+	.half	.L823-.L822
+	.byte	3,1,1,5,43,9
+	.half	.L471-.L823
+	.byte	3,6,1,5,41,9
+	.half	.L824-.L471
+	.byte	1,5,25,9
+	.half	.L825-.L824
+	.byte	3,1,1,5,43,9
+	.half	.L472-.L825
+	.byte	3,7,1,5,41,9
+	.half	.L826-.L472
+	.byte	1,5,25,9
+	.half	.L827-.L826
+	.byte	3,1,1,5,41,9
+	.half	.L458-.L827
+	.byte	3,3,1,5,25,9
+	.half	.L604-.L458
+	.byte	3,1,1,5,17,9
+	.half	.L456-.L604
+	.byte	3,93,1,5,26,9
+	.half	.L455-.L456
+	.byte	3,39,1,5,18,9
+	.half	.L828-.L455
+	.byte	1,5,34,7,9
+	.half	.L575-.L828
+	.byte	3,4,1,5,17,9
+	.half	.L605-.L575
+	.byte	3,1,1,5,35,7,9
+	.half	.L829-.L605
+	.byte	3,2,1,5,21,9
+	.half	.L830-.L829
+	.byte	1,5,43,9
+	.half	.L484-.L830
+	.byte	3,3,1,5,41,9
+	.half	.L831-.L484
+	.byte	1,5,25,9
+	.half	.L832-.L831
+	.byte	3,1,1,5,43,9
+	.half	.L487-.L832
+	.byte	3,4,1,5,41,9
+	.half	.L833-.L487
+	.byte	1,5,25,9
+	.half	.L834-.L833
+	.byte	3,1,1,5,43,9
+	.half	.L490-.L834
+	.byte	3,4,1,5,41,9
+	.half	.L835-.L490
+	.byte	1,5,25,9
+	.half	.L836-.L835
+	.byte	3,1,1,5,43,9
+	.half	.L496-.L836
+	.byte	3,6,1,5,41,9
+	.half	.L837-.L496
+	.byte	1,5,25,9
+	.half	.L838-.L837
+	.byte	3,1,1,5,43,9
+	.half	.L497-.L838
+	.byte	3,7,1,5,41,9
+	.half	.L839-.L497
+	.byte	1,5,25,9
+	.half	.L840-.L839
+	.byte	3,1,1,5,41,9
+	.half	.L483-.L840
+	.byte	3,3,1,5,25,9
+	.half	.L607-.L483
+	.byte	3,1,1,5,13,9
+	.half	.L479-.L607
+	.byte	3,88,1,5,22,9
+	.half	.L454-.L479
+	.byte	3,45,1,5,14,9
+	.half	.L841-.L454
+	.byte	1,5,31,7,9
+	.half	.L842-.L841
+	.byte	3,2,1,5,29,9
+	.half	.L843-.L842
+	.byte	1,5,51,9
+	.half	.L844-.L843
+	.byte	1,5,22,9
+	.half	.L505-.L844
+	.byte	3,2,1,5,18,9
+	.half	.L845-.L505
+	.byte	1,5,17,7,9
+	.half	.L846-.L845
+	.byte	3,1,1,5,29,9
+	.half	.L847-.L846
+	.byte	1,5,17,7,9
+	.half	.L848-.L847
+	.byte	3,1,1,5,29,9
+	.half	.L849-.L848
+	.byte	1,5,17,7,9
+	.half	.L850-.L849
+	.byte	3,1,1,5,29,9
+	.half	.L851-.L850
+	.byte	1,5,31,7,9
+	.half	.L507-.L851
+	.byte	3,2,1,5,29,9
+	.half	.L852-.L507
+	.byte	1,5,12,9
+	.half	.L442-.L852
+	.byte	3,3,1,5,5,9
+	.half	.L853-.L442
+	.byte	1,5,1,9
+	.half	.L453-.L853
+	.byte	3,1,1,7,9
+	.half	.L541-.L453
+	.byte	0,1,1
+.L781:
+	.sdecl	'.debug_ranges',debug,cluster('finsh_type_check')
+	.sect	'.debug_ranges'
+.L540:
+	.word	-1,.L520,0,.L541-.L520,0,0
+	.sdecl	'.debug_info',debug,cluster('finsh_compile_sp')
+	.sect	'.debug_info'
+.L542:
+	.word	261
+	.half	3
+	.word	.L543
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/components/finsh/finsh_compiler.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L523
+	.byte	3
+	.byte	'finsh_compile_sp',0,6,17,21
+	.word	.L577
+	.byte	1,5,3
+	.word	finsh_compile_sp
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('finsh_compile_sp')
+	.sect	'.debug_abbrev'
+.L543:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('finsh_compile_pc')
+	.sect	'.debug_info'
+.L544:
+	.word	261
+	.half	3
+	.word	.L545
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/components/finsh/finsh_compiler.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L523
+	.byte	3
+	.byte	'finsh_compile_pc',0,6,18,21
+	.word	.L578
+	.byte	1,5,3
+	.word	finsh_compile_pc
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('finsh_compile_pc')
+	.sect	'.debug_abbrev'
+.L545:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_loc',debug,cluster('finsh_compile')
+	.sect	'.debug_loc'
+.L517:
+	.word	-1,.L518,0,.L552-.L518
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L553:
+	.word	-1,.L518,0,.L579-.L518
+	.half	1
+	.byte	100
+	.word	.L580-.L518,.L581-.L518
+	.half	1
+	.byte	108
+	.word	.L6-.L518,.L582-.L518
+	.half	1
+	.byte	108
+	.word	.L42-.L518,.L584-.L518
+	.half	1
+	.byte	108
+	.word	.L79-.L518,.L552-.L518
+	.half	1
+	.byte	108
+	.word	0,0
+.L559:
+	.word	-1,.L518,.L586-.L518,.L24-.L518
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L560:
+	.word	-1,.L518,.L587-.L518,.L588-.L518
+	.half	1
+	.byte	111
+	.word	0,0
+.L556:
+	.word	-1,.L518,.L583-.L518,.L582-.L518
+	.half	1
+	.byte	101
+	.word	.L42-.L518,.L37-.L518
+	.half	1
+	.byte	101
+	.word	0,0
+.L558:
+	.word	-1,.L518,.L585-.L518,.L584-.L518
+	.half	1
+	.byte	100
+	.word	.L79-.L518,.L36-.L518
+	.half	1
+	.byte	100
+	.word	0,0
+.L562:
+	.word	-1,.L518,.L589-.L518,.L259-.L518
+	.half	1
+	.byte	100
+	.word	0,0
+.L564:
+	.word	-1,.L518,.L590-.L518,.L295-.L518
+	.half	1
+	.byte	100
+	.word	0,0
+.L566:
+	.word	-1,.L518,.L591-.L518,.L331-.L518
+	.half	1
+	.byte	100
+	.word	0,0
+.L568:
+	.word	-1,.L518,.L592-.L518,.L376-.L518
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('finsh_compiler_run')
+	.sect	'.debug_loc'
+.L551:
+	.word	-1,.L522,.L610-.L522,.L611-.L522
+	.half	1
+	.byte	100
+	.word	0,0
+.L521:
+	.word	-1,.L522,0,.L547-.L522
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L549:
+	.word	-1,.L522,0,.L608-.L522
+	.half	1
+	.byte	100
+	.word	.L609-.L522,.L547-.L522
+	.half	1
+	.byte	108
+	.word	0,0
+.L550:
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('finsh_type_check')
+	.sect	'.debug_loc'
+.L519:
+	.word	-1,.L520,0,.L569-.L520
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L572:
+	.word	-1,.L520,0,.L593-.L520
+	.half	1
+	.byte	84
+	.word	.L597-.L520,.L596-.L520
+	.half	1
+	.byte	88
+	.word	.L446-.L520,.L598-.L520
+	.half	1
+	.byte	84
+	.word	.L448-.L520,.L447-.L520
+	.half	1
+	.byte	84
+	.word	.L459-.L520,.L603-.L520
+	.half	1
+	.byte	88
+	.word	.L484-.L520,.L569-.L520
+	.half	1
+	.byte	88
+	.word	0,0
+.L570:
+	.word	-1,.L520,0,.L594-.L520
+	.half	1
+	.byte	100
+	.word	.L595-.L520,.L596-.L520
+	.half	1
+	.byte	111
+	.word	.L446-.L520,.L599-.L520
+	.half	1
+	.byte	100
+	.word	.L448-.L520,.L600-.L520
+	.half	1
+	.byte	100
+	.word	.L459-.L520,.L603-.L520
+	.half	1
+	.byte	111
+	.word	.L484-.L520,.L569-.L520
+	.half	1
+	.byte	111
+	.word	0,0
+.L576:
+	.word	-1,.L520,.L605-.L520,.L606-.L520
+	.half	1
+	.byte	98
+	.word	.L482-.L520,.L603-.L520
+	.half	1
+	.byte	98
+	.word	.L483-.L520,.L607-.L520
+	.half	1
+	.byte	98
+	.word	0,0
+.L574:
+	.word	-1,.L520,.L601-.L520,.L602-.L520
+	.half	1
+	.byte	98
+	.word	.L457-.L520,.L596-.L520
+	.half	1
+	.byte	98
+	.word	.L458-.L520,.L604-.L520
+	.half	1
+	.byte	98
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L854:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('finsh_compile')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L854,.L518,.L552-.L518
+	.sdecl	'.debug_frame',debug,cluster('finsh_type_check')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L854,.L520,.L569-.L520
+	.sdecl	'.debug_frame',debug,cluster('finsh_compiler_run')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L854,.L522,.L547-.L522
+	; Module end

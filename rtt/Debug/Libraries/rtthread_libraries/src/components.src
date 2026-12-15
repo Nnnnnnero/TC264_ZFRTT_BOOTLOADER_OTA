@@ -1,0 +1,1405 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f cc8372a --dep-file=components.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc26xb -D__CPU_TC26XB__ --core=tc1.6.x --fp-model=+float -D__CPU__=tc26xb -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\CODE -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\FAL -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\FAL\\\\inc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Configurations -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Platform -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Sfr -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B\\\\_Reg -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If\\\\Ccu6If -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\StdIf -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Bsp -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Comm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\General -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Math -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Time -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Asc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Lin -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Spi -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Icu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmBc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmHl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TPwm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TimerWithTrigger -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Cam -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\CStart -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Irq -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Trap -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Dma -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Dsadc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Rdc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Dts -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Eray -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Phy_Pef7071 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Crc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Fft -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\IncrEnc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Pwm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\PwmHl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim\\\\In -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Pwm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\PwmHl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Trig -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Hssl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\I2c -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Driver -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Msc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Can -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Io -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Psi5 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Psi5s -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiMaster -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiSlave -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Sent -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Adc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Impl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\DataHandling -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\InternalMux -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_PinMap -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\bsp -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\components -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\components\\\\finsh -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include\\\\libc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\libcpu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_libraries\\\\board -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_libraries\\\\common -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_peripheral -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\sfud -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\sfud\\\\inc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\USER -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o Libraries/rtthread_libraries/src/components.src ../Libraries/rtthread_libraries/src/components.c"
+	.compiler_name		"ctc"
+	;source	'../Libraries/rtthread_libraries/src/components.c'
+
+	
+$TC16X
+	
+	.sdecl	'.text.components.rti_start',code,cluster('rti_start')
+	.sect	'.text.components.rti_start'
+	.align	2
+	
+; Function rti_start
+.L12:
+rti_start:	.type	func
+	mov	d2,#0
+.L144:
+	j	.L2
+.L2:
+	ret
+.L92:
+	
+__rti_start_function_end:
+	.size	rti_start,__rti_start_function_end-rti_start
+.L47:
+	; End of function
+	
+	.sdecl	'.text.components.rti_board_start',code,cluster('rti_board_start')
+	.sect	'.text.components.rti_board_start'
+	.align	2
+	
+; Function rti_board_start
+.L14:
+rti_board_start:	.type	func
+	mov	d2,#0
+.L149:
+	j	.L3
+.L3:
+	ret
+.L93:
+	
+__rti_board_start_function_end:
+	.size	rti_board_start,__rti_board_start_function_end-rti_board_start
+.L52:
+	; End of function
+	
+	.sdecl	'.text.components.rti_board_end',code,cluster('rti_board_end')
+	.sect	'.text.components.rti_board_end'
+	.align	2
+	
+; Function rti_board_end
+.L16:
+rti_board_end:	.type	func
+	mov	d2,#0
+.L154:
+	j	.L4
+.L4:
+	ret
+.L94:
+	
+__rti_board_end_function_end:
+	.size	rti_board_end,__rti_board_end_function_end-rti_board_end
+.L57:
+	; End of function
+	
+	.sdecl	'.text.components.rti_end',code,cluster('rti_end')
+	.sect	'.text.components.rti_end'
+	.align	2
+	
+; Function rti_end
+.L18:
+rti_end:	.type	func
+	mov	d2,#0
+.L159:
+	j	.L5
+.L5:
+	ret
+.L95:
+	
+__rti_end_function_end:
+	.size	rti_end,__rti_end_function_end-rti_end
+.L62:
+	; End of function
+	
+	.sdecl	'.text.components.rt_components_board_init',code,cluster('rt_components_board_init')
+	.sect	'.text.components.rt_components_board_init'
+	.align	2
+	
+	.global	rt_components_board_init
+; Function rt_components_board_init
+.L20:
+rt_components_board_init:	.type	func
+	movh.a	a15,#@his(__rt_init_rti_board_start)
+.L107:
+	lea	a15,[a15]@los(__rt_init_rti_board_start)
+.L134:
+	j	.L6
+.L7:
+	ld.a	a2,[a15]
+.L135:
+	calli	a2
+.L136:
+	add.a	a15,#4
+.L6:
+	movh.a	a2,#@his(__rt_init_rti_board_end)
+	lea	a2,[a2]@los(__rt_init_rti_board_end)
+.L137:
+	lt.a	d15,a15,a2
+.L138:
+	jne	d15,#0,.L7
+.L139:
+	ret
+.L89:
+	
+__rt_components_board_init_function_end:
+	.size	rt_components_board_init,__rt_components_board_init_function_end-rt_components_board_init
+.L42:
+	; End of function
+	
+	.sdecl	'.text.components.rt_components_init',code,cluster('rt_components_init')
+	.sect	'.text.components.rt_components_init'
+	.align	2
+	
+	.global	rt_components_init
+; Function rt_components_init
+.L22:
+rt_components_init:	.type	func
+	movh.a	a15,#@his(__rt_init_rti_board_end)
+.L108:
+	lea	a15,[a15]@los(__rt_init_rti_board_end)
+.L124:
+	j	.L8
+.L9:
+	ld.a	a2,[a15]
+.L125:
+	calli	a2
+.L126:
+	add.a	a15,#4
+.L8:
+	movh.a	a2,#@his(__rt_init_rti_end)
+	lea	a2,[a2]@los(__rt_init_rti_end)
+.L127:
+	lt.a	d15,a15,a2
+.L128:
+	jne	d15,#0,.L9
+.L129:
+	ret
+.L86:
+	
+__rt_components_init_function_end:
+	.size	rt_components_init,__rt_components_init_function_end-rt_components_init
+.L37:
+	; End of function
+	
+	.sdecl	'.text.components.main_thread_entry',code,cluster('main_thread_entry')
+	.sect	'.text.components.main_thread_entry'
+	.align	2
+	
+	.global	main_thread_entry
+; Function main_thread_entry
+.L24:
+main_thread_entry:	.type	func
+	call	rt_components_init
+.L109:
+	call	main
+.L187:
+	ret
+.L100:
+	
+__main_thread_entry_function_end:
+	.size	main_thread_entry,__main_thread_entry_function_end-main_thread_entry
+.L77:
+	; End of function
+	
+	.sdecl	'.text.components.rt_application_init',code,cluster('rt_application_init')
+	.sect	'.text.components.rt_application_init'
+	.align	2
+	
+	.global	rt_application_init
+; Function rt_application_init
+.L26:
+rt_application_init:	.type	func
+	movh.a	a4,#@his(.1.str)
+	lea	a4,[a4]@los(.1.str)
+.L164:
+	movh.a	a5,#@his(main_thread_entry)
+	lea	a5,[a5]@los(main_thread_entry)
+.L165:
+	mov.a	a6,#0
+.L166:
+	mov	d4,#2048
+.L167:
+	mov	d5,#10
+.L168:
+	mov	d6,#20
+	call	rt_thread_create
+.L110:
+	mov.aa	a4,a2
+.L112:
+	call	rt_thread_startup
+.L111:
+	ret
+.L96:
+	
+__rt_application_init_function_end:
+	.size	rt_application_init,__rt_application_init_function_end-rt_application_init
+.L67:
+	; End of function
+	
+	.sdecl	'.text.components.rtthread_startup',code,cluster('rtthread_startup')
+	.sect	'.text.components.rtthread_startup'
+	.align	2
+	
+	.global	rtthread_startup
+; Function rtthread_startup
+.L28:
+rtthread_startup:	.type	func
+	call	rt_hw_interrupt_disable
+.L173:
+	call	rt_hw_board_init
+.L174:
+	call	rt_show_version
+.L175:
+	call	rt_system_timer_init
+.L176:
+	call	rt_system_scheduler_init
+.L177:
+	call	rt_application_init
+.L178:
+	call	rt_system_timer_thread_init
+.L179:
+	call	rt_thread_idle_init
+.L180:
+	call	rt_system_scheduler_start
+.L181:
+	mov	d2,#0
+.L182:
+	j	.L10
+.L10:
+	ret
+.L99:
+	
+__rtthread_startup_function_end:
+	.size	rtthread_startup,__rtthread_startup_function_end-rtthread_startup
+.L72:
+	; End of function
+	
+	.sdecl	'.rti_fn.0',data,rom,cluster('__rt_init_rti_start'),protect
+	.sect	'.rti_fn.0'
+	.global	__rt_init_rti_start
+	.align	4
+__rt_init_rti_start:	.type	object
+	.size	__rt_init_rti_start,4
+	.word	rti_start
+	.sdecl	'.rti_fn.0.end',data,rom,cluster('__rt_init_rti_board_start'),protect
+	.sect	'.rti_fn.0.end'
+	.global	__rt_init_rti_board_start
+	.align	4
+__rt_init_rti_board_start:	.type	object
+	.size	__rt_init_rti_board_start,4
+	.word	rti_board_start
+	.sdecl	'.rti_fn.1.end',data,rom,cluster('__rt_init_rti_board_end'),protect
+	.sect	'.rti_fn.1.end'
+	.global	__rt_init_rti_board_end
+	.align	4
+__rt_init_rti_board_end:	.type	object
+	.size	__rt_init_rti_board_end,4
+	.word	rti_board_end
+	.sdecl	'.rti_fn.6.end',data,rom,cluster('__rt_init_rti_end'),protect
+	.sect	'.rti_fn.6.end'
+	.global	__rt_init_rti_end
+	.align	4
+__rt_init_rti_end:	.type	object
+	.size	__rt_init_rti_end,4
+	.word	rti_end
+	.sdecl	'.rodata.components..1.str',data,rom
+	.sect	'.rodata.components..1.str'
+.1.str:	.type	object
+	.size	.1.str,5
+	.byte	109,97,105,110
+	.space	1
+	.calls	'__INDIRECT__','rti_start'
+	.calls	'__INDIRECT__','rti_board_start'
+	.calls	'__INDIRECT__','rti_board_end'
+	.calls	'__INDIRECT__','rti_end'
+	.calls	'__INDIRECT__','main_thread_entry'
+	.calls	'rt_components_board_init','__INDIRECT__'
+	.calls	'rt_components_init','__INDIRECT__'
+	.calls	'main_thread_entry','rt_components_init'
+	.calls	'main_thread_entry','main'
+	.calls	'rt_application_init','rt_thread_create'
+	.calls	'rt_application_init','rt_thread_startup'
+	.calls	'rtthread_startup','rt_hw_interrupt_disable'
+	.calls	'rtthread_startup','rt_hw_board_init'
+	.calls	'rtthread_startup','rt_show_version'
+	.calls	'rtthread_startup','rt_system_timer_init'
+	.calls	'rtthread_startup','rt_system_scheduler_init'
+	.calls	'rtthread_startup','rt_application_init'
+	.calls	'rtthread_startup','rt_system_timer_thread_init'
+	.calls	'rtthread_startup','rt_thread_idle_init'
+	.calls	'rtthread_startup','rt_system_scheduler_start'
+	.calls	'rti_start','',0
+	.calls	'rti_board_start','',0
+	.calls	'rti_board_end','',0
+	.calls	'rti_end','',0
+	.calls	'rt_components_board_init','',0
+	.calls	'rt_components_init','',0
+	.calls	'main_thread_entry','',0
+	.calls	'rt_application_init','',0
+	.extern	rt_system_timer_init
+	.extern	rt_system_timer_thread_init
+	.extern	rt_thread_create
+	.extern	rt_thread_startup
+	.extern	rt_thread_idle_init
+	.extern	rt_system_scheduler_init
+	.extern	rt_system_scheduler_start
+	.extern	rt_show_version
+	.extern	rt_hw_interrupt_disable
+	.extern	rt_hw_board_init
+	.extern	main
+	.extern	__INDIRECT__
+	.calls	'rtthread_startup','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L30:
+	.word	2071
+	.half	3
+	.word	.L31
+	.byte	4
+.L29:
+	.byte	1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L32
+	.byte	2
+	.byte	'rt_system_timer_init',0,1,83,6,1,1,1,1,2
+	.byte	'rt_system_timer_thread_init',0,1,84,6,1,1,1,1,3
+	.byte	'char',0,1,6,4,8
+	.word	279
+	.byte	5,7,0,3
+	.byte	'unsigned char',0,1,8,6
+	.word	.L113-.L30
+.L113:
+	.byte	7
+	.byte	'rt_list_node',0,2,229,2,8,8,8
+	.byte	'next',0
+	.word	313
+	.byte	4,2,35,0,8
+	.byte	'prev',0
+	.word	313
+	.byte	4,2,35,4,0,9
+	.byte	'void',0
+.L101:
+	.byte	6
+	.word	366
+	.byte	3
+	.byte	'unsigned int',0,4,7,3
+	.byte	'long int',0,4,5,3
+	.byte	'unsigned long int',0,4,7,7
+	.byte	'rt_object',0,2,131,3,8,20,8
+	.byte	'name',0
+	.word	287
+	.byte	8,2,35,0,8
+	.byte	'type',0
+	.word	296
+	.byte	1,2,35,8,8
+	.byte	'flag',0
+	.word	296
+	.byte	1,2,35,9,8
+	.byte	'list',0
+	.word	318
+	.byte	8,2,35,12,0,4,8
+	.word	318
+	.byte	5,0,0,10,1,1,11
+	.word	372
+	.byte	0,6
+	.word	508
+	.byte	7
+	.byte	'rt_timer',0,2,236,3,8,44,8
+	.byte	'parent',0
+	.word	426
+	.byte	20,2,35,0,8
+	.byte	'row',0
+	.word	499
+	.byte	8,2,35,20,8
+	.byte	'timeout_func',0
+	.word	517
+	.byte	4,2,35,28,8
+	.byte	'parameter',0
+	.word	372
+	.byte	4,2,35,32,8
+	.byte	'init_tick',0
+	.word	377
+	.byte	4,2,35,36,8
+	.byte	'timeout_tick',0
+	.word	377
+	.byte	4,2,35,40,0,10,1,1,11
+	.word	.L114-.L30
+	.byte	0,6
+	.word	649
+	.byte	7
+	.byte	'rt_thread',0,2,213,4,8,128,1,8
+	.byte	'name',0
+	.word	287
+	.byte	8,2,35,0,8
+	.byte	'type',0
+	.word	296
+	.byte	1,2,35,8,8
+	.byte	'flags',0
+	.word	296
+	.byte	1,2,35,9,8
+	.byte	'list',0
+	.word	318
+	.byte	8,2,35,12,8
+	.byte	'tlist',0
+	.word	318
+	.byte	8,2,35,20,8
+	.byte	'sp',0
+	.word	372
+	.byte	4,2,35,28,8
+	.byte	'entry',0
+	.word	372
+	.byte	4,2,35,32,8
+	.byte	'parameter',0
+	.word	372
+	.byte	4,2,35,36,8
+	.byte	'stack_addr',0
+	.word	372
+	.byte	4,2,35,40,8
+	.byte	'stack_size',0
+	.word	377
+	.byte	4,2,35,44,8
+	.byte	'error',0
+	.word	393
+	.byte	4,2,35,48,8
+	.byte	'stat',0
+	.word	296
+	.byte	1,2,35,52,8
+	.byte	'current_priority',0
+	.word	296
+	.byte	1,2,35,53,8
+	.byte	'init_priority',0
+	.word	296
+	.byte	1,2,35,54,8
+	.byte	'number_mask',0
+	.word	377
+	.byte	4,2,35,56,8
+	.byte	'event_set',0
+	.word	377
+	.byte	4,2,35,60,8
+	.byte	'event_info',0
+	.word	296
+	.byte	1,2,35,64,8
+	.byte	'init_tick',0
+	.word	405
+	.byte	4,2,35,66,8
+	.byte	'remaining_tick',0
+	.word	405
+	.byte	4,2,35,70,8
+	.byte	'thread_timer',0
+	.word	522
+	.byte	44,2,35,76,8
+	.byte	'cleanup',0
+	.word	658
+	.byte	4,2,35,120,8
+	.byte	'user_data',0
+	.word	405
+	.byte	4,2,35,124,0
+.L114:
+	.byte	6
+	.word	663
+.L97:
+	.byte	12
+	.byte	'rt_thread_t',0,2,160,5,27
+	.word	1078
+	.byte	13
+	.word	279
+	.byte	6
+	.word	1104
+	.byte	14
+	.byte	'rt_thread_create',0,1,131,1,13
+	.word	1083
+	.byte	1,1,1,1,15
+	.byte	'name',0,1,131,1,42
+	.word	1109
+	.byte	15
+	.byte	'entry',0,1,132,1,37
+	.word	517
+	.byte	15
+	.byte	'parameter',0,1,133,1,42
+	.word	372
+	.byte	15
+	.byte	'stack_size',0,1,134,1,42
+	.word	377
+	.byte	15
+	.byte	'priority',0,1,135,1,42
+	.word	296
+	.byte	15
+	.byte	'tick',0,1,136,1,42
+	.word	377
+	.byte	0,6
+	.word	663
+	.byte	14
+	.byte	'rt_thread_startup',0,1,139,1,10
+	.word	393
+	.byte	1,1,1,1,15
+	.byte	'thread',0,1,139,1,40
+	.word	1083
+	.byte	0,2
+	.byte	'rt_thread_idle_init',0,1,166,1,6,1,1,1,1,2
+	.byte	'rt_system_scheduler_init',0,1,177,1,6,1,1,1,1,2
+	.byte	'rt_system_scheduler_start',0,1,178,1,6,1,1,1,1
+.L91:
+	.byte	3
+	.byte	'int',0,4,5,16
+	.word	1396
+	.byte	1,1,6
+	.word	1403
+	.byte	12
+	.byte	'init_fn_t',0,2,211,1,15
+	.word	1410
+	.byte	17
+	.word	1415
+	.byte	13
+	.word	1434
+.L87:
+	.byte	6
+	.word	1439
+	.byte	6
+	.word	1403
+	.byte	2
+	.byte	'rt_show_version',0,1,190,4,6,1,1,1,1,18
+	.byte	'rt_hw_interrupt_disable',0,3,105,11
+	.word	393
+	.byte	1,1,1,1,2
+	.byte	'rt_hw_board_init',0,4,134,1,6,1,1,1,1,18
+	.byte	'main',0,4,175,1,16
+	.word	1396
+	.byte	1,1,1,1,19
+	.byte	'__INDIRECT__',0,4,1,1,1,1,1,12
+	.byte	'__size_t',0,4,1,1
+	.word	377
+	.byte	20,1,6
+	.word	1596
+	.byte	12
+	.byte	'__codeptr',0,4,1,1
+	.word	1598
+	.byte	12
+	.byte	'__intptr_t',0,4,1,1
+	.word	1396
+	.byte	12
+	.byte	'__uintptr_t',0,4,1,1
+	.word	377
+	.byte	12
+	.byte	'rt_uint8_t',0,2,69,41
+	.word	296
+	.byte	3
+	.byte	'unsigned short int',0,2,7,12
+	.byte	'rt_uint16_t',0,2,70,41
+	.word	1679
+	.byte	12
+	.byte	'rt_uint32_t',0,2,71,41
+	.word	377
+	.byte	12
+	.byte	'rt_base_t',0,2,83,41
+	.word	393
+	.byte	12
+	.byte	'rt_ubase_t',0,2,84,41
+	.word	405
+	.byte	12
+	.byte	'rt_err_t',0,2,86,41
+	.word	393
+	.byte	12
+	.byte	'rt_tick_t',0,2,88,41
+	.word	377
+	.byte	12
+	.byte	'rt_size_t',0,2,90,41
+	.word	405
+	.byte	12
+	.byte	'rt_list_t',0,2,234,2,29
+	.word	318
+	.byte	6
+	.word	.L115-.L30
+.L115:
+	.byte	7
+	.byte	'rt_slist_node',0,2,239,2,8,4,8
+	.byte	'next',0
+	.word	1850
+	.byte	4,2,35,0,0,12
+	.byte	'rt_slist_t',0,2,243,2,30
+	.word	1855
+	.byte	12
+	.byte	'uint16_t',0,5,246,1,41
+	.word	1679
+	.byte	12
+	.byte	'uint32_t',0,5,254,1,41
+	.word	377
+	.byte	12
+	.byte	'time_t',0,6,44,25
+	.word	405
+	.byte	12
+	.byte	'fd_mask',0,7,39,17
+	.word	393
+	.byte	16
+	.word	393
+	.byte	1,1,6
+	.word	1977
+	.byte	12
+	.byte	'syscall_func',0,8,18,16
+	.word	1984
+	.byte	10,1,1,11
+	.word	1396
+	.byte	11
+	.word	372
+	.byte	0,6
+	.word	2010
+	.byte	12
+	.byte	'rt_isr_handler_t',0,3,73,16
+	.word	2024
+.L103:
+	.byte	13
+	.word	1415
+.L104:
+	.byte	13
+	.word	1415
+.L105:
+	.byte	13
+	.word	1415
+.L106:
+	.byte	13
+	.word	1415
+	.byte	0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L31:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,46,0,3,8,58,15,59,15,57,15,54,15,39,12,63,12,60,12,0,0
+	.byte	3,36,0,3,8,11,15,62,15,0,0,4,1,1,11,15,73,19,0,0,5,33,0,47,15,0,0,6,15,0,73,19,0,0,7,19,1,3,8,58,15,59
+	.byte	15,57,15,11,15,0,0,8,13,0,3,8,73,19,11,15,56,9,0,0,9,59,0,3,8,0,0,10,21,1,54,15,39,12,0,0,11,5,0,73,19
+	.byte	0,0,12,22,0,3,8,58,15,59,15,57,15,73,19,0,0,13,38,0,73,19,0,0,14,46,1,3,8,58,15,59,15,57,15,73,19,54,15
+	.byte	39,12,63,12,60,12,0,0,15,5,0,3,8,58,15,59,15,57,15,73,19,0,0,16,21,0,73,19,54,15,39,12,0,0,17,53,0,73
+	.byte	19,0,0,18,46,0,3,8,58,15,59,15,57,15,73,19,54,15,39,12,63,12,60,12,0,0,19,46,0,3,8,58,15,59,15,57,15,54
+	.byte	15,63,12,60,12,0,0,20,21,0,54,15,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L32:
+	.word	.L117-.L116
+.L116:
+	.half	3
+	.word	.L119-.L118
+.L118:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'E:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include',0
+	.byte	'E:\\AURIX-Studio-1.10.2\\tools\\Compilers\\Tasking_1.1r8\\ctc\\include\\',0
+	.byte	'E:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\components\\\\finsh',0
+	.byte	0
+	.byte	'rtthread.h',0,1,0,0
+	.byte	'rtdef.h',0,1,0,0
+	.byte	'rthw.h',0,1,0,0
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0,0,0,0
+	.byte	'stdint.h',0,2,0,0
+	.byte	'time.h',0,2,0,0
+	.byte	'E:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include\\libc\\libc_fdset.h',0
+	.byte	0,0,0
+	.byte	'finsh_api.h',0,3,0,0,0
+.L119:
+.L117:
+	.sdecl	'.debug_info',debug,cluster('rt_components_init')
+	.sect	'.debug_info'
+.L33:
+	.word	288
+	.half	3
+	.word	.L34
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L36,.L35
+	.byte	2
+	.word	.L29
+	.byte	3
+	.byte	'rt_components_init',0,1,107,6,1,1,1
+	.word	.L22,.L86,.L21
+	.byte	4
+	.word	.L22,.L86
+	.byte	5
+	.byte	'fn_ptr',0,1,121,31
+	.word	.L87,.L88
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_components_init')
+	.sect	'.debug_abbrev'
+.L34:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,11,1,17,1,18,1,0,0,5,52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_components_init')
+	.sect	'.debug_line'
+.L35:
+	.word	.L121-.L120
+.L120:
+	.half	3
+	.word	.L123-.L122
+.L122:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0,0,0,0,0
+.L123:
+	.byte	5,20,7,0,5,2
+	.word	.L22
+	.byte	3,250,0,1,5,72,9
+	.half	.L124-.L22
+	.byte	1,5,10,9
+	.half	.L9-.L124
+	.byte	3,2,1,5,18,9
+	.half	.L125-.L9
+	.byte	1,5,81,9
+	.half	.L126-.L125
+	.byte	3,126,1,5,55,9
+	.half	.L8-.L126
+	.byte	1,5,52,9
+	.half	.L127-.L8
+	.byte	1,5,72,9
+	.half	.L128-.L127
+	.byte	1,5,1,7,9
+	.half	.L129-.L128
+	.byte	3,5,1,7,9
+	.half	.L37-.L129
+	.byte	0,1,1
+.L121:
+	.sdecl	'.debug_ranges',debug,cluster('rt_components_init')
+	.sect	'.debug_ranges'
+.L36:
+	.word	-1,.L22,0,.L37-.L22,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_components_board_init')
+	.sect	'.debug_info'
+.L38:
+	.word	294
+	.half	3
+	.word	.L39
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L41,.L40
+	.byte	2
+	.word	.L29
+	.byte	3
+	.byte	'rt_components_board_init',0,1,83,6,1,1,1
+	.word	.L20,.L89,.L19
+	.byte	4
+	.word	.L20,.L89
+	.byte	5
+	.byte	'fn_ptr',0,1,95,31
+	.word	.L87,.L90
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_components_board_init')
+	.sect	'.debug_abbrev'
+.L39:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,11,1,17,1,18,1,0,0,5,52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_components_board_init')
+	.sect	'.debug_line'
+.L40:
+	.word	.L131-.L130
+.L130:
+	.half	3
+	.word	.L133-.L132
+.L132:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0,0,0,0,0
+.L133:
+	.byte	5,20,7,0,5,2
+	.word	.L20
+	.byte	3,224,0,1,5,80,9
+	.half	.L134-.L20
+	.byte	1,5,10,9
+	.half	.L7-.L134
+	.byte	3,2,1,5,18,9
+	.half	.L135-.L7
+	.byte	1,5,88,9
+	.half	.L136-.L135
+	.byte	3,126,1,5,57,9
+	.half	.L6-.L136
+	.byte	1,5,54,9
+	.half	.L137-.L6
+	.byte	1,5,80,9
+	.half	.L138-.L137
+	.byte	1,5,1,7,9
+	.half	.L139-.L138
+	.byte	3,5,1,7,9
+	.half	.L42-.L139
+	.byte	0,1,1
+.L131:
+	.sdecl	'.debug_ranges',debug,cluster('rt_components_board_init')
+	.sect	'.debug_ranges'
+.L41:
+	.word	-1,.L20,0,.L42-.L20,0,0
+	.sdecl	'.debug_info',debug,cluster('rti_start')
+	.sect	'.debug_info'
+.L43:
+	.word	262
+	.half	3
+	.word	.L44
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L46,.L45
+	.byte	2
+	.word	.L29
+	.byte	3
+	.byte	'rti_start',0,1,56,12
+	.word	.L91
+	.byte	1,1
+	.word	.L12,.L92,.L11
+	.byte	4
+	.word	.L12,.L92
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rti_start')
+	.sect	'.debug_abbrev'
+.L44:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rti_start')
+	.sect	'.debug_line'
+.L45:
+	.word	.L141-.L140
+.L140:
+	.half	3
+	.word	.L143-.L142
+.L142:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0,0,0,0,0
+.L143:
+	.byte	5,12,7,0,5,2
+	.word	.L12
+	.byte	3,57,1,5,5,9
+	.half	.L144-.L12
+	.byte	1,5,1,9
+	.half	.L2-.L144
+	.byte	3,1,1,7,9
+	.half	.L47-.L2
+	.byte	0,1,1
+.L141:
+	.sdecl	'.debug_ranges',debug,cluster('rti_start')
+	.sect	'.debug_ranges'
+.L46:
+	.word	-1,.L12,0,.L47-.L12,0,0
+	.sdecl	'.debug_info',debug,cluster('rti_board_start')
+	.sect	'.debug_info'
+.L48:
+	.word	268
+	.half	3
+	.word	.L49
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L51,.L50
+	.byte	2
+	.word	.L29
+	.byte	3
+	.byte	'rti_board_start',0,1,62,12
+	.word	.L91
+	.byte	1,1
+	.word	.L14,.L93,.L13
+	.byte	4
+	.word	.L14,.L93
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rti_board_start')
+	.sect	'.debug_abbrev'
+.L49:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rti_board_start')
+	.sect	'.debug_line'
+.L50:
+	.word	.L146-.L145
+.L145:
+	.half	3
+	.word	.L148-.L147
+.L147:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0,0,0,0,0
+.L148:
+	.byte	5,12,7,0,5,2
+	.word	.L14
+	.byte	3,63,1,5,5,9
+	.half	.L149-.L14
+	.byte	1,5,1,9
+	.half	.L3-.L149
+	.byte	3,1,1,7,9
+	.half	.L52-.L3
+	.byte	0,1,1
+.L146:
+	.sdecl	'.debug_ranges',debug,cluster('rti_board_start')
+	.sect	'.debug_ranges'
+.L51:
+	.word	-1,.L14,0,.L52-.L14,0,0
+	.sdecl	'.debug_info',debug,cluster('rti_board_end')
+	.sect	'.debug_info'
+.L53:
+	.word	266
+	.half	3
+	.word	.L54
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L56,.L55
+	.byte	2
+	.word	.L29
+	.byte	3
+	.byte	'rti_board_end',0,1,68,12
+	.word	.L91
+	.byte	1,1
+	.word	.L16,.L94,.L15
+	.byte	4
+	.word	.L16,.L94
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rti_board_end')
+	.sect	'.debug_abbrev'
+.L54:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rti_board_end')
+	.sect	'.debug_line'
+.L55:
+	.word	.L151-.L150
+.L150:
+	.half	3
+	.word	.L153-.L152
+.L152:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0,0,0,0,0
+.L153:
+	.byte	5,12,7,0,5,2
+	.word	.L16
+	.byte	3,197,0,1,5,5,9
+	.half	.L154-.L16
+	.byte	1,5,1,9
+	.half	.L4-.L154
+	.byte	3,1,1,7,9
+	.half	.L57-.L4
+	.byte	0,1,1
+.L151:
+	.sdecl	'.debug_ranges',debug,cluster('rti_board_end')
+	.sect	'.debug_ranges'
+.L56:
+	.word	-1,.L16,0,.L57-.L16,0,0
+	.sdecl	'.debug_info',debug,cluster('rti_end')
+	.sect	'.debug_info'
+.L58:
+	.word	260
+	.half	3
+	.word	.L59
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L61,.L60
+	.byte	2
+	.word	.L29
+	.byte	3
+	.byte	'rti_end',0,1,74,12
+	.word	.L91
+	.byte	1,1
+	.word	.L18,.L95,.L17
+	.byte	4
+	.word	.L18,.L95
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rti_end')
+	.sect	'.debug_abbrev'
+.L59:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rti_end')
+	.sect	'.debug_line'
+.L60:
+	.word	.L156-.L155
+.L155:
+	.half	3
+	.word	.L158-.L157
+.L157:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0,0,0,0,0
+.L158:
+	.byte	5,12,7,0,5,2
+	.word	.L18
+	.byte	3,203,0,1,5,5,9
+	.half	.L159-.L18
+	.byte	1,5,1,9
+	.half	.L5-.L159
+	.byte	3,1,1,7,9
+	.half	.L62-.L5
+	.byte	0,1,1
+.L156:
+	.sdecl	'.debug_ranges',debug,cluster('rti_end')
+	.sect	'.debug_ranges'
+.L61:
+	.word	-1,.L18,0,.L62-.L18,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_application_init')
+	.sect	'.debug_info'
+.L63:
+	.word	288
+	.half	3
+	.word	.L64
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L66,.L65
+	.byte	2
+	.word	.L29
+	.byte	3
+	.byte	'rt_application_init',0,1,196,1,6,1,1,1
+	.word	.L26,.L96,.L25
+	.byte	4
+	.word	.L26,.L96
+	.byte	5
+	.byte	'tid',0,1,198,1,17
+	.word	.L97,.L98
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_application_init')
+	.sect	'.debug_abbrev'
+.L64:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,11,1,17,1,18,1,0,0,5,52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_application_init')
+	.sect	'.debug_line'
+.L65:
+	.word	.L161-.L160
+.L160:
+	.half	3
+	.word	.L163-.L162
+.L162:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0,0,0,0,0
+.L163:
+	.byte	5,28,7,0,5,2
+	.word	.L26
+	.byte	3,200,1,1,5,36,9
+	.half	.L164-.L26
+	.byte	1,5,55,9
+	.half	.L165-.L164
+	.byte	1,5,28,9
+	.half	.L166-.L165
+	.byte	3,1,1,5,55,9
+	.half	.L167-.L166
+	.byte	1,5,80,9
+	.half	.L168-.L167
+	.byte	1,5,23,9
+	.half	.L110-.L168
+	.byte	3,14,1,5,1,9
+	.half	.L111-.L110
+	.byte	3,1,1,7,9
+	.half	.L67-.L111
+	.byte	0,1,1
+.L161:
+	.sdecl	'.debug_ranges',debug,cluster('rt_application_init')
+	.sect	'.debug_ranges'
+.L66:
+	.word	-1,.L26,0,.L67-.L26,0,0
+	.sdecl	'.debug_info',debug,cluster('rtthread_startup')
+	.sect	'.debug_info'
+.L68:
+	.word	271
+	.half	3
+	.word	.L69
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L71,.L70
+	.byte	2
+	.word	.L29
+	.byte	3
+	.byte	'rtthread_startup',0,1,219,1,5
+	.word	.L91
+	.byte	1,1,1
+	.word	.L28,.L99,.L27
+	.byte	4
+	.word	.L28,.L99
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rtthread_startup')
+	.sect	'.debug_abbrev'
+.L69:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rtthread_startup')
+	.sect	'.debug_line'
+.L70:
+	.word	.L170-.L169
+.L169:
+	.half	3
+	.word	.L172-.L171
+.L171:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0,0,0,0,0
+.L172:
+	.byte	5,28,7,0,5,2
+	.word	.L28
+	.byte	3,220,1,1,5,21,9
+	.half	.L173-.L28
+	.byte	3,5,1,5,20,9
+	.half	.L174-.L173
+	.byte	3,3,1,5,25,9
+	.half	.L175-.L174
+	.byte	3,3,1,5,29,9
+	.half	.L176-.L175
+	.byte	3,3,1,5,24,9
+	.half	.L177-.L176
+	.byte	3,8,1,5,32,9
+	.half	.L178-.L177
+	.byte	3,3,1,5,24,9
+	.half	.L179-.L178
+	.byte	3,3,1,5,30,9
+	.half	.L180-.L179
+	.byte	3,7,1,5,12,9
+	.half	.L181-.L180
+	.byte	3,3,1,5,5,9
+	.half	.L182-.L181
+	.byte	1,5,1,9
+	.half	.L10-.L182
+	.byte	3,1,1,7,9
+	.half	.L72-.L10
+	.byte	0,1,1
+.L170:
+	.sdecl	'.debug_ranges',debug,cluster('rtthread_startup')
+	.sect	'.debug_ranges'
+.L71:
+	.word	-1,.L28,0,.L72-.L28,0,0
+	.sdecl	'.debug_info',debug,cluster('main_thread_entry')
+	.sect	'.debug_info'
+.L73:
+	.word	291
+	.half	3
+	.word	.L74
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L76,.L75
+	.byte	2
+	.word	.L29
+	.byte	3
+	.byte	'main_thread_entry',0,1,173,1,6,1,1,1
+	.word	.L24,.L100,.L23
+	.byte	4
+	.byte	'parameter',0,1,173,1,30
+	.word	.L101,.L102
+	.byte	5
+	.word	.L24,.L100
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('main_thread_entry')
+	.sect	'.debug_abbrev'
+.L74:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('main_thread_entry')
+	.sect	'.debug_line'
+.L75:
+	.word	.L184-.L183
+.L183:
+	.half	3
+	.word	.L186-.L185
+.L185:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0,0,0,0,0
+.L186:
+	.byte	5,23,7,0,5,2
+	.word	.L24
+	.byte	3,178,1,1,5,9,9
+	.half	.L109-.L24
+	.byte	3,13,1,5,1,9
+	.half	.L187-.L109
+	.byte	3,2,1,7,9
+	.half	.L77-.L187
+	.byte	0,1,1
+.L184:
+	.sdecl	'.debug_ranges',debug,cluster('main_thread_entry')
+	.sect	'.debug_ranges'
+.L76:
+	.word	-1,.L24,0,.L77-.L24,0,0
+	.sdecl	'.debug_info',debug,cluster('__rt_init_rti_start')
+	.sect	'.debug_info'
+.L78:
+	.word	247
+	.half	3
+	.word	.L79
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L29
+	.byte	3
+	.byte	'__rt_init_rti_start',0,4,60,1
+	.word	.L103
+	.byte	1,5,3
+	.word	__rt_init_rti_start
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('__rt_init_rti_start')
+	.sect	'.debug_abbrev'
+.L79:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('__rt_init_rti_board_start')
+	.sect	'.debug_info'
+.L80:
+	.word	253
+	.half	3
+	.word	.L81
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L29
+	.byte	3
+	.byte	'__rt_init_rti_board_start',0,4,66,1
+	.word	.L104
+	.byte	1,5,3
+	.word	__rt_init_rti_board_start
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('__rt_init_rti_board_start')
+	.sect	'.debug_abbrev'
+.L81:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('__rt_init_rti_board_end')
+	.sect	'.debug_info'
+.L82:
+	.word	251
+	.half	3
+	.word	.L83
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L29
+	.byte	3
+	.byte	'__rt_init_rti_board_end',0,4,72,1
+	.word	.L105
+	.byte	1,5,3
+	.word	__rt_init_rti_board_end
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('__rt_init_rti_board_end')
+	.sect	'.debug_abbrev'
+.L83:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('__rt_init_rti_end')
+	.sect	'.debug_info'
+.L84:
+	.word	245
+	.half	3
+	.word	.L85
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/components.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L29
+	.byte	3
+	.byte	'__rt_init_rti_end',0,4,78,1
+	.word	.L106
+	.byte	1,5,3
+	.word	__rt_init_rti_end
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('__rt_init_rti_end')
+	.sect	'.debug_abbrev'
+.L85:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_loc',debug,cluster('main_thread_entry')
+	.sect	'.debug_loc'
+.L23:
+	.word	-1,.L24,0,.L100-.L24
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L102:
+	.word	-1,.L24,0,.L109-.L24
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_application_init')
+	.sect	'.debug_loc'
+.L25:
+	.word	-1,.L26,0,.L96-.L26
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L98:
+	.word	-1,.L26,.L110-.L26,.L111-.L26
+	.half	1
+	.byte	98
+	.word	.L112-.L26,.L111-.L26
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_components_board_init')
+	.sect	'.debug_loc'
+.L90:
+	.word	-1,.L20,.L107-.L20,.L89-.L20
+	.half	1
+	.byte	111
+	.word	0,0
+.L19:
+	.word	-1,.L20,0,.L89-.L20
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_components_init')
+	.sect	'.debug_loc'
+.L88:
+	.word	-1,.L22,.L108-.L22,.L86-.L22
+	.half	1
+	.byte	111
+	.word	0,0
+.L21:
+	.word	-1,.L22,0,.L86-.L22
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rti_board_end')
+	.sect	'.debug_loc'
+.L15:
+	.word	-1,.L16,0,.L94-.L16
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rti_board_start')
+	.sect	'.debug_loc'
+.L13:
+	.word	-1,.L14,0,.L93-.L14
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rti_end')
+	.sect	'.debug_loc'
+.L17:
+	.word	-1,.L18,0,.L95-.L18
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rti_start')
+	.sect	'.debug_loc'
+.L11:
+	.word	-1,.L12,0,.L92-.L12
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rtthread_startup')
+	.sect	'.debug_loc'
+.L27:
+	.word	-1,.L28,0,.L99-.L28
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L188:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('rti_start')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L188,.L12,.L92-.L12
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('rti_board_start')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L188,.L14,.L93-.L14
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('rti_board_end')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L188,.L16,.L94-.L16
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('rti_end')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L188,.L18,.L95-.L18
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('rt_components_board_init')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L188,.L20,.L89-.L20
+	.sdecl	'.debug_frame',debug,cluster('rt_components_init')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L188,.L22,.L86-.L22
+	.sdecl	'.debug_frame',debug,cluster('main_thread_entry')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L188,.L24,.L100-.L24
+	.sdecl	'.debug_frame',debug,cluster('rt_application_init')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L188,.L26,.L96-.L26
+	.sdecl	'.debug_frame',debug,cluster('rtthread_startup')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L188,.L28,.L99-.L28
+	; Module end

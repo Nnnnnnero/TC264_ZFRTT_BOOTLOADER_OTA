@@ -1,0 +1,3607 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f cc2476a --dep-file=mem.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc26xb -D__CPU_TC26XB__ --core=tc1.6.x --fp-model=+float -D__CPU__=tc26xb -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\CODE -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\FAL -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\FAL\\\\inc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Configurations -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Platform -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Sfr -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B\\\\_Reg -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If\\\\Ccu6If -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\StdIf -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Bsp -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Comm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\General -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Math -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Time -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Asc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Lin -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Spi -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Icu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmBc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmHl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TPwm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TimerWithTrigger -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Cam -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\CStart -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Irq -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Trap -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Dma -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Dsadc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Rdc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Dts -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Eray -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Phy_Pef7071 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Crc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Fft -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\IncrEnc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Pwm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\PwmHl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim\\\\In -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Pwm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\PwmHl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Trig -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Hssl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\I2c -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Driver -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Msc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Can -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Io -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Psi5 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Psi5s -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiMaster -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiSlave -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Sent -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Adc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Impl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\DataHandling -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\InternalMux -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_PinMap -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\bsp -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\components -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\components\\\\finsh -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include\\\\libc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\libcpu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_libraries\\\\board -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_libraries\\\\common -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_peripheral -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\sfud -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\sfud\\\\inc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\USER -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o Libraries/rtthread_libraries/src/mem.src ../Libraries/rtthread_libraries/src/mem.c"
+	.compiler_name		"ctc"
+	;source	'../Libraries/rtthread_libraries/src/mem.c'
+
+	
+$TC16X
+	
+	.sdecl	'.text.mem.rt_malloc_sethook',code,cluster('rt_malloc_sethook')
+	.sect	'.text.mem.rt_malloc_sethook'
+	.align	2
+	
+	.global	rt_malloc_sethook
+; Function rt_malloc_sethook
+.L72:
+rt_malloc_sethook:	.type	func
+	movh.a	a15,#@his(rt_malloc_hook)
+	lea	a15,[a15]@los(rt_malloc_hook)
+.L540:
+	st.a	[a15],a4
+.L541:
+	ret
+.L205:
+	
+__rt_malloc_sethook_function_end:
+	.size	rt_malloc_sethook,__rt_malloc_sethook_function_end-rt_malloc_sethook
+.L129:
+	; End of function
+	
+	.sdecl	'.text.mem.rt_free_sethook',code,cluster('rt_free_sethook')
+	.sect	'.text.mem.rt_free_sethook'
+	.align	2
+	
+	.global	rt_free_sethook
+; Function rt_free_sethook
+.L74:
+rt_free_sethook:	.type	func
+	movh.a	a15,#@his(rt_free_hook)
+	lea	a15,[a15]@los(rt_free_hook)
+.L546:
+	st.a	[a15],a4
+.L547:
+	ret
+.L208:
+	
+__rt_free_sethook_function_end:
+	.size	rt_free_sethook,__rt_free_sethook_function_end-rt_free_sethook
+.L134:
+	; End of function
+	
+	.sdecl	'.text.mem.plug_holes',code,cluster('plug_holes')
+	.sect	'.text.mem.plug_holes'
+	.align	2
+	
+; Function plug_holes
+.L76:
+plug_holes:	.type	func
+	movh.a	a15,#@his(heap_ptr)
+	lea	a15,[a15]@los(heap_ptr)
+	ld.a	a15,[a15]
+.L552:
+	ld.w	d15,[a4]4
+.L553:
+	addsc.a	a15,a15,d15,#0
+.L222:
+	jeq.a	a4,a15,.L2
+.L554:
+	ld.hu	d15,[a15]2
+.L555:
+	jne	d15,#0,.L3
+.L556:
+	movh.a	a2,#@his(heap_end)
+	lea	a2,[a2]@los(heap_end)
+	ld.a	a2,[a2]
+.L557:
+	jeq.a	a15,a2,.L4
+.L558:
+	movh.a	a2,#@his(lfree)
+	lea	a2,[a2]@los(lfree)
+	ld.a	a2,[a2]
+.L559:
+	jne.a	a2,a15,.L5
+.L560:
+	movh.a	a2,#@his(lfree)
+	lea	a2,[a2]@los(lfree)
+.L561:
+	st.a	[a2],a4
+.L5:
+	ld.w	d15,[a15]4
+.L562:
+	st.w	[a4]4,d15
+.L563:
+	movh.a	a2,#@his(heap_ptr)
+	lea	a2,[a2]@los(heap_ptr)
+	ld.a	a2,[a2]
+.L564:
+	ld.w	d15,[a15]4
+.L565:
+	addsc.a	a15,a2,d15,#0
+.L223:
+	movh.a	a2,#@his(heap_ptr)
+	lea	a2,[a2]@los(heap_ptr)
+	ld.a	a2,[a2]
+.L566:
+	sub.a	a2,a4,a2
+	mov.d	d15,a2
+.L567:
+	st.w	[a15]8,d15
+.L4:
+.L3:
+.L2:
+	movh.a	a15,#@his(heap_ptr)
+	lea	a15,[a15]@los(heap_ptr)
+	ld.a	a15,[a15]
+.L568:
+	ld.w	d15,[a4]8
+.L569:
+	addsc.a	a2,a15,d15,#0
+.L224:
+	jeq.a	a2,a4,.L6
+.L570:
+	ld.hu	d15,[a2]2
+.L571:
+	jne	d15,#0,.L7
+.L572:
+	movh.a	a15,#@his(lfree)
+	lea	a15,[a15]@los(lfree)
+	ld.a	a15,[a15]
+.L573:
+	jne.a	a15,a4,.L8
+.L574:
+	movh.a	a15,#@his(lfree)
+	lea	a15,[a15]@los(lfree)
+.L575:
+	st.a	[a15],a2
+.L8:
+	ld.w	d15,[a4]4
+.L576:
+	st.w	[a2]4,d15
+.L577:
+	movh.a	a15,#@his(heap_ptr)
+	lea	a15,[a15]@los(heap_ptr)
+	ld.a	a15,[a15]
+.L578:
+	ld.w	d15,[a4]4
+.L579:
+	addsc.a	a15,a15,d15,#0
+.L580:
+	movh.a	a4,#@his(heap_ptr)
+.L221:
+	lea	a4,[a4]@los(heap_ptr)
+	ld.a	a4,[a4]
+.L581:
+	sub.a	a2,a2,a4
+.L225:
+	mov.d	d15,a2
+.L582:
+	st.w	[a15]8,d15
+.L7:
+.L6:
+	ret
+.L211:
+	
+__plug_holes_function_end:
+	.size	plug_holes,__plug_holes_function_end-plug_holes
+.L139:
+	; End of function
+	
+	.sdecl	'.text.mem.rt_system_heap_init',code,cluster('rt_system_heap_init')
+	.sect	'.text.mem.rt_system_heap_init'
+	.align	2
+	
+	.global	rt_system_heap_init
+; Function rt_system_heap_init
+.L78:
+rt_system_heap_init:	.type	func
+	sub.a	a10,#8
+.L226:
+	mov.d	d15,a4
+.L229:
+	add	d15,#4
+.L230:
+	add	d15,#-1
+	insert	d1,d15,#0,#0,#2
+.L231:
+	mov.d	d0,a5
+.L232:
+	insert	d2,d0,#0,#0,#2
+.L234:
+	mov	d15,#24
+.L311:
+	jge.u	d15,d2,.L9
+.L312:
+	add	d0,d2,#-24
+.L233:
+	jlt.u	d0,d1,.L10
+.L313:
+	movh.a	a15,#@his(mem_size_aligned)
+	lea	a15,[a15]@los(mem_size_aligned)
+.L314:
+	sub	d0,d2,d1
+.L315:
+	add	d0,d0,#-24
+.L316:
+	st.w	[a15],d0
+.L317:
+	j	.L11
+.L10:
+.L9:
+	mov.d	d15,a4
+.L235:
+	st.w	[a10],d15
+.L318:
+	mov.d	d15,a5
+.L236:
+	st.w	[a10]4,d15
+.L319:
+	movh.a	a4,#@his(.1.str)
+.L227:
+	lea	a4,[a4]@los(.1.str)
+	call	rt_kprintf
+.L228:
+	j	.L12
+.L11:
+	movh.a	a15,#@his(heap_ptr)
+	lea	a15,[a15]@los(heap_ptr)
+.L320:
+	st.w	[a15],d1
+.L321:
+	mov.a	a15,d1
+.L241:
+	mov	d0,#7840
+.L322:
+	st.h	[a15],d0
+.L323:
+	sub	d0,d2,d1
+	add	d0,d0,#-24
+.L324:
+	add	d15,d0,#12
+.L325:
+	st.w	[a15]4,d15
+.L326:
+	mov	d15,#0
+.L327:
+	st.w	[a15]8,d15
+.L328:
+	mov	d15,#0
+.L329:
+	st.h	[a15]2,d15
+.L330:
+	movh.a	a2,#@his(heap_end)
+	lea	a2,[a2]@los(heap_end)
+.L331:
+	ld.w	d15,[a15]4
+.L332:
+	add	d0,d15,d1
+.L333:
+	st.w	[a2],d0
+.L334:
+	movh.a	a15,#@his(heap_end)
+.L242:
+	lea	a15,[a15]@los(heap_end)
+	ld.a	a15,[a15]
+.L335:
+	mov	d0,#7840
+.L336:
+	st.h	[a15],d0
+.L337:
+	movh.a	a15,#@his(heap_end)
+	lea	a15,[a15]@los(heap_end)
+	ld.a	a15,[a15]
+.L338:
+	mov	d15,#1
+.L339:
+	st.h	[a15]2,d15
+.L340:
+	movh.a	a15,#@his(heap_end)
+	lea	a15,[a15]@los(heap_end)
+	ld.a	a15,[a15]
+.L341:
+	sub	d15,d2,d1
+	add	d15,d15,#-24
+.L342:
+	add	d15,d15,#12
+.L343:
+	st.w	[a15]4,d15
+.L344:
+	movh.a	a15,#@his(heap_end)
+	lea	a15,[a15]@los(heap_end)
+	ld.a	a15,[a15]
+.L345:
+	sub	d2,d1
+.L240:
+	add	d15,d2,#-24
+.L346:
+	add	d15,d15,#12
+.L347:
+	st.w	[a15]8,d15
+.L348:
+	movh.a	a4,#@his(heap_sem)
+.L237:
+	lea	a4,[a4]@los(heap_sem)
+.L349:
+	movh.a	a5,#@his(.2.str)
+.L239:
+	lea	a5,[a5]@los(.2.str)
+.L350:
+	mov	d4,#1
+.L351:
+	mov	d5,#0
+	call	rt_sem_init
+.L238:
+	movh.a	a15,#@his(lfree)
+	lea	a15,[a15]@los(lfree)
+.L352:
+	movh.a	a2,#@his(heap_ptr)
+	lea	a2,[a2]@los(heap_ptr)
+	ld.a	a2,[a2]
+.L353:
+	st.a	[a15],a2
+.L12:
+	ret
+.L169:
+	
+__rt_system_heap_init_function_end:
+	.size	rt_system_heap_init,__rt_system_heap_init_function_end-rt_system_heap_init
+.L99:
+	; End of function
+	
+	.sdecl	'.text.mem.rt_malloc',code,cluster('rt_malloc')
+	.sect	'.text.mem.rt_malloc'
+	.align	2
+	
+	.global	rt_malloc
+; Function rt_malloc
+.L80:
+rt_malloc:	.type	func
+	jne	d4,#0,.L13
+.L358:
+	mov.a	a2,#0
+.L359:
+	j	.L14
+.L13:
+	add	d15,d4,#4
+	add	d15,#-1
+	insert	d15,d15,#0,#0,#2
+.L360:
+	jeq	d15,d4,.L15
+.L361:
+	j	.L16
+.L15:
+.L16:
+	add	d15,d4,#4
+	add	d15,#-1
+	insert	d8,d15,#0,#0,#2
+.L243:
+	movh.a	a15,#@his(mem_size_aligned)
+	lea	a15,[a15]@los(mem_size_aligned)
+	ld.w	d0,[a15]
+.L362:
+	jge.u	d0,d8,.L17
+.L363:
+	mov.a	a2,#0
+.L364:
+	j	.L18
+.L17:
+	jge.u	d8,#12,.L19
+.L365:
+	mov	d8,#12
+.L19:
+	movh.a	a4,#@his(heap_sem)
+	lea	a4,[a4]@los(heap_sem)
+.L366:
+	mov	d4,#-1
+	call	rt_sem_take
+.L367:
+	movh.a	a15,#@his(lfree)
+	lea	a15,[a15]@los(lfree)
+	ld.w	d0,[a15]
+.L368:
+	movh.a	a15,#@his(heap_ptr)
+	lea	a15,[a15]@los(heap_ptr)
+	ld.w	d1,[a15]
+.L369:
+	sub	d2,d0,d1
+.L244:
+	j	.L20
+.L21:
+	movh.a	a15,#@his(heap_ptr)
+	lea	a15,[a15]@los(heap_ptr)
+	ld.a	a15,[a15]
+.L370:
+	addsc.a	a12,a15,d2,#0
+.L245:
+	ld.hu	d0,[a12]2
+.L371:
+	jne	d0,#0,.L22
+.L372:
+	ld.w	d15,[a12]4
+.L373:
+	add	d0,d2,#12
+.L374:
+	sub	d0,d15,d0
+.L375:
+	jlt.u	d0,d8,.L23
+.L376:
+	ld.w	d15,[a12]4
+.L377:
+	add	d0,d2,#12
+.L378:
+	sub	d0,d15,d0
+.L379:
+	add	d1,d8,#12
+.L380:
+	add	d1,d1,#12
+.L381:
+	jlt.u	d0,d1,.L24
+.L382:
+	add	d0,d2,#12
+.L246:
+	add	d0,d8
+.L383:
+	movh.a	a2,#@his(heap_ptr)
+	lea	a2,[a2]@los(heap_ptr)
+	ld.a	a2,[a2]
+.L384:
+	addsc.a	a15,a2,d0,#0
+.L248:
+	mov	d1,#7840
+.L385:
+	st.h	[a15],d1
+.L386:
+	mov	d15,#0
+.L387:
+	st.h	[a15]2,d15
+.L388:
+	ld.w	d15,[a12]4
+.L389:
+	st.w	[a15]4,d15
+.L390:
+	st.w	[a15]8,d2
+.L391:
+	st.w	[a12]4,d0
+.L392:
+	mov	d15,#1
+.L393:
+	st.h	[a12]2,d15
+.L394:
+	ld.w	d15,[a15]4
+.L395:
+	movh.a	a2,#@his(mem_size_aligned)
+	lea	a2,[a2]@los(mem_size_aligned)
+	ld.w	d1,[a2]
+.L396:
+	add	d1,d1,#12
+.L397:
+	jeq	d15,d1,.L25
+.L398:
+	movh.a	a2,#@his(heap_ptr)
+	lea	a2,[a2]@los(heap_ptr)
+	ld.a	a2,[a2]
+.L399:
+	ld.w	d15,[a15]4
+.L400:
+	addsc.a	a15,a2,d15,#0
+.L249:
+	st.w	[a15]8,d0
+.L25:
+	movh.a	a15,#@his(used_mem)
+	lea	a15,[a15]@los(used_mem)
+	movh.a	a2,#@his(used_mem)
+	lea	a2,[a2]@los(used_mem)
+	ld.w	d15,[a2]
+.L401:
+	add	d0,d8,#12
+.L247:
+	add	d15,d0
+	st.w	[a15],d15
+.L402:
+	movh.a	a15,#@his(max_mem)
+	lea	a15,[a15]@los(max_mem)
+	ld.w	d15,[a15]
+.L403:
+	movh.a	a15,#@his(used_mem)
+	lea	a15,[a15]@los(used_mem)
+	ld.w	d0,[a15]
+.L404:
+	jge.u	d15,d0,.L26
+.L405:
+	movh.a	a15,#@his(max_mem)
+	lea	a15,[a15]@los(max_mem)
+.L406:
+	movh.a	a2,#@his(used_mem)
+	lea	a2,[a2]@los(used_mem)
+	ld.w	d15,[a2]
+.L407:
+	st.w	[a15],d15
+.L26:
+	j	.L27
+.L24:
+	mov	d15,#1
+.L408:
+	st.h	[a12]2,d15
+.L409:
+	movh.a	a15,#@his(used_mem)
+	lea	a15,[a15]@los(used_mem)
+	movh.a	a2,#@his(used_mem)
+	lea	a2,[a2]@los(used_mem)
+	ld.w	d0,[a2]
+.L410:
+	ld.w	d15,[a12]4
+.L411:
+	movh.a	a2,#@his(heap_ptr)
+	lea	a2,[a2]@los(heap_ptr)
+	ld.a	a2,[a2]
+.L412:
+	sub.a	a2,a12,a2
+	mov.d	d1,a2
+.L413:
+	sub	d15,d1
+.L414:
+	add	d0,d15
+	st.w	[a15],d0
+.L415:
+	movh.a	a15,#@his(max_mem)
+	lea	a15,[a15]@los(max_mem)
+	ld.w	d15,[a15]
+.L416:
+	movh.a	a15,#@his(used_mem)
+	lea	a15,[a15]@los(used_mem)
+	ld.w	d0,[a15]
+.L417:
+	jge.u	d15,d0,.L28
+.L418:
+	movh.a	a15,#@his(max_mem)
+	lea	a15,[a15]@los(max_mem)
+.L419:
+	movh.a	a2,#@his(used_mem)
+	lea	a2,[a2]@los(used_mem)
+	ld.w	d15,[a2]
+.L420:
+	st.w	[a15],d15
+.L28:
+.L27:
+	mov	d15,#7840
+.L421:
+	st.h	[a12],d15
+.L422:
+	movh.a	a15,#@his(lfree)
+	lea	a15,[a15]@los(lfree)
+	ld.a	a15,[a15]
+.L423:
+	jne.a	a12,a15,.L29
+.L424:
+	j	.L30
+.L31:
+	movh.a	a2,#@his(lfree)
+	lea	a2,[a2]@los(lfree)
+.L425:
+	movh.a	a15,#@his(heap_ptr)
+	lea	a15,[a15]@los(heap_ptr)
+	ld.a	a4,[a15]
+.L426:
+	movh.a	a15,#@his(lfree)
+	lea	a15,[a15]@los(lfree)
+	ld.a	a15,[a15]
+.L427:
+	ld.w	d15,[a15]4
+.L428:
+	addsc.a	a15,a4,d15,#0
+.L429:
+	st.a	[a2],a15
+.L30:
+	movh.a	a15,#@his(lfree)
+	lea	a15,[a15]@los(lfree)
+	ld.a	a15,[a15]
+.L430:
+	ld.hu	d15,[a15]2
+.L431:
+	jeq	d15,#0,.L32
+.L432:
+	movh.a	a15,#@his(lfree)
+	lea	a15,[a15]@los(lfree)
+	ld.a	a15,[a15]
+.L433:
+	movh.a	a2,#@his(heap_end)
+	lea	a2,[a2]@los(heap_end)
+	ld.a	a2,[a2]
+.L434:
+	jne.a	a15,a2,.L31
+.L32:
+.L29:
+	movh.a	a4,#@his(heap_sem)
+	lea	a4,[a4]@los(heap_sem)
+	call	rt_sem_release
+.L33:
+	movh.a	a15,#@his(rt_malloc_hook)
+	lea	a15,[a15]@los(rt_malloc_hook)
+	ld.w	d15,[a15]
+	jeq	d15,#0,.L34
+	movh.a	a15,#@his(rt_malloc_hook)
+	lea	a15,[a15]@los(rt_malloc_hook)
+	ld.a	a15,[a15]
+	lea	a4,[a12]12
+	mov	d4,d8
+.L250:
+	calli	a15
+.L34:
+	lea	a2,[a12]12
+.L435:
+	j	.L35
+.L23:
+.L22:
+	movh.a	a15,#@his(heap_ptr)
+	lea	a15,[a15]@los(heap_ptr)
+	ld.a	a15,[a15]
+.L436:
+	addsc.a	a15,a15,d2,#0
+.L437:
+	ld.w	d2,[a15]4
+.L20:
+	movh.a	a15,#@his(mem_size_aligned)
+	lea	a15,[a15]@los(mem_size_aligned)
+	ld.w	d15,[a15]
+.L438:
+	sub	d15,d8
+.L439:
+	jlt.u	d2,d15,.L21
+.L440:
+	movh.a	a4,#@his(heap_sem)
+	lea	a4,[a4]@los(heap_sem)
+	call	rt_sem_release
+.L251:
+	mov.a	a2,#0
+.L441:
+	j	.L36
+.L36:
+.L35:
+.L18:
+.L14:
+	ret
+.L178:
+	
+__rt_malloc_function_end:
+	.size	rt_malloc,__rt_malloc_function_end-rt_malloc
+.L104:
+	; End of function
+	
+	.sdecl	'.text.mem.rt_realloc',code,cluster('rt_realloc')
+	.sect	'.text.mem.rt_realloc'
+	.align	2
+	
+	.global	rt_realloc
+; Function rt_realloc
+.L82:
+rt_realloc:	.type	func
+	mov.aa	a12,a4
+.L254:
+	add	d15,d4,#4
+	add	d15,#-1
+	insert	d15,d15,#0,#0,#2
+.L252:
+	movh.a	a15,#@his(mem_size_aligned)
+	lea	a15,[a15]@los(mem_size_aligned)
+	ld.w	d0,[a15]
+.L476:
+	jge.u	d0,d15,.L37
+.L477:
+	mov.a	a2,#0
+.L478:
+	j	.L38
+.L37:
+	jne	d15,#0,.L39
+.L479:
+	mov.aa	a4,a12
+	call	rt_free
+.L253:
+	mov.a	a2,#0
+.L480:
+	j	.L40
+.L39:
+	jnz.a	a12,.L41
+.L481:
+	mov	d4,d15
+.L257:
+	call	rt_malloc
+.L256:
+	j	.L42
+.L41:
+	movh.a	a4,#@his(heap_sem)
+.L258:
+	lea	a4,[a4]@los(heap_sem)
+.L482:
+	mov	d4,#-1
+	call	rt_sem_take
+.L483:
+	mov.d	d0,a12
+.L259:
+	movh.a	a15,#@his(heap_ptr)
+	lea	a15,[a15]@los(heap_ptr)
+	ld.w	d1,[a15]
+.L484:
+	jlt.u	d0,d1,.L43
+.L485:
+	mov.d	d0,a12
+.L486:
+	movh.a	a15,#@his(heap_end)
+	lea	a15,[a15]@los(heap_end)
+	ld.w	d1,[a15]
+.L487:
+	jlt.u	d0,d1,.L44
+.L43:
+	movh.a	a4,#@his(heap_sem)
+	lea	a4,[a4]@los(heap_sem)
+	call	rt_sem_release
+.L488:
+	mov.aa	a2,a12
+.L260:
+	j	.L45
+.L44:
+	lea	a15,[a12]-12
+.L262:
+	movh.a	a2,#@his(heap_ptr)
+	lea	a2,[a2]@los(heap_ptr)
+	ld.a	a2,[a2]
+.L489:
+	sub.a	a15,a15,a2
+.L263:
+	mov.d	d0,a15
+.L261:
+	ld.w	d1,[a12]-8
+.L490:
+	sub	d1,d0
+.L491:
+	add	d8,d1,#-12
+.L266:
+	jne	d15,d8,.L46
+.L492:
+	movh.a	a4,#@his(heap_sem)
+	lea	a4,[a4]@los(heap_sem)
+	call	rt_sem_release
+.L265:
+	mov.aa	a2,a12
+.L268:
+	j	.L47
+.L46:
+	add	d1,d15,#12
+.L493:
+	add	d1,d1,#12
+.L494:
+	jge.u	d1,d8,.L48
+.L495:
+	movh.a	a15,#@his(used_mem)
+.L264:
+	lea	a15,[a15]@los(used_mem)
+	movh.a	a2,#@his(used_mem)
+	lea	a2,[a2]@los(used_mem)
+	ld.w	d1,[a2]
+.L496:
+	sub	d8,d15
+.L267:
+	sub	d1,d8
+	st.w	[a15],d1
+.L497:
+	add	d1,d0,#12
+.L270:
+	add	d1,d15
+.L498:
+	movh.a	a15,#@his(heap_ptr)
+	lea	a15,[a15]@los(heap_ptr)
+	ld.a	a15,[a15]
+.L499:
+	addsc.a	a4,a15,d1,#0
+.L272:
+	mov	d15,#7840
+.L255:
+	st.h	[a4],d15
+.L500:
+	mov	d15,#0
+.L501:
+	st.h	[a4]2,d15
+.L502:
+	ld.w	d15,[a12]-8
+.L503:
+	st.w	[a4]4,d15
+.L504:
+	st.w	[a4]8,d0
+.L505:
+	st.w	[a12]-8,d1
+.L506:
+	ld.w	d0,[a4]4
+.L269:
+	movh.a	a15,#@his(mem_size_aligned)
+	lea	a15,[a15]@los(mem_size_aligned)
+	ld.w	d15,[a15]
+.L507:
+	add	d15,d15,#12
+.L508:
+	jeq	d15,d0,.L49
+.L509:
+	movh.a	a15,#@his(heap_ptr)
+	lea	a15,[a15]@los(heap_ptr)
+	ld.a	a15,[a15]
+.L510:
+	ld.w	d15,[a4]4
+.L511:
+	addsc.a	a15,a15,d15,#0
+.L512:
+	st.w	[a15]8,d1
+.L49:
+	mov.d	d15,a4
+.L273:
+	movh.a	a15,#@his(lfree)
+	lea	a15,[a15]@los(lfree)
+	ld.w	d0,[a15]
+.L513:
+	jge.u	d15,d0,.L50
+.L514:
+	movh.a	a15,#@his(lfree)
+	lea	a15,[a15]@los(lfree)
+.L515:
+	st.a	[a15],a4
+.L50:
+	call	plug_holes
+.L271:
+	movh.a	a4,#@his(heap_sem)
+	lea	a4,[a4]@los(heap_sem)
+	call	rt_sem_release
+.L516:
+	mov.aa	a2,a12
+.L274:
+	j	.L51
+.L48:
+	movh.a	a4,#@his(heap_sem)
+	lea	a4,[a4]@los(heap_sem)
+	call	rt_sem_release
+.L276:
+	mov	d4,d15
+.L277:
+	call	rt_malloc
+.L278:
+	mov.aa	a15,a2
+.L275:
+	jz.a	a15,.L52
+.L517:
+	jge.u	d8,d15,.L53
+.L518:
+	mov	d4,d8
+.L519:
+	j	.L54
+.L53:
+	mov	d4,d15
+.L54:
+	mov.aa	a4,a15
+.L279:
+	mov.aa	a5,a12
+.L281:
+	call	rt_memcpy
+.L280:
+	mov.aa	a4,a12
+.L282:
+	call	rt_free
+.L52:
+	mov.aa	a2,a15
+.L283:
+	j	.L55
+.L55:
+.L51:
+.L47:
+.L45:
+.L42:
+.L40:
+.L38:
+	ret
+.L187:
+	
+__rt_realloc_function_end:
+	.size	rt_realloc,__rt_realloc_function_end-rt_realloc
+.L114:
+	; End of function
+	
+	.sdecl	'.text.mem.rt_calloc',code,cluster('rt_calloc')
+	.sect	'.text.mem.rt_calloc'
+	.align	2
+	
+	.global	rt_calloc
+; Function rt_calloc
+.L84:
+rt_calloc:	.type	func
+	mov	d15,d4
+.L286:
+	mov	d8,d5
+.L287:
+	mul	d4,d15,d8
+.L284:
+	call	rt_malloc
+.L285:
+	mov.aa	a15,a2
+.L289:
+	jz.a	a15,.L56
+.L524:
+	mov	d4,#0
+.L525:
+	mul	d5,d15,d8
+	mov.aa	a4,a15
+.L288:
+	call	rt_memset
+.L56:
+	mov.aa	a2,a15
+.L290:
+	j	.L57
+.L57:
+	ret
+.L196:
+	
+__rt_calloc_function_end:
+	.size	rt_calloc,__rt_calloc_function_end-rt_calloc
+.L119:
+	; End of function
+	
+	.sdecl	'.text.mem.rt_free',code,cluster('rt_free')
+	.sect	'.text.mem.rt_free'
+	.align	2
+	
+	.global	rt_free
+; Function rt_free
+.L86:
+rt_free:	.type	func
+	sub.a	a10,#16
+.L291:
+	mov.aa	a12,a4
+.L292:
+	jnz.a	a12,.L58
+.L446:
+	j	.L59
+.L58:
+.L60:
+	movh.a	a15,#@his(rt_free_hook)
+	lea	a15,[a15]@los(rt_free_hook)
+	ld.w	d15,[a15]
+	jeq	d15,#0,.L61
+	movh.a	a15,#@his(rt_free_hook)
+	lea	a15,[a15]@los(rt_free_hook)
+	ld.a	a15,[a15]
+	mov.aa	a4,a12
+	calli	a15
+.L61:
+	mov.d	d15,a12
+.L293:
+	movh.a	a15,#@his(heap_ptr)
+	lea	a15,[a15]@los(heap_ptr)
+	ld.w	d0,[a15]
+.L447:
+	jlt.u	d15,d0,.L62
+.L448:
+	mov.d	d15,a12
+.L449:
+	movh.a	a15,#@his(heap_end)
+	lea	a15,[a15]@los(heap_end)
+	ld.w	d0,[a15]
+.L450:
+	jlt.u	d15,d0,.L63
+.L62:
+	j	.L64
+.L63:
+	lea	a13,[a12]-12
+.L295:
+	movh.a	a4,#@his(heap_sem)
+	lea	a4,[a4]@los(heap_sem)
+.L451:
+	mov	d4,#-1
+	call	rt_sem_take
+.L452:
+	ld.hu	d15,[a12]-10
+.L294:
+	jeq	d15,#0,.L65
+.L453:
+	ld.hu	d15,[a12]-12
+.L454:
+	mov	d0,#7840
+.L455:
+	jeq	d15,d0,.L66
+.L65:
+	movh.a	a4,#@his(.3.str)
+	lea	a4,[a4]@los(.3.str)
+	call	rt_kprintf
+.L456:
+	st.a	[a10],a13
+.L457:
+	ld.hu	d15,[a12]-10
+	st.w	[a10]4,d15
+.L458:
+	ld.hu	d15,[a12]-12
+	st.w	[a10]8,d15
+.L459:
+	movh.a	a4,#@his(.4.str)
+	lea	a4,[a4]@los(.4.str)
+	call	rt_kprintf
+.L66:
+	mov	d15,#0
+.L460:
+	st.h	[a12]-10,d15
+.L461:
+	mov	d15,#7840
+.L462:
+	st.h	[a13],d15
+.L463:
+	mov.d	d15,a13
+.L296:
+	movh.a	a15,#@his(lfree)
+	lea	a15,[a15]@los(lfree)
+	ld.w	d0,[a15]
+.L464:
+	jge.u	d15,d0,.L67
+.L465:
+	movh.a	a15,#@his(lfree)
+	lea	a15,[a15]@los(lfree)
+.L466:
+	st.a	[a15],a13
+.L67:
+	movh.a	a15,#@his(used_mem)
+	lea	a15,[a15]@los(used_mem)
+	movh.a	a2,#@his(used_mem)
+	lea	a2,[a2]@los(used_mem)
+	ld.w	d15,[a2]
+.L297:
+	ld.w	d0,[a12]-8
+.L467:
+	movh.a	a2,#@his(heap_ptr)
+	lea	a2,[a2]@los(heap_ptr)
+	ld.a	a2,[a2]
+.L468:
+	sub.a	a2,a13,a2
+	mov.d	d1,a2
+.L469:
+	sub	d0,d1
+.L470:
+	sub	d15,d0
+	st.w	[a15],d15
+.L471:
+	mov.aa	a4,a13
+.L298:
+	call	plug_holes
+.L299:
+	movh.a	a4,#@his(heap_sem)
+	lea	a4,[a4]@los(heap_sem)
+	call	rt_sem_release
+.L64:
+.L59:
+	ret
+.L184:
+	
+__rt_free_function_end:
+	.size	rt_free,__rt_free_function_end-rt_free
+.L109:
+	; End of function
+	
+	.sdecl	'.text.mem.rt_memory_info',code,cluster('rt_memory_info')
+	.sect	'.text.mem.rt_memory_info'
+	.align	2
+	
+	.global	rt_memory_info
+; Function rt_memory_info
+.L88:
+rt_memory_info:	.type	func
+	jz.a	a4,.L68
+.L530:
+	movh.a	a15,#@his(mem_size_aligned)
+	lea	a15,[a15]@los(mem_size_aligned)
+	ld.w	d15,[a15]
+.L531:
+	st.w	[a4],d15
+.L68:
+	jz.a	a5,.L69
+.L532:
+	movh.a	a15,#@his(used_mem)
+	lea	a15,[a15]@los(used_mem)
+	ld.w	d15,[a15]
+.L533:
+	st.w	[a5],d15
+.L69:
+	jz.a	a6,.L70
+.L534:
+	movh.a	a15,#@his(max_mem)
+	lea	a15,[a15]@los(max_mem)
+	ld.w	d15,[a15]
+.L535:
+	st.w	[a6],d15
+.L70:
+	ret
+.L200:
+	
+__rt_memory_info_function_end:
+	.size	rt_memory_info,__rt_memory_info_function_end-rt_memory_info
+.L124:
+	; End of function
+	
+	.sdecl	'.text.mem.list_mem',code,cluster('list_mem')
+	.sect	'.text.mem.list_mem'
+	.align	2
+	
+	.global	list_mem
+; Function list_mem
+.L90:
+list_mem:	.type	func
+	sub.a	a10,#8
+.L300:
+	movh.a	a15,#@his(mem_size_aligned)
+	lea	a15,[a15]@los(mem_size_aligned)
+	ld.w	d15,[a15]
+	st.w	[a10],d15
+.L587:
+	movh.a	a4,#@his(.5.str)
+	lea	a4,[a4]@los(.5.str)
+	call	rt_kprintf
+.L588:
+	movh.a	a15,#@his(used_mem)
+	lea	a15,[a15]@los(used_mem)
+	ld.w	d15,[a15]
+	st.w	[a10],d15
+.L589:
+	movh.a	a4,#@his(.6.str)
+	lea	a4,[a4]@los(.6.str)
+	call	rt_kprintf
+.L590:
+	movh.a	a15,#@his(max_mem)
+	lea	a15,[a15]@los(max_mem)
+	ld.w	d15,[a15]
+	st.w	[a10],d15
+.L591:
+	movh.a	a4,#@his(.7.str)
+	lea	a4,[a4]@los(.7.str)
+	call	rt_kprintf
+.L592:
+	ret
+.L215:
+	
+__list_mem_function_end:
+	.size	list_mem,__list_mem_function_end-list_mem
+.L144:
+	; End of function
+	
+	.sdecl	'.bss.mem.rt_malloc_hook',data,cluster('rt_malloc_hook')
+	.sect	'.bss.mem.rt_malloc_hook'
+	.align	4
+rt_malloc_hook:	.type	object
+	.size	rt_malloc_hook,4
+	.space	4
+	.sdecl	'.bss.mem.rt_free_hook',data,cluster('rt_free_hook')
+	.sect	'.bss.mem.rt_free_hook'
+	.align	4
+rt_free_hook:	.type	object
+	.size	rt_free_hook,4
+	.space	4
+	.sdecl	'.bss.mem.heap_ptr',data,cluster('heap_ptr')
+	.sect	'.bss.mem.heap_ptr'
+	.align	4
+heap_ptr:	.type	object
+	.size	heap_ptr,4
+	.space	4
+	.sdecl	'.bss.mem.heap_end',data,cluster('heap_end')
+	.sect	'.bss.mem.heap_end'
+	.align	4
+heap_end:	.type	object
+	.size	heap_end,4
+	.space	4
+	.sdecl	'.bss.mem.lfree',data,cluster('lfree')
+	.sect	'.bss.mem.lfree'
+	.align	4
+lfree:	.type	object
+	.size	lfree,4
+	.space	4
+	.sdecl	'.bss.mem.heap_sem',data,cluster('heap_sem')
+	.sect	'.bss.mem.heap_sem'
+	.align	4
+heap_sem:	.type	object
+	.size	heap_sem,32
+	.space	32
+	.sdecl	'.bss.mem.mem_size_aligned',data,cluster('mem_size_aligned')
+	.sect	'.bss.mem.mem_size_aligned'
+	.align	2
+mem_size_aligned:	.type	object
+	.size	mem_size_aligned,4
+	.space	4
+	.sdecl	'.bss.mem.used_mem',data,cluster('used_mem')
+	.sect	'.bss.mem.used_mem'
+	.align	2
+used_mem:	.type	object
+	.size	used_mem,4
+	.space	4
+	.sdecl	'.bss.mem.max_mem',data,cluster('max_mem')
+	.sect	'.bss.mem.max_mem'
+	.align	2
+max_mem:	.type	object
+	.size	max_mem,4
+	.space	4
+	.sdecl	'.rodata.mem..1.str',data,rom
+	.sect	'.rodata.mem..1.str'
+.1.str:	.type	object
+	.size	.1.str,58
+	.byte	109,101,109,32,105,110,105,116
+	.byte	44,32,101,114,114,111,114,32
+	.byte	98,101,103,105,110,32,97,100
+	.byte	100,114,101,115,115,32,48,120
+	.byte	37,120,44,32,97,110,100,32
+	.byte	101,110,100,32,97,100,100,114
+	.byte	101,115,115,32,48,120,37,120
+	.byte	10
+	.space	1
+	.sdecl	'.rodata.mem..2.str',data,rom
+	.sect	'.rodata.mem..2.str'
+.2.str:	.type	object
+	.size	.2.str,5
+	.byte	104,101,97,112
+	.space	1
+	.sdecl	'.rodata.mem..3.str',data,rom
+	.sect	'.rodata.mem..3.str'
+.3.str:	.type	object
+	.size	.3.str,27
+	.byte	116,111,32,102,114,101,101,32
+	.byte	97,32,98,97,100,32,100,97
+	.byte	116,97,32,98,108,111,99,107
+	.byte	58,10
+	.space	1
+	.sdecl	'.rodata.mem..4.str',data,rom
+	.sect	'.rodata.mem..4.str'
+.4.str:	.type	object
+	.size	.4.str,48
+	.byte	109,101,109,58,32,48,120,37
+	.byte	48,56,120,44,32,117,115,101
+	.byte	100,32,102,108,97,103,58,32
+	.byte	37,100,44,32,109,97,103,105
+	.byte	99,32,99,111,100,101,58,32
+	.byte	48,120,37,48
+	.byte	52,120,10
+	.space	1
+	.sdecl	'.rodata.mem..5.str',data,rom
+	.sect	'.rodata.mem..5.str'
+.5.str:	.type	object
+	.size	.5.str,18
+	.byte	116,111,116,97,108,32,109,101
+	.byte	109,111,114,121,58,32,37,100
+	.byte	10
+	.space	1
+	.sdecl	'.rodata.mem..6.str',data,rom
+	.sect	'.rodata.mem..6.str'
+.6.str:	.type	object
+	.size	.6.str,18
+	.byte	117,115,101,100,32,109,101,109
+	.byte	111,114,121,32,58,32,37,100
+	.byte	10
+	.space	1
+	.sdecl	'.rodata.mem..7.str',data,rom
+	.sect	'.rodata.mem..7.str'
+.7.str:	.type	object
+	.size	.7.str,30
+	.byte	109,97,120,105,109,117,109,32
+	.byte	97,108,108,111,99,97,116,101
+	.byte	100,32,109,101,109,111,114,121
+	.byte	58,32,37,100
+	.byte	10
+	.space	1
+	.sdecl	'.rodata.name',data,rom,cluster('__fsym_list_mem_name')
+	.sect	'.rodata.name'
+	.global	__fsym_list_mem_name
+__fsym_list_mem_name:	.type	object
+	.size	__fsym_list_mem_name,9
+	.byte	108,105,115,116,95,109,101,109
+	.space	1
+	.sdecl	'.rodata.name',data,rom,cluster('__fsym_list_mem_desc')
+	.sect	'.rodata.name'
+	.global	__fsym_list_mem_desc
+__fsym_list_mem_desc:	.type	object
+	.size	__fsym_list_mem_desc,30
+	.byte	108,105,115,116,32,109,101,109
+	.byte	111,114,121,32,117,115,97,103
+	.byte	101,32,105,110,102,111,114,109
+	.byte	97,116,105,111
+	.byte	110
+	.space	1
+	.sdecl	'FSymTab',data,rom,cluster('__fsym_list_mem'),protect
+	.sect	'FSymTab'
+	.global	__fsym_list_mem
+	.align	4
+__fsym_list_mem:	.type	object
+	.size	__fsym_list_mem,12
+	.word	__fsym_list_mem_name,__fsym_list_mem_desc,list_mem
+	.calls	'__INDIRECT__','list_mem'
+	.calls	'rt_system_heap_init','rt_kprintf'
+	.calls	'rt_system_heap_init','rt_sem_init'
+	.calls	'rt_malloc','rt_sem_take'
+	.calls	'rt_malloc','rt_sem_release'
+	.calls	'rt_malloc','__INDIRECT__'
+	.calls	'rt_realloc','rt_free'
+	.calls	'rt_realloc','rt_malloc'
+	.calls	'rt_realloc','rt_sem_take'
+	.calls	'rt_realloc','rt_sem_release'
+	.calls	'rt_realloc','plug_holes'
+	.calls	'rt_realloc','rt_memcpy'
+	.calls	'rt_calloc','rt_malloc'
+	.calls	'rt_calloc','rt_memset'
+	.calls	'rt_free','__INDIRECT__'
+	.calls	'rt_free','rt_sem_take'
+	.calls	'rt_free','rt_kprintf'
+	.calls	'rt_free','plug_holes'
+	.calls	'rt_free','rt_sem_release'
+	.calls	'list_mem','rt_kprintf'
+	.calls	'rt_malloc_sethook','',0
+	.calls	'rt_free_sethook','',0
+	.calls	'plug_holes','',0
+	.calls	'rt_system_heap_init','',8
+	.calls	'rt_malloc','',0
+	.calls	'rt_realloc','',0
+	.calls	'rt_calloc','',0
+	.calls	'rt_free','',16
+	.calls	'rt_memory_info','',0
+	.extern	rt_sem_init
+	.extern	rt_sem_take
+	.extern	rt_sem_release
+	.extern	rt_kprintf
+	.extern	rt_memset
+	.extern	rt_memcpy
+	.extern	__INDIRECT__
+	.calls	'list_mem','',8
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L92:
+	.word	1748
+	.half	3
+	.word	.L93
+	.byte	4
+.L91:
+	.byte	1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L94
+	.byte	2
+	.byte	'void',0
+.L170:
+	.byte	3
+	.word	207
+	.byte	4
+	.byte	'unsigned short int',0,2,7
+.L175:
+	.byte	4
+	.byte	'unsigned long int',0,4,7,5
+	.byte	'heap_mem',0,1,96,8,12,6
+	.byte	'magic',0
+	.word	218
+	.byte	2,2,35,0,6
+	.byte	'used',0
+	.word	218
+	.byte	2,2,35,2,6
+	.byte	'next',0
+	.word	240
+	.byte	4,2,35,4,6
+	.byte	'prev',0
+	.word	240
+	.byte	4,2,35,8,0
+.L173:
+	.byte	3
+	.word	261
+	.byte	4
+	.byte	'unsigned int',0,4,7
+.L201:
+	.byte	3
+	.word	338
+	.byte	7,1,1,8
+	.word	213
+	.byte	8
+	.word	240
+	.byte	0
+.L206:
+	.byte	3
+	.word	359
+	.byte	7,1,1,8
+	.word	213
+	.byte	0
+.L209:
+	.byte	3
+	.word	378
+	.byte	4
+	.byte	'long int',0,4,5,4
+	.byte	'char',0,1,6,9,8
+	.word	404
+	.byte	10,7,0,4
+	.byte	'unsigned char',0,1,8,3
+	.word	.L301-.L92
+.L301:
+	.byte	5
+	.byte	'rt_list_node',0,3,229,2,8,8,6
+	.byte	'next',0
+	.word	438
+	.byte	4,2,35,0,6
+	.byte	'prev',0
+	.word	438
+	.byte	4,2,35,4,0,5
+	.byte	'rt_object',0,3,131,3,8,20,6
+	.byte	'name',0
+	.word	412
+	.byte	8,2,35,0,6
+	.byte	'type',0
+	.word	421
+	.byte	1,2,35,8,6
+	.byte	'flag',0
+	.word	421
+	.byte	1,2,35,9,6
+	.byte	'list',0
+	.word	443
+	.byte	8,2,35,12,0,5
+	.byte	'rt_ipc_object',0,3,185,5,8,28,6
+	.byte	'parent',0
+	.word	491
+	.byte	20,2,35,0,6
+	.byte	'suspend_thread',0
+	.word	443
+	.byte	8,2,35,20,0
+.L217:
+	.byte	5
+	.byte	'rt_semaphore',0,3,196,5,8,32,6
+	.byte	'parent',0
+	.word	564
+	.byte	28,2,35,0,6
+	.byte	'value',0
+	.word	218
+	.byte	2,2,35,28,6
+	.byte	'reserved',0
+	.word	218
+	.byte	2,2,35,30,0,3
+	.word	625
+	.byte	11
+	.byte	'rt_sem_t',0,3,203,5,30
+	.word	694
+	.byte	12
+	.word	404
+	.byte	3
+	.word	717
+	.byte	13
+	.byte	'rt_sem_init',0,2,173,2,10
+	.word	392
+	.byte	1,1,1,1,14
+	.byte	'sem',0,2,173,2,34
+	.word	699
+	.byte	14
+	.byte	'name',0,2,174,2,34
+	.word	722
+	.byte	14
+	.byte	'value',0,2,175,2,34
+	.word	338
+	.byte	14
+	.byte	'flag',0,2,176,2,34
+	.word	421
+	.byte	0,3
+	.word	625
+	.byte	4
+	.byte	'int',0,4,5,13
+	.byte	'rt_sem_take',0,2,181,2,10
+	.word	392
+	.byte	1,1,1,1,14
+	.byte	'sem',0,2,181,2,31
+	.word	699
+	.byte	14
+	.byte	'time',0,2,181,2,47
+	.word	814
+	.byte	0,13
+	.byte	'rt_sem_release',0,2,183,2,10
+	.word	392
+	.byte	1,1,1,1,14
+	.byte	'sem',0,2,183,2,34
+	.word	699
+	.byte	0,15
+	.byte	'rt_kprintf',0,2,132,4,6,1,1,1,1,14
+	.byte	'fmt',0,2,132,4,29
+	.word	722
+	.byte	16,2,132,4,34,0,13
+	.byte	'rt_memset',0,2,158,4,7
+	.word	213
+	.byte	1,1,1,1,14
+	.byte	'src',0,2,158,4,23
+	.word	213
+	.byte	14
+	.byte	'c',0,2,158,4,32
+	.word	814
+	.byte	14
+	.byte	'n',0,2,158,4,46
+	.word	240
+	.byte	0,12
+	.word	207
+	.byte	3
+	.word	1014
+	.byte	13
+	.byte	'rt_memcpy',0,2,159,4,7
+	.word	213
+	.byte	1,1,1,1,14
+	.byte	'dest',0,2,159,4,23
+	.word	213
+	.byte	14
+	.byte	'src',0,2,159,4,41
+	.word	1019
+	.byte	14
+	.byte	'n',0,2,159,4,57
+	.word	240
+	.byte	0,17
+	.byte	'__INDIRECT__',0,1,1,1,1,1,1,4
+	.byte	'short int',0,2,5,11
+	.byte	'__wchar_t',0,1,1,1
+	.word	1106
+	.byte	11
+	.byte	'__size_t',0,1,1,1
+	.word	338
+	.byte	18,1,3
+	.word	1154
+	.byte	11
+	.byte	'__codeptr',0,1,1,1
+	.word	1156
+	.byte	11
+	.byte	'__intptr_t',0,1,1,1
+	.word	814
+	.byte	11
+	.byte	'__uintptr_t',0,1,1,1
+	.word	338
+	.byte	11
+	.byte	'rt_int32_t',0,3,68,41
+	.word	814
+	.byte	11
+	.byte	'rt_uint8_t',0,3,69,41
+	.word	421
+	.byte	11
+	.byte	'rt_uint16_t',0,3,70,41
+	.word	218
+	.byte	11
+	.byte	'rt_uint32_t',0,3,71,41
+	.word	338
+	.byte	11
+	.byte	'rt_base_t',0,3,83,41
+	.word	392
+	.byte	11
+	.byte	'rt_ubase_t',0,3,84,41
+	.word	240
+	.byte	11
+	.byte	'rt_err_t',0,3,86,41
+	.word	392
+	.byte	11
+	.byte	'rt_tick_t',0,3,88,41
+	.word	338
+	.byte	11
+	.byte	'rt_size_t',0,3,90,41
+	.word	240
+	.byte	11
+	.byte	'rt_list_t',0,3,234,2,29
+	.word	443
+	.byte	3
+	.word	.L302-.L92
+.L302:
+	.byte	5
+	.byte	'rt_slist_node',0,3,239,2,8,4,6
+	.byte	'next',0
+	.word	1405
+	.byte	4,2,35,0,0,11
+	.byte	'rt_slist_t',0,3,243,2,30
+	.word	1410
+	.byte	11
+	.byte	'uint8_t',0,4,242,1,41
+	.word	421
+	.byte	11
+	.byte	'uint16_t',0,4,246,1,41
+	.word	218
+	.byte	11
+	.byte	'uint32_t',0,4,254,1,41
+	.word	338
+	.byte	11
+	.byte	'time_t',0,5,44,25
+	.word	240
+	.byte	11
+	.byte	'fd_mask',0,6,39,17
+	.word	392
+	.byte	19
+	.word	392
+	.byte	1,1,3
+	.word	1549
+	.byte	11
+	.byte	'syscall_func',0,7,18,16
+	.word	1556
+	.byte	7,1,1,8
+	.word	814
+	.byte	8
+	.word	213
+	.byte	0,3
+	.word	1582
+	.byte	11
+	.byte	'rt_isr_handler_t',0,8,73,16
+	.word	1596
+.L216:
+	.byte	3
+	.word	421
+	.byte	11
+	.byte	'_iob_flag_t',0,9,82,25
+	.word	218
+	.byte	9,9
+	.word	404
+	.byte	10,8,0
+.L218:
+	.byte	12
+	.word	1651
+	.byte	9,30
+	.word	404
+	.byte	10,29,0
+.L219:
+	.byte	12
+	.word	1665
+	.byte	5
+	.byte	'finsh_syscall',0,7,21,8,12,6
+	.byte	'name',0
+	.word	722
+	.byte	4,2,35,0,6
+	.byte	'desc',0
+	.word	722
+	.byte	4,2,35,4,6
+	.byte	'func',0
+	.word	1561
+	.byte	4,2,35,8,0
+.L220:
+	.byte	12
+	.word	1679
+	.byte	3
+	.word	1549
+	.byte	0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L93:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,59,0,3,8,0,0,3,15,0,73,19,0,0,4,36,0,3,8,11,15,62,15,0
+	.byte	0,5,19,1,3,8,58,15,59,15,57,15,11,15,0,0,6,13,0,3,8,73,19,11,15,56,9,0,0,7,21,1,54,15,39,12,0,0,8,5,0
+	.byte	73,19,0,0,9,1,1,11,15,73,19,0,0,10,33,0,47,15,0,0,11,22,0,3,8,58,15,59,15,57,15,73,19,0,0,12,38,0,73,19
+	.byte	0,0,13,46,1,3,8,58,15,59,15,57,15,73,19,54,15,39,12,63,12,60,12,0,0,14,5,0,3,8,58,15,59,15,57,15,73,19
+	.byte	0,0,15,46,1,3,8,58,15,59,15,57,15,54,15,39,12,63,12,60,12,0,0,16,24,0,58,15,59,15,57,15,0,0,17,46,0,3
+	.byte	8,58,15,59,15,57,15,54,15,63,12,60,12,0,0,18,21,0,54,15,0,0,19,21,0,73,19,54,15,39,12,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L94:
+	.word	.L304-.L303
+.L303:
+	.half	3
+	.word	.L306-.L305
+.L305:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'E:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include',0
+	.byte	'E:\\AURIX-Studio-1.10.2\\tools\\Compilers\\Tasking_1.1r8\\ctc\\include\\',0
+	.byte	'E:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\components\\\\finsh',0
+	.byte	0
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0,0,0,0
+	.byte	'rtthread.h',0,1,0,0
+	.byte	'rtdef.h',0,1,0,0
+	.byte	'stdint.h',0,2,0,0
+	.byte	'time.h',0,2,0,0
+	.byte	'E:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include\\libc\\libc_fdset.h',0
+	.byte	0,0,0
+	.byte	'finsh_api.h',0,3,0,0
+	.byte	'rthw.h',0,1,0,0
+	.byte	'stdio.h',0,2,0,0,0
+.L306:
+.L304:
+	.sdecl	'.debug_info',debug,cluster('rt_system_heap_init')
+	.sect	'.debug_info'
+.L95:
+	.word	375
+	.half	3
+	.word	.L96
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L98,.L97
+	.byte	2
+	.word	.L91
+	.byte	3
+	.byte	'rt_system_heap_init',0,1,204,1,6,1,1,1
+	.word	.L78,.L169,.L77
+	.byte	4
+	.byte	'begin_addr',0,1,204,1,32
+	.word	.L170,.L171
+	.byte	4
+	.byte	'end_addr',0,1,204,1,50
+	.word	.L170,.L172
+	.byte	5
+	.word	.L78,.L169
+	.byte	6
+	.byte	'mem',0,1,206,1,22
+	.word	.L173,.L174
+	.byte	6
+	.byte	'begin_align',0,1,207,1,16
+	.word	.L175,.L176
+	.byte	6
+	.byte	'end_align',0,1,208,1,16
+	.word	.L175,.L177
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_system_heap_init')
+	.sect	'.debug_abbrev'
+.L96:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_system_heap_init')
+	.sect	'.debug_line'
+.L97:
+	.word	.L308-.L307
+.L307:
+	.half	3
+	.word	.L310-.L309
+.L309:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0,0,0,0,0
+.L310:
+	.byte	5,6,7,0,5,2
+	.word	.L78
+	.byte	3,203,1,1,5,30,9
+	.half	.L226-.L78
+	.byte	3,3,1,9
+	.half	.L231-.L226
+	.byte	3,1,1,5,25,9
+	.half	.L234-.L231
+	.byte	3,5,1,5,9,9
+	.half	.L311-.L234
+	.byte	1,5,21,7,9
+	.half	.L312-.L311
+	.byte	3,1,1,5,46,9
+	.half	.L233-.L312
+	.byte	1,5,9,7,9
+	.half	.L313-.L233
+	.byte	3,3,1,5,38,9
+	.half	.L314-.L313
+	.byte	1,5,52,9
+	.half	.L315-.L314
+	.byte	1,5,26,9
+	.half	.L316-.L315
+	.byte	1,5,75,9
+	.half	.L317-.L316
+	.byte	1,5,32,9
+	.half	.L9-.L317
+	.byte	3,5,1,5,20,9
+	.half	.L235-.L9
+	.byte	1,5,56,9
+	.half	.L318-.L235
+	.byte	1,5,44,9
+	.half	.L236-.L318
+	.byte	1,5,20,9
+	.half	.L319-.L236
+	.byte	3,127,1,5,9,9
+	.half	.L228-.L319
+	.byte	3,3,1,5,5,9
+	.half	.L11-.L228
+	.byte	3,4,1,5,14,9
+	.half	.L320-.L11
+	.byte	1,5,16,9
+	.half	.L321-.L320
+	.byte	3,6,1,5,18,9
+	.half	.L241-.L321
+	.byte	3,1,1,5,16,9
+	.half	.L322-.L241
+	.byte	1,5,18,9
+	.half	.L323-.L322
+	.byte	3,1,1,5,35,9
+	.half	.L324-.L323
+	.byte	1,5,16,9
+	.half	.L325-.L324
+	.byte	1,5,18,9
+	.half	.L326-.L325
+	.byte	3,1,1,5,16,9
+	.half	.L327-.L326
+	.byte	1,5,18,9
+	.half	.L328-.L327
+	.byte	3,1,1,5,16,9
+	.half	.L329-.L328
+	.byte	1,5,5,9
+	.half	.L330-.L329
+	.byte	3,6,1,5,55,9
+	.half	.L331-.L330
+	.byte	1,5,51,9
+	.half	.L332-.L331
+	.byte	1,5,21,9
+	.half	.L333-.L332
+	.byte	1,5,5,9
+	.half	.L334-.L333
+	.byte	3,1,1,5,23,9
+	.half	.L335-.L334
+	.byte	1,5,21,9
+	.half	.L336-.L335
+	.byte	1,5,5,9
+	.half	.L337-.L336
+	.byte	3,1,1,5,23,9
+	.half	.L338-.L337
+	.byte	1,5,21,9
+	.half	.L339-.L338
+	.byte	1,5,5,9
+	.half	.L340-.L339
+	.byte	3,1,1,5,23,9
+	.half	.L341-.L340
+	.byte	1,5,40,9
+	.half	.L342-.L341
+	.byte	1,5,21,9
+	.half	.L343-.L342
+	.byte	1,5,5,9
+	.half	.L344-.L343
+	.byte	3,1,1,5,23,9
+	.half	.L345-.L344
+	.byte	1,5,40,9
+	.half	.L346-.L345
+	.byte	1,5,21,9
+	.half	.L347-.L346
+	.byte	1,5,18,9
+	.half	.L348-.L347
+	.byte	3,5,1,5,28,9
+	.half	.L349-.L348
+	.byte	1,5,36,9
+	.half	.L350-.L349
+	.byte	1,5,39,9
+	.half	.L351-.L350
+	.byte	1,5,5,9
+	.half	.L238-.L351
+	.byte	3,3,1,5,32,9
+	.half	.L352-.L238
+	.byte	1,5,11,9
+	.half	.L353-.L352
+	.byte	1,5,1,9
+	.half	.L12-.L353
+	.byte	3,1,1,7,9
+	.half	.L99-.L12
+	.byte	0,1,1
+.L308:
+	.sdecl	'.debug_ranges',debug,cluster('rt_system_heap_init')
+	.sect	'.debug_ranges'
+.L98:
+	.word	-1,.L78,0,.L99-.L78,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_malloc')
+	.sect	'.debug_info'
+.L100:
+	.word	346
+	.half	3
+	.word	.L101
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L103,.L102
+	.byte	2
+	.word	.L91
+	.byte	3
+	.byte	'rt_malloc',0,1,144,2,7
+	.word	.L170
+	.byte	1,1,1
+	.word	.L80,.L178,.L79
+	.byte	4
+	.byte	'size',0,1,144,2,27
+	.word	.L175,.L179
+	.byte	5
+	.word	.L80,.L178
+	.byte	6
+	.byte	'ptr',0,1,146,2,15
+	.word	.L175,.L180
+	.byte	6
+	.byte	'ptr2',0,1,146,2,20
+	.word	.L175,.L181
+	.byte	6
+	.byte	'mem',0,1,147,2,22
+	.word	.L173,.L182
+	.byte	6
+	.byte	'mem2',0,1,147,2,28
+	.word	.L173,.L183
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_malloc')
+	.sect	'.debug_abbrev'
+.L101:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_malloc')
+	.sect	'.debug_line'
+.L102:
+	.word	.L355-.L354
+.L354:
+	.half	3
+	.word	.L357-.L356
+.L356:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0,0,0,0,0
+.L357:
+	.byte	5,5,7,0,5,2
+	.word	.L80
+	.byte	3,148,2,1,5,16,7,9
+	.half	.L358-.L80
+	.byte	3,1,1,5,9,9
+	.half	.L359-.L358
+	.byte	1,5,17,9
+	.half	.L13-.L359
+	.byte	3,4,1,5,5,9
+	.half	.L360-.L13
+	.byte	1,7,9
+	.half	.L361-.L360
+	.byte	1,5,12,9
+	.half	.L16-.L361
+	.byte	3,7,1,5,16,9
+	.half	.L243-.L16
+	.byte	3,2,1,5,5,9
+	.half	.L362-.L243
+	.byte	1,5,16,7,9
+	.half	.L363-.L362
+	.byte	3,4,1,5,9,9
+	.half	.L364-.L363
+	.byte	1,5,5,9
+	.half	.L17-.L364
+	.byte	3,4,1,5,14,7,9
+	.half	.L365-.L17
+	.byte	3,1,1,5,18,9
+	.half	.L19-.L365
+	.byte	3,3,1,5,28,9
+	.half	.L366-.L19
+	.byte	1,5,30,9
+	.half	.L367-.L366
+	.byte	3,2,1,5,38,9
+	.half	.L368-.L367
+	.byte	1,5,36,9
+	.half	.L369-.L368
+	.byte	1,5,39,9
+	.half	.L244-.L369
+	.byte	3,1,1,5,35,9
+	.half	.L21-.L244
+	.byte	3,3,1,5,43,9
+	.half	.L370-.L21
+	.byte	1,5,18,9
+	.half	.L245-.L370
+	.byte	3,2,1,5,15,9
+	.half	.L371-.L245
+	.byte	1,5,33,7,9
+	.half	.L372-.L371
+	.byte	1,5,47,9
+	.half	.L373-.L372
+	.byte	1,5,40,9
+	.half	.L374-.L373
+	.byte	1,5,69,9
+	.half	.L375-.L374
+	.byte	1,5,20,7,9
+	.half	.L376-.L375
+	.byte	3,5,1,5,34,9
+	.half	.L377-.L376
+	.byte	1,5,27,9
+	.half	.L378-.L377
+	.byte	1,5,23,9
+	.half	.L379-.L378
+	.byte	3,1,1,5,43,9
+	.half	.L380-.L379
+	.byte	1,5,13,9
+	.half	.L381-.L380
+	.byte	3,127,1,5,28,7,9
+	.half	.L382-.L381
+	.byte	3,13,1,5,48,9
+	.half	.L246-.L382
+	.byte	1,5,50,9
+	.half	.L383-.L246
+	.byte	3,3,1,5,58,9
+	.half	.L384-.L383
+	.byte	1,5,31,9
+	.half	.L248-.L384
+	.byte	3,1,1,5,29,9
+	.half	.L385-.L248
+	.byte	1,5,30,9
+	.half	.L386-.L385
+	.byte	3,1,1,5,28,9
+	.half	.L387-.L386
+	.byte	1,5,33,9
+	.half	.L388-.L387
+	.byte	3,1,1,5,28,9
+	.half	.L389-.L388
+	.byte	1,9
+	.half	.L390-.L389
+	.byte	3,1,1,5,27,9
+	.half	.L391-.L390
+	.byte	3,6,1,5,29,9
+	.half	.L392-.L391
+	.byte	3,1,1,5,27,9
+	.half	.L393-.L392
+	.byte	1,5,25,9
+	.half	.L394-.L393
+	.byte	3,2,1,5,35,9
+	.half	.L395-.L394
+	.byte	1,5,52,9
+	.half	.L396-.L395
+	.byte	1,5,17,9
+	.half	.L397-.L396
+	.byte	1,5,42,7,9
+	.half	.L398-.L397
+	.byte	3,2,1,5,55,9
+	.half	.L399-.L398
+	.byte	1,5,50,9
+	.half	.L400-.L399
+	.byte	1,5,70,9
+	.half	.L249-.L400
+	.byte	1,5,17,9
+	.half	.L25-.L249
+	.byte	3,3,1,5,35,9
+	.half	.L401-.L25
+	.byte	1,5,26,9
+	.half	.L247-.L401
+	.byte	1,5,21,9
+	.half	.L402-.L247
+	.byte	3,1,1,5,31,9
+	.half	.L403-.L402
+	.byte	1,5,17,9
+	.half	.L404-.L403
+	.byte	1,5,21,7,9
+	.half	.L405-.L404
+	.byte	3,1,1,5,31,9
+	.half	.L406-.L405
+	.byte	1,5,29,9
+	.half	.L407-.L406
+	.byte	1,5,17,9
+	.half	.L26-.L407
+	.byte	3,127,1,5,29,9
+	.half	.L24-.L26
+	.byte	3,13,1,5,27,9
+	.half	.L408-.L24
+	.byte	1,5,17,9
+	.half	.L409-.L408
+	.byte	3,2,1,5,32,9
+	.half	.L410-.L409
+	.byte	1,5,62,9
+	.half	.L411-.L410
+	.byte	1,5,60,9
+	.half	.L412-.L411
+	.byte	1,5,39,9
+	.half	.L413-.L412
+	.byte	1,5,26,9
+	.half	.L414-.L413
+	.byte	1,5,21,9
+	.half	.L415-.L414
+	.byte	3,1,1,5,31,9
+	.half	.L416-.L415
+	.byte	1,5,17,9
+	.half	.L417-.L416
+	.byte	1,5,21,7,9
+	.half	.L418-.L417
+	.byte	3,1,1,5,31,9
+	.half	.L419-.L418
+	.byte	1,5,29,9
+	.half	.L420-.L419
+	.byte	1,5,26,9
+	.half	.L27-.L420
+	.byte	3,4,1,5,24,9
+	.half	.L421-.L27
+	.byte	1,9
+	.half	.L422-.L421
+	.byte	3,8,1,5,13,9
+	.half	.L423-.L422
+	.byte	1,5,56,7,9
+	.half	.L424-.L423
+	.byte	3,3,1,5,21,9
+	.half	.L31-.L424
+	.byte	3,1,1,5,49,9
+	.half	.L425-.L31
+	.byte	1,5,58,9
+	.half	.L426-.L425
+	.byte	1,5,63,9
+	.half	.L427-.L426
+	.byte	1,5,57,9
+	.half	.L428-.L427
+	.byte	1,5,27,9
+	.half	.L429-.L428
+	.byte	1,5,24,9
+	.half	.L30-.L429
+	.byte	3,127,1,5,29,9
+	.half	.L430-.L30
+	.byte	1,5,24,9
+	.half	.L431-.L430
+	.byte	1,5,39,7,9
+	.half	.L432-.L431
+	.byte	1,5,48,9
+	.half	.L433-.L432
+	.byte	1,5,45,9
+	.half	.L434-.L433
+	.byte	1,5,29,7,9
+	.half	.L29-.L434
+	.byte	3,6,1,5,13,9
+	.half	.L33-.L29
+	.byte	3,10,1,5,38,9
+	.half	.L34-.L33
+	.byte	3,4,1,5,13,9
+	.half	.L435-.L34
+	.byte	1,5,37,9
+	.half	.L22-.L435
+	.byte	3,160,127,1,5,45,9
+	.half	.L436-.L22
+	.byte	1,5,51,9
+	.half	.L437-.L436
+	.byte	1,5,16,9
+	.half	.L20-.L437
+	.byte	3,127,1,5,33,9
+	.half	.L438-.L20
+	.byte	1,5,39,9
+	.half	.L439-.L438
+	.byte	1,5,21,7,9
+	.half	.L440-.L439
+	.byte	3,229,0,1,5,12,9
+	.half	.L251-.L440
+	.byte	3,2,1,5,5,9
+	.half	.L441-.L251
+	.byte	1,5,1,9
+	.half	.L14-.L441
+	.byte	3,1,1,7,9
+	.half	.L104-.L14
+	.byte	0,1,1
+.L355:
+	.sdecl	'.debug_ranges',debug,cluster('rt_malloc')
+	.sect	'.debug_ranges'
+.L103:
+	.word	-1,.L80,0,.L104-.L80,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_free')
+	.sect	'.debug_info'
+.L105:
+	.word	287
+	.half	3
+	.word	.L106
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L108,.L107
+	.byte	2
+	.word	.L91
+	.byte	3
+	.byte	'rt_free',0,1,168,4,6,1,1,1
+	.word	.L86,.L184,.L85
+	.byte	4
+	.byte	'rmem',0,1,168,4,20
+	.word	.L170,.L185
+	.byte	5
+	.word	.L86,.L184
+	.byte	6
+	.byte	'mem',0,1,170,4,22
+	.word	.L173,.L186
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_free')
+	.sect	'.debug_abbrev'
+.L106:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_free')
+	.sect	'.debug_line'
+.L107:
+	.word	.L443-.L442
+.L442:
+	.half	3
+	.word	.L445-.L444
+.L444:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0,0,0,0,0
+.L445:
+	.byte	5,6,7,0,5,2
+	.word	.L86
+	.byte	3,167,4,1,5,5,9
+	.half	.L292-.L86
+	.byte	3,4,1,5,9,7,9
+	.half	.L446-.L292
+	.byte	3,1,1,5,5,9
+	.half	.L60-.L446
+	.byte	3,8,1,5,23,9
+	.half	.L61-.L60
+	.byte	3,2,1,5,44,9
+	.half	.L293-.L61
+	.byte	1,5,9,9
+	.half	.L447-.L293
+	.byte	1,5,23,7,9
+	.half	.L448-.L447
+	.byte	3,1,1,5,45,9
+	.half	.L449-.L448
+	.byte	1,5,28,9
+	.half	.L450-.L449
+	.byte	1,5,9,7,9
+	.half	.L62-.L450
+	.byte	3,4,1,5,50,9
+	.half	.L63-.L62
+	.byte	3,4,1,5,18,9
+	.half	.L295-.L63
+	.byte	3,9,1,5,28,9
+	.half	.L451-.L295
+	.byte	1,5,13,9
+	.half	.L452-.L451
+	.byte	3,3,1,5,10,9
+	.half	.L294-.L452
+	.byte	1,5,26,7,9
+	.half	.L453-.L294
+	.byte	1,5,37,9
+	.half	.L454-.L453
+	.byte	1,5,34,9
+	.half	.L455-.L454
+	.byte	1,5,20,7,9
+	.half	.L65-.L455
+	.byte	3,2,1,5,72,9
+	.half	.L456-.L65
+	.byte	3,1,1,5,80,9
+	.half	.L457-.L456
+	.byte	1,5,91,9
+	.half	.L458-.L457
+	.byte	1,5,20,9
+	.half	.L459-.L458
+	.byte	1,5,18,9
+	.half	.L66-.L459
+	.byte	3,5,1,5,16,9
+	.half	.L460-.L66
+	.byte	1,5,18,9
+	.half	.L461-.L460
+	.byte	3,1,1,5,16,9
+	.half	.L462-.L461
+	.byte	1,5,9,9
+	.half	.L463-.L462
+	.byte	3,5,1,5,15,9
+	.half	.L296-.L463
+	.byte	1,5,5,9
+	.half	.L464-.L296
+	.byte	1,5,9,7,9
+	.half	.L465-.L464
+	.byte	3,3,1,5,15,9
+	.half	.L466-.L465
+	.byte	1,5,5,9
+	.half	.L67-.L466
+	.byte	3,4,1,5,21,9
+	.half	.L297-.L67
+	.byte	1,5,51,9
+	.half	.L467-.L297
+	.byte	1,5,49,9
+	.half	.L468-.L467
+	.byte	1,5,28,9
+	.half	.L469-.L468
+	.byte	1,5,14,9
+	.half	.L470-.L469
+	.byte	1,5,16,9
+	.half	.L471-.L470
+	.byte	3,4,1,5,21,9
+	.half	.L299-.L471
+	.byte	3,1,1,5,1,9
+	.half	.L59-.L299
+	.byte	3,1,1,7,9
+	.half	.L109-.L59
+	.byte	0,1,1
+.L443:
+	.sdecl	'.debug_ranges',debug,cluster('rt_free')
+	.sect	'.debug_ranges'
+.L108:
+	.word	-1,.L86,0,.L109-.L86,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_realloc')
+	.sect	'.debug_info'
+.L110:
+	.word	404
+	.half	3
+	.word	.L111
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L113,.L112
+	.byte	2
+	.word	.L91
+	.byte	3
+	.byte	'rt_realloc',0,1,165,3,7
+	.word	.L170
+	.byte	1,1,1
+	.word	.L82,.L187,.L81
+	.byte	4
+	.byte	'rmem',0,1,165,3,24
+	.word	.L170,.L188
+	.byte	4
+	.byte	'newsize',0,1,165,3,40
+	.word	.L175,.L189
+	.byte	5
+	.word	.L82,.L187
+	.byte	6
+	.byte	'size',0,1,167,3,15
+	.word	.L175,.L190
+	.byte	6
+	.byte	'ptr',0,1,168,3,15
+	.word	.L175,.L191
+	.byte	6
+	.byte	'ptr2',0,1,168,3,20
+	.word	.L175,.L192
+	.byte	6
+	.byte	'mem',0,1,169,3,22
+	.word	.L173,.L193
+	.byte	6
+	.byte	'mem2',0,1,169,3,28
+	.word	.L173,.L194
+	.byte	6
+	.byte	'nmem',0,1,170,3,11
+	.word	.L170,.L195
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_realloc')
+	.sect	'.debug_abbrev'
+.L111:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_realloc')
+	.sect	'.debug_line'
+.L112:
+	.word	.L473-.L472
+.L472:
+	.half	3
+	.word	.L475-.L474
+.L474:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0,0,0,0,0
+.L475:
+	.byte	5,7,7,0,5,2
+	.word	.L82
+	.byte	3,164,3,1,5,15,9
+	.half	.L254-.L82
+	.byte	3,10,1,5,19,9
+	.half	.L252-.L254
+	.byte	3,1,1,5,5,9
+	.half	.L476-.L252
+	.byte	1,5,16,7,9
+	.half	.L477-.L476
+	.byte	3,4,1,5,9,9
+	.half	.L478-.L477
+	.byte	1,5,10,9
+	.half	.L37-.L478
+	.byte	3,2,1,5,17,7,9
+	.half	.L479-.L37
+	.byte	3,2,1,5,16,9
+	.half	.L253-.L479
+	.byte	3,1,1,5,9,9
+	.half	.L480-.L253
+	.byte	1,5,5,9
+	.half	.L39-.L480
+	.byte	3,4,1,5,26,7,9
+	.half	.L481-.L39
+	.byte	3,1,1,5,9,9
+	.half	.L256-.L481
+	.byte	1,5,18,9
+	.half	.L41-.L256
+	.byte	3,2,1,5,28,9
+	.half	.L482-.L41
+	.byte	1,5,23,9
+	.half	.L483-.L482
+	.byte	3,2,1,5,44,9
+	.half	.L259-.L483
+	.byte	1,5,9,9
+	.half	.L484-.L259
+	.byte	1,5,23,7,9
+	.half	.L485-.L484
+	.byte	3,1,1,5,45,9
+	.half	.L486-.L485
+	.byte	1,5,28,9
+	.half	.L487-.L486
+	.byte	1,5,25,7,9
+	.half	.L43-.L487
+	.byte	3,3,1,5,9,9
+	.half	.L488-.L43
+	.byte	3,2,1,5,50,9
+	.half	.L44-.L488
+	.byte	3,3,1,5,31,9
+	.half	.L262-.L44
+	.byte	3,2,1,5,29,9
+	.half	.L489-.L262
+	.byte	1,5,15,9
+	.half	.L261-.L489
+	.byte	3,1,1,5,22,9
+	.half	.L490-.L261
+	.byte	1,5,28,9
+	.half	.L491-.L490
+	.byte	1,5,5,9
+	.half	.L266-.L491
+	.byte	3,1,1,5,25,7,9
+	.half	.L492-.L266
+	.byte	3,3,1,5,9,9
+	.half	.L265-.L492
+	.byte	3,2,1,5,17,9
+	.half	.L46-.L265
+	.byte	3,3,1,5,37,9
+	.half	.L493-.L46
+	.byte	1,5,5,9
+	.half	.L494-.L493
+	.byte	1,5,9,7,9
+	.half	.L495-.L494
+	.byte	3,4,1,5,27,9
+	.half	.L496-.L495
+	.byte	1,5,18,9
+	.half	.L267-.L496
+	.byte	1,5,20,9
+	.half	.L497-.L267
+	.byte	3,3,1,5,40,9
+	.half	.L270-.L497
+	.byte	1,5,36,9
+	.half	.L498-.L270
+	.byte	3,1,1,5,44,9
+	.half	.L499-.L498
+	.byte	1,5,23,9
+	.half	.L272-.L499
+	.byte	3,1,1,5,21,9
+	.half	.L255-.L272
+	.byte	1,5,22,9
+	.half	.L500-.L255
+	.byte	3,1,1,5,20,9
+	.half	.L501-.L500
+	.byte	1,5,25,9
+	.half	.L502-.L501
+	.byte	3,1,1,5,20,9
+	.half	.L503-.L502
+	.byte	1,9
+	.half	.L504-.L503
+	.byte	3,1,1,5,19,9
+	.half	.L505-.L504
+	.byte	3,4,1,5,17,9
+	.half	.L506-.L505
+	.byte	3,1,1,5,27,9
+	.half	.L269-.L506
+	.byte	1,5,44,9
+	.half	.L507-.L269
+	.byte	1,5,9,9
+	.half	.L508-.L507
+	.byte	1,5,34,7,9
+	.half	.L509-.L508
+	.byte	3,2,1,5,47,9
+	.half	.L510-.L509
+	.byte	1,5,42,9
+	.half	.L511-.L510
+	.byte	1,5,62,9
+	.half	.L512-.L511
+	.byte	1,5,13,9
+	.half	.L49-.L512
+	.byte	3,3,1,5,20,9
+	.half	.L273-.L49
+	.byte	1,5,9,9
+	.half	.L513-.L273
+	.byte	1,5,13,7,9
+	.half	.L514-.L513
+	.byte	3,3,1,5,19,9
+	.half	.L515-.L514
+	.byte	1,5,20,9
+	.half	.L50-.L515
+	.byte	3,3,1,5,25,9
+	.half	.L271-.L50
+	.byte	3,2,1,5,9,9
+	.half	.L516-.L271
+	.byte	3,2,1,5,21,9
+	.half	.L48-.L516
+	.byte	3,2,1,5,22,9
+	.half	.L276-.L48
+	.byte	3,3,1,5,10,9
+	.half	.L278-.L276
+	.byte	1,5,5,9
+	.half	.L275-.L278
+	.byte	3,1,1,5,31,7,9
+	.half	.L517-.L275
+	.byte	3,2,1,5,46,7,9
+	.half	.L518-.L517
+	.byte	1,5,53,9
+	.half	.L519-.L518
+	.byte	1,5,46,9
+	.half	.L53-.L519
+	.byte	1,5,17,9
+	.half	.L280-.L53
+	.byte	3,1,1,5,5,9
+	.half	.L52-.L280
+	.byte	3,3,1,5,1,9
+	.half	.L38-.L52
+	.byte	3,1,1,7,9
+	.half	.L114-.L38
+	.byte	0,1,1
+.L473:
+	.sdecl	'.debug_ranges',debug,cluster('rt_realloc')
+	.sect	'.debug_ranges'
+.L113:
+	.word	-1,.L82,0,.L114-.L82,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_calloc')
+	.sect	'.debug_info'
+.L115:
+	.word	310
+	.half	3
+	.word	.L116
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L118,.L117
+	.byte	2
+	.word	.L91
+	.byte	3
+	.byte	'rt_calloc',0,1,147,4,7
+	.word	.L170
+	.byte	1,1,1
+	.word	.L84,.L196,.L83
+	.byte	4
+	.byte	'count',0,1,147,4,27
+	.word	.L175,.L197
+	.byte	4
+	.byte	'size',0,1,147,4,44
+	.word	.L175,.L198
+	.byte	5
+	.word	.L84,.L196
+	.byte	6
+	.byte	'p',0,1,149,4,11
+	.word	.L170,.L199
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_calloc')
+	.sect	'.debug_abbrev'
+.L116:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_calloc')
+	.sect	'.debug_line'
+.L117:
+	.word	.L521-.L520
+.L520:
+	.half	3
+	.word	.L523-.L522
+.L522:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0,0,0,0,0
+.L523:
+	.byte	5,7,7,0,5,2
+	.word	.L84
+	.byte	3,146,4,1,5,25,9
+	.half	.L287-.L84
+	.byte	3,5,1,5,7,9
+	.half	.L285-.L287
+	.byte	1,5,5,9
+	.half	.L289-.L285
+	.byte	3,3,1,5,22,7,9
+	.half	.L524-.L289
+	.byte	3,1,1,5,31,9
+	.half	.L525-.L524
+	.byte	1,5,5,9
+	.half	.L56-.L525
+	.byte	3,2,1,5,1,9
+	.half	.L57-.L56
+	.byte	3,1,1,7,9
+	.half	.L119-.L57
+	.byte	0,1,1
+.L521:
+	.sdecl	'.debug_ranges',debug,cluster('rt_calloc')
+	.sect	'.debug_ranges'
+.L118:
+	.word	-1,.L84,0,.L119-.L84,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_memory_info')
+	.sect	'.debug_info'
+.L120:
+	.word	317
+	.half	3
+	.word	.L121
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L123,.L122
+	.byte	2
+	.word	.L91
+	.byte	3
+	.byte	'rt_memory_info',0,1,235,4,6,1,1,1
+	.word	.L88,.L200,.L87
+	.byte	4
+	.byte	'total',0,1,235,4,34
+	.word	.L201,.L202
+	.byte	4
+	.byte	'used',0,1,236,4,34
+	.word	.L201,.L203
+	.byte	4
+	.byte	'max_used',0,1,237,4,34
+	.word	.L201,.L204
+	.byte	5
+	.word	.L88,.L200
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_memory_info')
+	.sect	'.debug_abbrev'
+.L121:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_memory_info')
+	.sect	'.debug_line'
+.L122:
+	.word	.L527-.L526
+.L526:
+	.half	3
+	.word	.L529-.L528
+.L528:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0,0,0,0,0
+.L529:
+	.byte	5,5,7,0,5,2
+	.word	.L88
+	.byte	3,238,4,1,5,18,7,9
+	.half	.L530-.L88
+	.byte	3,1,1,5,16,9
+	.half	.L531-.L530
+	.byte	1,5,5,9
+	.half	.L68-.L531
+	.byte	3,1,1,5,17,7,9
+	.half	.L532-.L68
+	.byte	3,1,1,5,15,9
+	.half	.L533-.L532
+	.byte	1,5,5,9
+	.half	.L69-.L533
+	.byte	3,1,1,5,21,7,9
+	.half	.L534-.L69
+	.byte	3,1,1,5,19,9
+	.half	.L535-.L534
+	.byte	1,5,1,9
+	.half	.L70-.L535
+	.byte	3,1,1,7,9
+	.half	.L124-.L70
+	.byte	0,1,1
+.L527:
+	.sdecl	'.debug_ranges',debug,cluster('rt_memory_info')
+	.sect	'.debug_ranges'
+.L123:
+	.word	-1,.L88,0,.L124-.L88,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_malloc_sethook')
+	.sect	'.debug_info'
+.L125:
+	.word	277
+	.half	3
+	.word	.L126
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L128,.L127
+	.byte	2
+	.word	.L91
+	.byte	3
+	.byte	'rt_malloc_sethook',0,1,75,6,1,1,1
+	.word	.L72,.L205,.L71
+	.byte	4
+	.byte	'hook',0,1,75,31
+	.word	.L206,.L207
+	.byte	5
+	.word	.L72,.L205
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_malloc_sethook')
+	.sect	'.debug_abbrev'
+.L126:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_malloc_sethook')
+	.sect	'.debug_line'
+.L127:
+	.word	.L537-.L536
+.L536:
+	.half	3
+	.word	.L539-.L538
+.L538:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0,0,0,0,0
+.L539:
+	.byte	5,5,7,0,5,2
+	.word	.L72
+	.byte	3,204,0,1,5,20,9
+	.half	.L540-.L72
+	.byte	1,5,1,9
+	.half	.L541-.L540
+	.byte	3,1,1,7,9
+	.half	.L129-.L541
+	.byte	0,1,1
+.L537:
+	.sdecl	'.debug_ranges',debug,cluster('rt_malloc_sethook')
+	.sect	'.debug_ranges'
+.L128:
+	.word	-1,.L72,0,.L129-.L72,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_free_sethook')
+	.sect	'.debug_info'
+.L130:
+	.word	275
+	.half	3
+	.word	.L131
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L133,.L132
+	.byte	2
+	.word	.L91
+	.byte	3
+	.byte	'rt_free_sethook',0,1,86,6,1,1,1
+	.word	.L74,.L208,.L73
+	.byte	4
+	.byte	'hook',0,1,86,29
+	.word	.L209,.L210
+	.byte	5
+	.word	.L74,.L208
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_free_sethook')
+	.sect	'.debug_abbrev'
+.L131:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_free_sethook')
+	.sect	'.debug_line'
+.L132:
+	.word	.L543-.L542
+.L542:
+	.half	3
+	.word	.L545-.L544
+.L544:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0,0,0,0,0
+.L545:
+	.byte	5,5,7,0,5,2
+	.word	.L74
+	.byte	3,215,0,1,5,18,9
+	.half	.L546-.L74
+	.byte	1,5,1,9
+	.half	.L547-.L546
+	.byte	3,1,1,7,9
+	.half	.L134-.L547
+	.byte	0,1,1
+.L543:
+	.sdecl	'.debug_ranges',debug,cluster('rt_free_sethook')
+	.sect	'.debug_ranges'
+.L133:
+	.word	-1,.L74,0,.L134-.L74,0,0
+	.sdecl	'.debug_info',debug,cluster('plug_holes')
+	.sect	'.debug_info'
+.L135:
+	.word	307
+	.half	3
+	.word	.L136
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L138,.L137
+	.byte	2
+	.word	.L91
+	.byte	3
+	.byte	'plug_holes',0,1,156,1,13,1,1
+	.word	.L76,.L211,.L75
+	.byte	4
+	.byte	'mem',0,1,156,1,41
+	.word	.L173,.L212
+	.byte	5
+	.word	.L76,.L211
+	.byte	6
+	.byte	'nmem',0,1,158,1,22
+	.word	.L173,.L213
+	.byte	6
+	.byte	'pmem',0,1,159,1,22
+	.word	.L173,.L214
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('plug_holes')
+	.sect	'.debug_abbrev'
+.L136:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3,8,58
+	.byte	15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('plug_holes')
+	.sect	'.debug_line'
+.L137:
+	.word	.L549-.L548
+.L548:
+	.half	3
+	.word	.L551-.L550
+.L550:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0,0,0,0,0
+.L551:
+	.byte	5,32,7,0,5,2
+	.word	.L76
+	.byte	3,165,1,1,5,44,9
+	.half	.L552-.L76
+	.byte	1,5,40,9
+	.half	.L553-.L552
+	.byte	1,5,9,9
+	.half	.L222-.L553
+	.byte	3,1,1,5,13,7,9
+	.half	.L554-.L222
+	.byte	3,1,1,5,20,9
+	.half	.L555-.L554
+	.byte	1,5,45,7,9
+	.half	.L556-.L555
+	.byte	3,1,1,5,28,9
+	.half	.L557-.L556
+	.byte	1,5,13,7,9
+	.half	.L558-.L557
+	.byte	3,5,1,5,9,9
+	.half	.L559-.L558
+	.byte	1,5,13,7,9
+	.half	.L560-.L559
+	.byte	3,2,1,5,19,9
+	.half	.L561-.L560
+	.byte	1,5,25,9
+	.half	.L5-.L561
+	.byte	3,2,1,5,19,9
+	.half	.L562-.L5
+	.byte	1,5,30,9
+	.half	.L563-.L562
+	.byte	3,1,1,5,43,9
+	.half	.L564-.L563
+	.byte	1,5,38,9
+	.half	.L565-.L564
+	.byte	1,5,80,9
+	.half	.L223-.L565
+	.byte	1,5,78,9
+	.half	.L566-.L223
+	.byte	1,5,58,9
+	.half	.L567-.L566
+	.byte	1,5,32,9
+	.half	.L2-.L567
+	.byte	3,4,1,5,44,9
+	.half	.L568-.L2
+	.byte	1,5,40,9
+	.half	.L569-.L568
+	.byte	1,5,9,9
+	.half	.L224-.L569
+	.byte	3,1,1,5,28,7,9
+	.half	.L570-.L224
+	.byte	1,5,35,9
+	.half	.L571-.L570
+	.byte	1,5,13,7,9
+	.half	.L572-.L571
+	.byte	3,3,1,5,9,9
+	.half	.L573-.L572
+	.byte	1,5,13,7,9
+	.half	.L574-.L573
+	.byte	3,2,1,5,19,9
+	.half	.L575-.L574
+	.byte	1,5,25,9
+	.half	.L8-.L575
+	.byte	3,2,1,5,20,9
+	.half	.L576-.L8
+	.byte	1,5,30,9
+	.half	.L577-.L576
+	.byte	3,1,1,5,42,9
+	.half	.L578-.L577
+	.byte	1,5,38,9
+	.half	.L579-.L578
+	.byte	1,5,80,9
+	.half	.L580-.L579
+	.byte	1,5,78,9
+	.half	.L581-.L580
+	.byte	1,5,57,9
+	.half	.L582-.L581
+	.byte	1,5,1,9
+	.half	.L6-.L582
+	.byte	3,2,1,7,9
+	.half	.L139-.L6
+	.byte	0,1,1
+.L549:
+	.sdecl	'.debug_ranges',debug,cluster('plug_holes')
+	.sect	'.debug_ranges'
+.L138:
+	.word	-1,.L76,0,.L139-.L76,0,0
+	.sdecl	'.debug_info',debug,cluster('list_mem')
+	.sect	'.debug_info'
+.L140:
+	.word	252
+	.half	3
+	.word	.L141
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L143,.L142
+	.byte	2
+	.word	.L91
+	.byte	3
+	.byte	'list_mem',0,1,250,4,6,1,1,1
+	.word	.L90,.L215,.L89
+	.byte	4
+	.word	.L90,.L215
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('list_mem')
+	.sect	'.debug_abbrev'
+.L141:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('list_mem')
+	.sect	'.debug_line'
+.L142:
+	.word	.L584-.L583
+.L583:
+	.half	3
+	.word	.L586-.L585
+.L585:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0,0,0,0,0
+.L586:
+	.byte	5,6,7,0,5,2
+	.word	.L90
+	.byte	3,249,4,1,5,38,9
+	.half	.L300-.L90
+	.byte	3,2,1,5,16,9
+	.half	.L587-.L300
+	.byte	1,5,38,9
+	.half	.L588-.L587
+	.byte	3,1,1,5,16,9
+	.half	.L589-.L588
+	.byte	1,5,50,9
+	.half	.L590-.L589
+	.byte	3,1,1,5,16,9
+	.half	.L591-.L590
+	.byte	1,5,1,9
+	.half	.L592-.L591
+	.byte	3,1,1,7,9
+	.half	.L144-.L592
+	.byte	0,1,1
+.L584:
+	.sdecl	'.debug_ranges',debug,cluster('list_mem')
+	.sect	'.debug_ranges'
+.L143:
+	.word	-1,.L90,0,.L144-.L90,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_malloc_hook')
+	.sect	'.debug_info'
+.L145:
+	.word	234
+	.half	3
+	.word	.L146
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L91
+	.byte	3
+	.byte	'rt_malloc_hook',0,1,60,15
+	.word	.L206
+	.byte	5,3
+	.word	rt_malloc_hook
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_malloc_hook')
+	.sect	'.debug_abbrev'
+.L146:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_free_hook')
+	.sect	'.debug_info'
+.L147:
+	.word	232
+	.half	3
+	.word	.L148
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L91
+	.byte	3
+	.byte	'rt_free_hook',0,1,61,15
+	.word	.L209
+	.byte	5,3
+	.word	rt_free_hook
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_free_hook')
+	.sect	'.debug_abbrev'
+.L148:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_info',debug,cluster('heap_ptr')
+	.sect	'.debug_info'
+.L149:
+	.word	228
+	.half	3
+	.word	.L150
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L91
+	.byte	3
+	.byte	'heap_ptr',0,1,117,20
+	.word	.L216
+	.byte	5,3
+	.word	heap_ptr
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('heap_ptr')
+	.sect	'.debug_abbrev'
+.L150:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_info',debug,cluster('heap_end')
+	.sect	'.debug_info'
+.L151:
+	.word	228
+	.half	3
+	.word	.L152
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L91
+	.byte	3
+	.byte	'heap_end',0,1,120,25
+	.word	.L173
+	.byte	5,3
+	.word	heap_end
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('heap_end')
+	.sect	'.debug_abbrev'
+.L152:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_info',debug,cluster('lfree')
+	.sect	'.debug_info'
+.L153:
+	.word	226
+	.half	3
+	.word	.L154
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L91
+	.byte	3
+	.byte	'lfree',0,1,131,1,25
+	.word	.L173
+	.byte	5,3
+	.word	lfree
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('lfree')
+	.sect	'.debug_abbrev'
+.L154:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_info',debug,cluster('heap_sem')
+	.sect	'.debug_info'
+.L155:
+	.word	229
+	.half	3
+	.word	.L156
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L91
+	.byte	3
+	.byte	'heap_sem',0,1,133,1,28
+	.word	.L217
+	.byte	5,3
+	.word	heap_sem
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('heap_sem')
+	.sect	'.debug_abbrev'
+.L156:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_info',debug,cluster('mem_size_aligned')
+	.sect	'.debug_info'
+.L157:
+	.word	237
+	.half	3
+	.word	.L158
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L91
+	.byte	3
+	.byte	'mem_size_aligned',0,1,134,1,18
+	.word	.L175
+	.byte	5,3
+	.word	mem_size_aligned
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('mem_size_aligned')
+	.sect	'.debug_abbrev'
+.L158:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_info',debug,cluster('used_mem')
+	.sect	'.debug_info'
+.L159:
+	.word	229
+	.half	3
+	.word	.L160
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L91
+	.byte	3
+	.byte	'used_mem',0,1,137,1,18
+	.word	.L175
+	.byte	5,3
+	.word	used_mem
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('used_mem')
+	.sect	'.debug_abbrev'
+.L160:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_info',debug,cluster('max_mem')
+	.sect	'.debug_info'
+.L161:
+	.word	228
+	.half	3
+	.word	.L162
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L91
+	.byte	3
+	.byte	'max_mem',0,1,137,1,28
+	.word	.L175
+	.byte	5,3
+	.word	max_mem
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('max_mem')
+	.sect	'.debug_abbrev'
+.L162:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_info',debug,cluster('__fsym_list_mem_name')
+	.sect	'.debug_info'
+.L163:
+	.word	242
+	.half	3
+	.word	.L164
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L91
+	.byte	3
+	.byte	'__fsym_list_mem_name',0,1,128,5,1
+	.word	.L218
+	.byte	1,5,3
+	.word	__fsym_list_mem_name
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('__fsym_list_mem_name')
+	.sect	'.debug_abbrev'
+.L164:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('__fsym_list_mem_desc')
+	.sect	'.debug_info'
+.L165:
+	.word	242
+	.half	3
+	.word	.L166
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L91
+	.byte	3
+	.byte	'__fsym_list_mem_desc',0,1,128,5,1
+	.word	.L219
+	.byte	1,5,3
+	.word	__fsym_list_mem_desc
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('__fsym_list_mem_desc')
+	.sect	'.debug_abbrev'
+.L166:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('__fsym_list_mem')
+	.sect	'.debug_info'
+.L167:
+	.word	237
+	.half	3
+	.word	.L168
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/mem.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L91
+	.byte	3
+	.byte	'__fsym_list_mem',0,1,128,5,1
+	.word	.L220
+	.byte	1,5,3
+	.word	__fsym_list_mem
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('__fsym_list_mem')
+	.sect	'.debug_abbrev'
+.L168:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_loc',debug,cluster('list_mem')
+	.sect	'.debug_loc'
+.L89:
+	.word	-1,.L90,0,.L300-.L90
+	.half	2
+	.byte	138,0
+	.word	.L300-.L90,.L215-.L90
+	.half	2
+	.byte	138,8
+	.word	.L215-.L90,.L215-.L90
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('plug_holes')
+	.sect	'.debug_loc'
+.L212:
+	.word	-1,.L76,0,.L221-.L76
+	.half	1
+	.byte	100
+	.word	0,0
+.L213:
+	.word	-1,.L76,.L222-.L76,.L223-.L76
+	.half	1
+	.byte	111
+	.word	0,0
+.L75:
+	.word	-1,.L76,0,.L211-.L76
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L214:
+	.word	-1,.L76,.L224-.L76,.L225-.L76
+	.half	1
+	.byte	98
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_calloc')
+	.sect	'.debug_loc'
+.L197:
+	.word	-1,.L84,0,.L284-.L84
+	.half	1
+	.byte	84
+	.word	.L286-.L84,.L196-.L84
+	.half	1
+	.byte	95
+	.word	0,0
+.L199:
+	.word	-1,.L84,.L285-.L84,.L288-.L84
+	.half	1
+	.byte	98
+	.word	.L289-.L84,.L196-.L84
+	.half	1
+	.byte	111
+	.word	.L288-.L84,.L56-.L84
+	.half	1
+	.byte	100
+	.word	.L290-.L84,.L196-.L84
+	.half	1
+	.byte	98
+	.word	0,0
+.L83:
+	.word	-1,.L84,0,.L196-.L84
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L198:
+	.word	-1,.L84,0,.L285-.L84
+	.half	1
+	.byte	85
+	.word	.L287-.L84,.L196-.L84
+	.half	1
+	.byte	88
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_free')
+	.sect	'.debug_loc'
+.L186:
+	.word	-1,.L86,.L295-.L86,.L59-.L86
+	.half	1
+	.byte	109
+	.word	.L296-.L86,.L297-.L86
+	.half	1
+	.byte	95
+	.word	.L298-.L86,.L299-.L86
+	.half	1
+	.byte	100
+	.word	0,0
+.L185:
+	.word	-1,.L86,0,.L61-.L86
+	.half	1
+	.byte	100
+	.word	.L292-.L86,.L184-.L86
+	.half	1
+	.byte	108
+	.word	.L293-.L86,.L62-.L86
+	.half	1
+	.byte	95
+	.word	.L63-.L86,.L294-.L86
+	.half	1
+	.byte	95
+	.word	0,0
+.L85:
+	.word	-1,.L86,0,.L291-.L86
+	.half	2
+	.byte	138,0
+	.word	.L291-.L86,.L184-.L86
+	.half	2
+	.byte	138,16
+	.word	.L184-.L86,.L184-.L86
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_free_sethook')
+	.sect	'.debug_loc'
+.L210:
+	.word	-1,.L74,0,.L208-.L74
+	.half	1
+	.byte	100
+	.word	0,0
+.L73:
+	.word	-1,.L74,0,.L208-.L74
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_malloc')
+	.sect	'.debug_loc'
+.L182:
+	.word	-1,.L80,.L245-.L80,.L20-.L80
+	.half	1
+	.byte	108
+	.word	0,0
+.L183:
+	.word	-1,.L80,.L248-.L80,.L249-.L80
+	.half	1
+	.byte	111
+	.word	0,0
+.L180:
+	.word	-1,.L80,.L244-.L80,.L33-.L80
+	.half	1
+	.byte	82
+	.word	.L22-.L80,.L251-.L80
+	.half	1
+	.byte	82
+	.word	0,0
+.L181:
+	.word	-1,.L80,.L246-.L80,.L247-.L80
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L79:
+	.word	-1,.L80,0,.L178-.L80
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L179:
+	.word	-1,.L80,0,.L243-.L80
+	.half	1
+	.byte	84
+	.word	.L243-.L80,.L14-.L80
+	.half	1
+	.byte	88
+	.word	.L250-.L80,.L34-.L80
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_malloc_sethook')
+	.sect	'.debug_loc'
+.L207:
+	.word	-1,.L72,0,.L205-.L72
+	.half	1
+	.byte	100
+	.word	0,0
+.L71:
+	.word	-1,.L72,0,.L205-.L72
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_memory_info')
+	.sect	'.debug_loc'
+.L204:
+	.word	-1,.L88,0,.L200-.L88
+	.half	1
+	.byte	102
+	.word	0,0
+.L87:
+	.word	-1,.L88,0,.L200-.L88
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L202:
+	.word	-1,.L88,0,.L200-.L88
+	.half	1
+	.byte	100
+	.word	0,0
+.L203:
+	.word	-1,.L88,0,.L200-.L88
+	.half	1
+	.byte	101
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_realloc')
+	.sect	'.debug_loc'
+.L193:
+	.word	-1,.L82,.L262-.L82,.L263-.L82
+	.half	1
+	.byte	111
+	.word	0,0
+.L194:
+	.word	-1,.L82,.L272-.L82,.L271-.L82
+	.half	1
+	.byte	100
+	.word	.L273-.L82,.L48-.L82
+	.half	1
+	.byte	95
+	.word	0,0
+.L189:
+	.word	-1,.L82,0,.L252-.L82
+	.half	1
+	.byte	84
+	.word	.L252-.L82,.L255-.L82
+	.half	1
+	.byte	95
+	.word	.L257-.L82,.L256-.L82
+	.half	1
+	.byte	84
+	.word	.L48-.L82,.L38-.L82
+	.half	1
+	.byte	95
+	.word	.L277-.L82,.L278-.L82
+	.half	1
+	.byte	84
+	.word	0,0
+.L195:
+	.word	-1,.L82,.L278-.L82,.L279-.L82
+	.half	1
+	.byte	98
+	.word	.L275-.L82,.L38-.L82
+	.half	1
+	.byte	111
+	.word	.L279-.L82,.L280-.L82
+	.half	1
+	.byte	100
+	.word	.L283-.L82,.L38-.L82
+	.half	1
+	.byte	98
+	.word	0,0
+.L191:
+	.word	-1,.L82,.L263-.L82,.L264-.L82
+	.half	1
+	.byte	111
+	.word	.L261-.L82,.L265-.L82
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L46-.L82,.L269-.L82
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L48-.L82,.L275-.L82
+	.half	1
+	.byte	111
+	.word	.L48-.L82,.L276-.L82
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L192:
+	.word	-1,.L82,.L270-.L82,.L271-.L82
+	.half	1
+	.byte	81
+	.word	0,0
+.L188:
+	.word	-1,.L82,0,.L253-.L82
+	.half	1
+	.byte	100
+	.word	.L254-.L82,.L187-.L82
+	.half	1
+	.byte	108
+	.word	.L39-.L82,.L256-.L82
+	.half	1
+	.byte	100
+	.word	.L41-.L82,.L258-.L82
+	.half	1
+	.byte	100
+	.word	.L259-.L82,.L43-.L82
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L260-.L82,.L44-.L82
+	.half	1
+	.byte	98
+	.word	.L44-.L82,.L261-.L82
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L268-.L82,.L46-.L82
+	.half	1
+	.byte	98
+	.word	.L274-.L82,.L48-.L82
+	.half	1
+	.byte	98
+	.word	.L281-.L82,.L280-.L82
+	.half	1
+	.byte	101
+	.word	.L282-.L82,.L52-.L82
+	.half	1
+	.byte	100
+	.word	0,0
+.L81:
+	.word	-1,.L82,0,.L187-.L82
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L190:
+	.word	-1,.L82,.L266-.L82,.L267-.L82
+	.half	1
+	.byte	88
+	.word	.L48-.L82,.L38-.L82
+	.half	1
+	.byte	88
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_system_heap_init')
+	.sect	'.debug_loc'
+.L171:
+	.word	-1,.L78,0,.L227-.L78
+	.half	1
+	.byte	100
+	.word	.L229-.L78,.L230-.L78
+	.half	1
+	.byte	95
+	.word	.L235-.L78,.L236-.L78
+	.half	1
+	.byte	95
+	.word	.L11-.L78,.L237-.L78
+	.half	1
+	.byte	100
+	.word	0,0
+.L176:
+	.word	-1,.L78,.L231-.L78,.L228-.L78
+	.half	1
+	.byte	81
+	.word	.L11-.L78,.L238-.L78
+	.half	1
+	.byte	81
+	.word	0,0
+.L172:
+	.word	-1,.L78,0,.L228-.L78
+	.half	1
+	.byte	101
+	.word	.L232-.L78,.L233-.L78
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L236-.L78,.L11-.L78
+	.half	1
+	.byte	95
+	.word	.L11-.L78,.L239-.L78
+	.half	1
+	.byte	101
+	.word	0,0
+.L177:
+	.word	-1,.L78,.L234-.L78,.L228-.L78
+	.half	1
+	.byte	82
+	.word	.L11-.L78,.L240-.L78
+	.half	1
+	.byte	82
+	.word	0,0
+.L174:
+	.word	-1,.L78,.L241-.L78,.L242-.L78
+	.half	1
+	.byte	111
+	.word	0,0
+.L77:
+	.word	-1,.L78,0,.L226-.L78
+	.half	2
+	.byte	138,0
+	.word	.L226-.L78,.L169-.L78
+	.half	2
+	.byte	138,8
+	.word	.L169-.L78,.L169-.L78
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L593:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('rt_malloc_sethook')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L593,.L72,.L205-.L72
+	.byte	8,18,8,19,8,21,8,22,8,23,0,0
+	.sdecl	'.debug_frame',debug,cluster('rt_free_sethook')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L593,.L74,.L208-.L74
+	.byte	8,18,8,19,8,21,8,22,8,23,0,0
+	.sdecl	'.debug_frame',debug,cluster('plug_holes')
+	.sect	'.debug_frame'
+	.word	20
+	.word	.L593,.L76,.L211-.L76
+	.byte	8,19,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('rt_system_heap_init')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L593,.L78,.L169-.L78
+	.byte	4
+	.word	(.L226-.L78)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L169-.L226)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('rt_malloc')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L593,.L80,.L178-.L80
+	.sdecl	'.debug_frame',debug,cluster('rt_realloc')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L593,.L82,.L187-.L82
+	.sdecl	'.debug_frame',debug,cluster('rt_calloc')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L593,.L84,.L196-.L84
+	.sdecl	'.debug_frame',debug,cluster('rt_free')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L593,.L86,.L184-.L86
+	.byte	4
+	.word	(.L291-.L86)/2
+	.byte	19,16,22,26,3,19,138,16,4
+	.word	(.L184-.L291)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('rt_memory_info')
+	.sect	'.debug_frame'
+	.word	20
+	.word	.L593,.L88,.L200-.L88
+	.byte	8,18,8,19,8,23,0,0
+	.sdecl	'.debug_frame',debug,cluster('list_mem')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L593,.L90,.L215-.L90
+	.byte	4
+	.word	(.L300-.L90)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L215-.L300)/2
+	.byte	19,0,8,26,0,0
+	; Module end

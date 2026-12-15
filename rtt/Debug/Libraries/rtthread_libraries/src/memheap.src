@@ -1,0 +1,3760 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f cc29440a --dep-file=memheap.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc26xb -D__CPU_TC26XB__ --core=tc1.6.x --fp-model=+float -D__CPU__=tc26xb -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\CODE -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\FAL -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\FAL\\\\inc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Configurations -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Platform -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Sfr -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B\\\\_Reg -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If\\\\Ccu6If -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\StdIf -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Bsp -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Comm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\General -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Math -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Time -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Asc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Lin -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Spi -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Icu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmBc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmHl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TPwm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TimerWithTrigger -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Cam -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\CStart -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Irq -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Trap -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Dma -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Dsadc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Rdc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Dts -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Eray -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Phy_Pef7071 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Crc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Fft -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\IncrEnc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Pwm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\PwmHl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim\\\\In -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Pwm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\PwmHl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Trig -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Hssl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\I2c -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Driver -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Msc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Can -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Io -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Psi5 -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Psi5s -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiMaster -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiSlave -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Sent -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Timer -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Adc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Std -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Impl -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\DataHandling -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\InternalMux -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_PinMap -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\bsp -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\components -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\components\\\\finsh -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include\\\\libc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\libcpu -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_libraries -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_libraries\\\\board -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_libraries\\\\common -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\seekfree_peripheral -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\sfud -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\sfud\\\\inc -IE:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\USER -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o Libraries/rtthread_libraries/src/memheap.src ../Libraries/rtthread_libraries/src/memheap.c"
+	.compiler_name		"ctc"
+	;source	'../Libraries/rtthread_libraries/src/memheap.c'
+
+	
+$TC16X
+	
+	.sdecl	'.text.memheap.rt_memheap_init',code,cluster('rt_memheap_init')
+	.sect	'.text.memheap.rt_memheap_init'
+	.align	2
+	
+	.global	rt_memheap_init
+; Function rt_memheap_init
+.L65:
+rt_memheap_init:	.type	func
+	mov.aa	a15,a4
+.L197:
+	mov.aa	a12,a5
+.L198:
+	mov.aa	a13,a6
+.L199:
+	mov	d8,d4
+.L200:
+	mov	d4,#7
+.L196:
+	mov.aa	a4,a15
+	mov.aa	a5,a12
+	call	rt_object_init
+.L195:
+	st.a	[a15]20,a13
+.L324:
+	insert	d15,d8,#0,#0,#2
+.L325:
+	st.w	[a15]24,d15
+.L326:
+	insert	d15,d8,#0,#0,#2
+.L327:
+	add	d15,d15,#-48
+.L328:
+	st.w	[a15]28,d15
+.L329:
+	ld.w	d15,[a15]24
+.L330:
+	ld.w	d0,[a15]28
+.L331:
+	sub	d15,d0
+.L332:
+	st.w	[a15]32,d15
+.L333:
+	lea	a2,[a15]44
+.L201:
+	mov	d15,#7840
+	addih	d15,d15,#7840
+.L334:
+	st.w	[a2],d15
+.L335:
+	st.a	[a15]48,a15
+.L336:
+	mov.a	a4,#0
+.L337:
+	st.a	[a15]52,a4
+.L338:
+	mov.a	a4,#0
+.L339:
+	st.a	[a15]56,a4
+.L340:
+	st.a	[a15]60,a2
+.L341:
+	st.a	[a15]64,a2
+.L342:
+	st.a	[a15]40,a2
+.L343:
+	mov	d15,#7840
+	addih	d15,d15,#7840
+.L344:
+	st.w	[a13],d15
+.L345:
+	st.a	[a13]4,a15
+.L346:
+	mov.a	a2,#0
+.L202:
+	st.a	[a13]8,a2
+.L347:
+	mov.a	a2,#0
+.L348:
+	st.a	[a13]12,a2
+.L349:
+	st.a	[a13]16,a13
+.L350:
+	st.a	[a13]20,a13
+.L351:
+	ld.w	d15,[a15]28
+.L352:
+	addsc.a	a2,a13,d15,#0
+.L353:
+	lea	a2,[a2]24
+.L354:
+	st.a	[a13]8,a2
+.L355:
+	ld.a	a2,[a13]8
+.L356:
+	st.a	[a13]12,a2
+.L357:
+	st.a	[a15]36,a13
+.L358:
+	ld.a	a2,[a15]40
+.L359:
+	ld.a	a2,[a2]16
+.L360:
+	st.a	[a13]16,a2
+.L361:
+	ld.a	a2,[a15]40
+.L362:
+	st.a	[a13]20,a2
+.L363:
+	ld.a	a2,[a15]40
+.L364:
+	ld.a	a2,[a2]16
+.L365:
+	st.a	[a2]20,a13
+.L366:
+	ld.a	a2,[a15]40
+.L367:
+	st.a	[a2]16,a13
+.L368:
+	ld.a	a2,[a13]8
+.L203:
+	mov	d15,#7841
+	addih	d15,d15,#7840
+.L369:
+	st.w	[a2],d15
+.L370:
+	st.a	[a2]4,a15
+.L371:
+	st.a	[a2]8,a13
+.L372:
+	st.a	[a2]12,a13
+.L373:
+	mov.a	a4,#0
+	st.a	[a2]20,a4
+.L374:
+	st.a	[a2]16,a4
+.L375:
+	lea	a4,[a15]68
+.L376:
+	mov	d4,#1
+.L377:
+	mov	d5,#0
+	mov.aa	a5,a12
+.L205:
+	call	rt_sem_init
+.L204:
+	mov	d2,#0
+.L378:
+	j	.L2
+.L2:
+	ret
+.L131:
+	
+__rt_memheap_init_function_end:
+	.size	rt_memheap_init,__rt_memheap_init_function_end-rt_memheap_init
+.L88:
+	; End of function
+	
+	.sdecl	'.text.memheap.rt_memheap_detach',code,cluster('rt_memheap_detach')
+	.sect	'.text.memheap.rt_memheap_detach'
+	.align	2
+	
+	.global	rt_memheap_detach
+; Function rt_memheap_detach
+.L67:
+rt_memheap_detach:	.type	func
+	mov.aa	a15,a4
+.L207:
+	lea	a4,[a15]68
+.L206:
+	call	rt_sem_detach
+.L383:
+	mov.aa	a4,a15
+.L208:
+	call	rt_object_detach
+.L209:
+	mov	d2,#0
+.L384:
+	j	.L3
+.L3:
+	ret
+.L142:
+	
+__rt_memheap_detach_function_end:
+	.size	rt_memheap_detach,__rt_memheap_detach_function_end-rt_memheap_detach
+.L93:
+	; End of function
+	
+	.sdecl	'.text.memheap.rt_memheap_alloc',code,cluster('rt_memheap_alloc')
+	.sect	'.text.memheap.rt_memheap_alloc'
+	.align	2
+	
+	.global	rt_memheap_alloc
+; Function rt_memheap_alloc
+.L69:
+rt_memheap_alloc:	.type	func
+	mov.aa	a15,a4
+.L212:
+	add	d15,d4,#4
+	add	d15,#-1
+	insert	d9,d15,#0,#0,#2
+.L211:
+	jge.u	d9,#12,.L4
+.L389:
+	mov	d9,#12
+.L4:
+	ld.w	d15,[a15]28
+.L390:
+	jge.u	d9,d15,.L5
+.L391:
+	mov	d8,#0
+.L213:
+	lea	a4,[a15]68
+.L210:
+	mov	d4,#-1
+	call	rt_sem_take
+.L214:
+	jeq	d2,#0,.L6
+.L392:
+	mov	d4,d2
+.L216:
+	call	rt_set_errno
+.L215:
+	mov.a	a2,#0
+.L393:
+	j	.L7
+.L6:
+	ld.a	a2,[a15]40
+.L394:
+	ld.a	a12,[a2]16
+.L218:
+	j	.L8
+.L9:
+	ld.w	d15,[a12]8
+	mov.d	d0,a12
+.L219:
+	sub	d0,d15,d0
+.L220:
+	add	d8,d0,#-24
+.L395:
+	jge.u	d8,d9,.L10
+.L396:
+	ld.a	a12,[a12]16
+.L10:
+.L8:
+	ld.a	a2,[a15]40
+.L397:
+	jeq.a	a12,a2,.L11
+.L398:
+	jlt.u	d8,d9,.L9
+.L11:
+	jlt.u	d8,d9,.L12
+.L399:
+	add	d0,d9,#24
+.L400:
+	add	d0,d0,#12
+.L401:
+	jlt.u	d8,d0,.L13
+.L151:
+	addsc.a	a2,a12,d9,#0
+.L402:
+	lea	a5,[a2]24
+.L221:
+	mov	d15,#7840
+	addih	d15,d15,#7840
+.L403:
+	st.w	[a5],d15
+.L404:
+	st.a	[a5]4,a15
+.L405:
+	st.a	[a5]12,a12
+.L406:
+	ld.a	a2,[a12]8
+.L407:
+	st.a	[a5]8,a2
+.L408:
+	ld.a	a2,[a12]8
+.L409:
+	st.a	[a2]12,a5
+.L410:
+	st.a	[a12]8,a5
+.L411:
+	ld.a	a2,[a12]16
+.L412:
+	ld.a	a4,[a12]20
+.L413:
+	st.a	[a2]20,a4
+.L414:
+	ld.a	a2,[a12]20
+.L415:
+	ld.a	a4,[a12]16
+.L416:
+	st.a	[a2]16,a4
+.L417:
+	mov.a	a2,#0
+.L418:
+	st.a	[a12]16,a2
+.L419:
+	mov.a	a2,#0
+.L420:
+	st.a	[a12]20,a2
+.L421:
+	ld.a	a2,[a15]40
+.L422:
+	ld.a	a2,[a2]16
+.L423:
+	st.a	[a5]16,a2
+.L424:
+	ld.a	a2,[a15]40
+.L425:
+	st.a	[a5]20,a2
+.L426:
+	ld.a	a2,[a15]40
+.L427:
+	ld.a	a2,[a2]16
+.L428:
+	st.a	[a2]20,a5
+.L429:
+	ld.a	a2,[a15]40
+.L430:
+	st.a	[a2]16,a5
+.L431:
+	ld.w	d15,[a15]28
+.L432:
+	sub	d15,d9
+.L433:
+	add	d15,d15,#-24
+.L434:
+	st.w	[a15]28,d15
+.L435:
+	ld.w	d15,[a15]24
+.L436:
+	ld.w	d0,[a15]28
+.L437:
+	sub	d0,d15,d0
+.L438:
+	ld.w	d15,[a15]32
+.L439:
+	jge.u	d15,d0,.L14
+.L440:
+	ld.w	d15,[a15]24
+.L441:
+	ld.w	d0,[a15]28
+.L442:
+	sub	d15,d0
+.L443:
+	st.w	[a15]32,d15
+.L14:
+	j	.L15
+.L13:
+	ld.w	d15,[a15]28
+.L444:
+	sub	d15,d8
+.L445:
+	st.w	[a15]28,d15
+.L446:
+	ld.w	d15,[a15]24
+.L447:
+	ld.w	d0,[a15]28
+.L448:
+	sub	d0,d15,d0
+.L449:
+	ld.w	d15,[a15]32
+.L450:
+	jge.u	d15,d0,.L16
+.L451:
+	ld.w	d15,[a15]24
+.L452:
+	ld.w	d0,[a15]28
+.L453:
+	sub	d15,d0
+.L454:
+	st.w	[a15]32,d15
+.L16:
+	ld.a	a2,[a12]16
+.L455:
+	ld.a	a4,[a12]20
+.L456:
+	st.a	[a2]20,a4
+.L457:
+	ld.a	a2,[a12]20
+.L458:
+	ld.a	a4,[a12]16
+.L459:
+	st.a	[a2]16,a4
+.L460:
+	mov.a	a2,#0
+.L461:
+	st.a	[a12]16,a2
+.L462:
+	mov.a	a2,#0
+.L463:
+	st.a	[a12]20,a2
+.L15:
+	mov	d15,#7841
+	addih	d15,d15,#7840
+.L464:
+	st.w	[a12],d15
+.L465:
+	lea	a4,[a15]68
+	call	rt_sem_release
+.L217:
+	lea	a2,[a12]24
+.L466:
+	j	.L17
+.L12:
+	lea	a4,[a15]68
+	call	rt_sem_release
+.L5:
+	mov.a	a2,#0
+.L467:
+	j	.L18
+.L18:
+.L17:
+.L7:
+	ret
+.L144:
+	
+__rt_memheap_alloc_function_end:
+	.size	rt_memheap_alloc,__rt_memheap_alloc_function_end-rt_memheap_alloc
+.L98:
+	; End of function
+	
+	.sdecl	'.text.memheap.rt_memheap_realloc',code,cluster('rt_memheap_realloc')
+	.sect	'.text.memheap.rt_memheap_realloc'
+	.align	2
+	
+	.global	rt_memheap_realloc
+; Function rt_memheap_realloc
+.L71:
+rt_memheap_realloc:	.type	func
+	mov.aa	a15,a4
+.L224:
+	mov.aa	a12,a5
+.L226:
+	jne	d4,#0,.L19
+.L472:
+	mov.aa	a4,a12
+.L222:
+	call	rt_memheap_free
+.L223:
+	mov.a	a2,#0
+.L473:
+	j	.L20
+.L19:
+	add	d15,d4,#4
+	add	d15,#-1
+	insert	d8,d15,#0,#0,#2
+.L228:
+	jge.u	d8,#12,.L21
+.L474:
+	mov	d8,#12
+.L21:
+	jnz.a	a12,.L22
+.L475:
+	mov.aa	a4,a15
+	mov	d4,d8
+.L229:
+	call	rt_memheap_alloc
+.L227:
+	j	.L23
+.L22:
+	lea	a13,[a12]-24
+.L232:
+	ld.w	d0,[a12]-16
+	mov.d	d1,a13
+.L233:
+	sub	d0,d1
+	add	d9,d0,#-24
+.L234:
+	jge.u	d9,d8,.L24
+.L161:
+	lea	a4,[a15]68
+.L230:
+	mov	d4,#-1
+	call	rt_sem_take
+.L231:
+	jeq	d2,#0,.L25
+.L476:
+	mov	d4,d2
+.L236:
+	call	rt_set_errno
+.L235:
+	mov.a	a2,#0
+.L477:
+	j	.L26
+.L25:
+	ld.a	a5,[a12]-16
+.L238:
+	ld.w	d0,[a5]
+	jnz.t	d0:0,.L27
+.L164:
+	ld.w	d15,[a5]8
+	mov.d	d0,a5
+.L240:
+	sub	d0,d15,d0
+.L241:
+	add	d0,d0,#-24
+.L242:
+	add	d0,d9
+.L243:
+	add	d15,d8,#12
+.L478:
+	jge.u	d15,d0,.L28
+.L479:
+	ld.w	d15,[a15]28
+.L480:
+	sub	d0,d8,d9
+.L481:
+	sub	d15,d0
+.L482:
+	st.w	[a15]28,d15
+.L483:
+	ld.w	d15,[a15]24
+.L484:
+	ld.w	d0,[a15]28
+.L485:
+	sub	d0,d15,d0
+.L486:
+	ld.w	d15,[a15]32
+.L487:
+	jge.u	d15,d0,.L29
+.L488:
+	ld.w	d15,[a15]24
+.L489:
+	ld.w	d0,[a15]28
+.L490:
+	sub	d15,d0
+.L491:
+	st.w	[a15]32,d15
+.L29:
+	ld.a	a2,[a5]16
+.L492:
+	ld.a	a4,[a5]20
+.L493:
+	st.a	[a2]20,a4
+.L494:
+	ld.a	a2,[a5]20
+.L495:
+	ld.a	a4,[a5]16
+.L496:
+	st.a	[a2]16,a4
+.L497:
+	ld.a	a2,[a5]8
+.L498:
+	ld.a	a4,[a5]12
+.L499:
+	st.a	[a2]12,a4
+.L500:
+	ld.a	a2,[a5]12
+.L501:
+	ld.a	a4,[a5]8
+.L502:
+	st.a	[a2]8,a4
+.L503:
+	addsc.a	a4,a12,d8,#0
+.L239:
+	mov	d15,#7840
+	addih	d15,d15,#7840
+.L504:
+	st.w	[a4],d15
+.L505:
+	st.a	[a4]4,a15
+.L506:
+	st.a	[a4]12,a13
+.L507:
+	ld.a	a2,[a12]-16
+.L508:
+	st.a	[a4]8,a2
+.L509:
+	ld.a	a2,[a12]-16
+.L510:
+	st.a	[a2]12,a4
+.L511:
+	st.a	[a12]-16,a4
+.L512:
+	ld.a	a2,[a15]40
+.L513:
+	ld.a	a2,[a2]16
+.L514:
+	st.a	[a4]16,a2
+.L515:
+	ld.a	a2,[a15]40
+.L516:
+	st.a	[a4]20,a2
+.L517:
+	ld.a	a2,[a15]40
+.L518:
+	ld.a	a2,[a2]16
+.L519:
+	st.a	[a2]20,a4
+.L520:
+	ld.a	a2,[a15]40
+.L521:
+	st.a	[a2]16,a4
+.L522:
+	lea	a4,[a15]68
+.L244:
+	call	rt_sem_release
+.L237:
+	mov.aa	a2,a12
+.L245:
+	j	.L30
+.L28:
+.L27:
+	lea	a4,[a15]68
+	call	rt_sem_release
+.L246:
+	mov.aa	a4,a15
+.L247:
+	mov	d4,d8
+.L249:
+	call	rt_memheap_alloc
+.L248:
+	mov.aa	a15,a2
+.L225:
+	jz.a	a15,.L31
+.L523:
+	jge.u	d9,d8,.L32
+.L524:
+	mov	d4,d9
+.L525:
+	j	.L33
+.L32:
+	mov	d4,d8
+.L33:
+	mov.aa	a4,a15
+.L250:
+	mov.aa	a5,a12
+.L252:
+	call	rt_memcpy
+.L251:
+	mov.aa	a4,a12
+.L253:
+	call	rt_memheap_free
+.L31:
+	mov.aa	a2,a15
+.L254:
+	j	.L34
+.L24:
+	add	d15,d8,#24
+.L526:
+	add	d15,d15,#12
+.L527:
+	jlt.u	d15,d9,.L35
+.L528:
+	mov.aa	a2,a12
+.L257:
+	j	.L36
+.L35:
+	lea	a4,[a15]68
+.L256:
+	mov	d4,#-1
+	call	rt_sem_take
+.L255:
+	jeq	d2,#0,.L37
+.L529:
+	mov	d4,d2
+.L259:
+	call	rt_set_errno
+.L258:
+	mov.a	a2,#0
+.L530:
+	j	.L38
+.L37:
+	addsc.a	a2,a12,d8,#0
+.L531:
+	lea	a5,[a2]0
+.L261:
+	mov	d15,#7840
+	addih	d15,d15,#7840
+.L532:
+	st.w	[a5],d15
+.L533:
+	st.a	[a5]4,a15
+.L534:
+	st.a	[a5]12,a13
+.L535:
+	ld.a	a2,[a12]-16
+.L536:
+	st.a	[a5]8,a2
+.L537:
+	ld.a	a2,[a12]-16
+.L538:
+	st.a	[a2]12,a5
+.L539:
+	st.a	[a12]-16,a5
+.L540:
+	ld.a	a2,[a5]8
+	ld.w	d15,[a2]
+	jnz.t	d15:0,.L39
+.L167:
+	ld.a	a2,[a5]8
+.L262:
+	ld.w	d0,[a15]28
+.L541:
+	ld.w	d15,[a2]8
+	mov.d	d1,a2
+.L264:
+	sub	d15,d1
+	add	d15,d15,#-24
+.L542:
+	sub	d0,d15
+.L543:
+	st.w	[a15]28,d0
+.L544:
+	ld.a	a4,[a2]8
+.L545:
+	st.a	[a4]12,a5
+.L546:
+	ld.a	a4,[a2]8
+.L547:
+	st.a	[a5]8,a4
+.L548:
+	ld.a	a4,[a2]16
+.L549:
+	ld.a	a6,[a2]20
+.L550:
+	st.a	[a4]20,a6
+.L551:
+	ld.a	a4,[a2]20
+.L552:
+	ld.a	a2,[a2]16
+.L263:
+	st.a	[a4]16,a2
+.L39:
+	ld.a	a2,[a15]40
+.L553:
+	ld.a	a2,[a2]16
+.L554:
+	st.a	[a5]16,a2
+.L555:
+	ld.a	a2,[a15]40
+.L556:
+	st.a	[a5]20,a2
+.L557:
+	ld.a	a2,[a15]40
+.L558:
+	ld.a	a2,[a2]16
+.L559:
+	st.a	[a2]20,a5
+.L560:
+	ld.a	a2,[a15]40
+.L561:
+	st.a	[a2]16,a5
+.L562:
+	ld.w	d0,[a15]28
+.L563:
+	ld.w	d15,[a5]8
+	mov.d	d1,a5
+.L265:
+	sub	d15,d1
+	add	d15,d15,#-24
+.L564:
+	add	d0,d15
+.L565:
+	st.w	[a15]28,d0
+.L566:
+	lea	a4,[a15]68
+	call	rt_sem_release
+.L260:
+	mov.aa	a2,a12
+.L266:
+	j	.L40
+.L40:
+.L38:
+.L36:
+.L34:
+.L30:
+.L26:
+.L23:
+.L20:
+	ret
+.L153:
+	
+__rt_memheap_realloc_function_end:
+	.size	rt_memheap_realloc,__rt_memheap_realloc_function_end-rt_memheap_realloc
+.L103:
+	; End of function
+	
+	.sdecl	'.text.memheap.rt_memheap_free',code,cluster('rt_memheap_free')
+	.sect	'.text.memheap.rt_memheap_free'
+	.align	2
+	
+	.global	rt_memheap_free
+; Function rt_memheap_free
+.L73:
+rt_memheap_free:	.type	func
+	mov.aa	a12,a4
+.L268:
+	jnz.a	a12,.L41
+.L571:
+	j	.L42
+.L41:
+	mov	d8,#1
+.L269:
+	lea	a14,[a12]-24
+.L270:
+	ld.w	d0,[a14]
+.L572:
+	mov	d15,#7841
+	addih	d15,d15,#7840
+.L573:
+	jeq	d15,d0,.L43
+.L43:
+	ld.a	a13,[a12]-20
+.L271:
+	lea	a4,[a13]68
+.L267:
+	mov	d4,#-1
+	call	rt_sem_take
+.L272:
+	jeq	d2,#0,.L44
+.L574:
+	mov	d4,d2
+.L274:
+	call	rt_set_errno
+.L273:
+	j	.L45
+.L44:
+	mov	d0,#7840
+	addih	d0,d0,#7840
+.L575:
+	st.w	[a14],d0
+.L576:
+	ld.w	d15,[a13]28
+.L577:
+	ld.w	d0,[a12]-16
+	mov.d	d1,a14
+.L275:
+	sub	d0,d1
+	add	d0,d0,#-24
+.L578:
+	add	d15,d0
+	st.w	[a13]28,d15
+.L579:
+	ld.a	a2,[a12]-12
+	ld.w	d15,[a2]
+	jnz.t	d15:0,.L46
+.L580:
+	ld.w	d15,[a13]28
+.L581:
+	add	d15,d15,#24
+	st.w	[a13]28,d15
+.L582:
+	ld.a	a2,[a12]-12
+.L583:
+	ld.a	a15,[a12]-16
+.L584:
+	st.a	[a2]8,a15
+.L585:
+	ld.a	a15,[a12]-16
+.L586:
+	ld.a	a2,[a12]-12
+.L587:
+	st.a	[a15]12,a2
+.L588:
+	ld.a	a14,[a12]-12
+.L276:
+	mov	d8,#0
+.L46:
+	ld.a	a15,[a14]8
+	ld.w	d15,[a15]
+	jnz.t	d15:0,.L47
+.L589:
+	ld.w	d15,[a13]28
+.L590:
+	add	d15,d15,#24
+	st.w	[a13]28,d15
+.L591:
+	ld.a	a15,[a14]8
+.L277:
+	ld.a	a2,[a15]8
+.L592:
+	st.a	[a2]12,a14
+.L593:
+	ld.a	a2,[a15]8
+.L594:
+	st.a	[a14]8,a2
+.L595:
+	ld.a	a2,[a15]16
+.L596:
+	ld.a	a4,[a15]20
+.L597:
+	st.a	[a2]20,a4
+.L598:
+	ld.a	a2,[a15]20
+.L599:
+	ld.a	a15,[a15]16
+.L278:
+	st.a	[a2]16,a15
+.L47:
+	jeq	d8,#0,.L48
+.L600:
+	ld.a	a15,[a13]40
+.L601:
+	ld.a	a15,[a15]16
+.L602:
+	st.a	[a14]16,a15
+.L603:
+	ld.a	a15,[a13]40
+.L604:
+	st.a	[a14]20,a15
+.L605:
+	ld.a	a15,[a13]40
+.L606:
+	ld.a	a15,[a15]16
+.L607:
+	st.a	[a15]20,a14
+.L608:
+	ld.a	a15,[a13]40
+.L609:
+	st.a	[a15]16,a14
+.L48:
+	lea	a4,[a13]68
+	call	rt_sem_release
+.L45:
+.L42:
+	ret
+.L169:
+	
+__rt_memheap_free_function_end:
+	.size	rt_memheap_free,__rt_memheap_free_function_end-rt_memheap_free
+.L108:
+	; End of function
+	
+	.sdecl	'.text.memheap._memheap_dump_tag',code,cluster('_memheap_dump_tag')
+	.sect	'.text.memheap._memheap_dump_tag'
+	.align	2
+	
+; Function _memheap_dump_tag
+.L75:
+_memheap_dump_tag:	.type	func
+	sub.a	a10,#16
+.L279:
+	mov.aa	a15,a4
+.L281:
+	lea	a5,[a15]16
+.L283:
+	lea	a4,[a10]8
+.L280:
+	mov	d4,#4
+	call	rt_memcpy
+.L284:
+	lea	a5,[a15]20
+.L285:
+	lea	a4,[a10]12
+.L614:
+	mov	d4,#4
+	call	rt_memcpy
+.L286:
+	mov	d15,#8
+	st.w	[a10],d15
+.L615:
+	lea	a15,[a10]8
+.L282:
+	st.a	[a10]4,a15
+.L616:
+	movh.a	a4,#@his(.1.str)
+	lea	a4,[a4]@los(.1.str)
+	call	rt_kprintf
+.L617:
+	ret
+.L176:
+	
+___memheap_dump_tag_function_end:
+	.size	_memheap_dump_tag,___memheap_dump_tag_function_end-_memheap_dump_tag
+.L113:
+	; End of function
+	
+	.sdecl	'.text.memheap.rt_memheap_dump',code,cluster('rt_memheap_dump')
+	.sect	'.text.memheap.rt_memheap_dump'
+	.align	2
+	
+	.global	rt_memheap_dump
+; Function rt_memheap_dump
+.L77:
+rt_memheap_dump:	.type	func
+	sub.a	a10,#16
+.L287:
+	mov.aa	a15,a4
+.L289:
+	jnz.a	a15,.L49
+.L622:
+	mov	d2,#0
+.L623:
+	j	.L50
+.L49:
+	mov	d15,#8
+	st.w	[a10],d15
+.L624:
+	st.a	[a10]4,a15
+.L625:
+	ld.w	d15,[a15]20
+.L626:
+	st.w	[a10]8,d15
+.L627:
+	ld.w	d15,[a15]20
+.L628:
+	ld.w	d0,[a15]24
+.L629:
+	add	d15,d0
+	st.w	[a10]12,d15
+.L630:
+	movh.a	a4,#@his(.2.str)
+.L288:
+	lea	a4,[a4]@los(.2.str)
+	call	rt_kprintf
+.L631:
+	movh.a	a4,#@his(.3.str)
+	lea	a4,[a4]@los(.3.str)
+	call	rt_kprintf
+.L632:
+	lea	a4,[a15]68
+.L633:
+	mov	d4,#-1
+	call	rt_sem_take
+.L634:
+	ld.a	a12,[a15]36
+.L290:
+	ld.a	a2,[a15]20
+.L635:
+	ld.w	d15,[a15]24
+.L636:
+	addsc.a	a2,a2,d15,#0
+.L637:
+	lea	a13,[a2]-24
+.L291:
+	j	.L51
+.L52:
+	ld.w	d15,[a12]
+.L293:
+	jz.t	d15:0,.L53
+.L638:
+	ld.w	d15,[a12]
+.L639:
+	insert	d15,d15,#0,#0,#1
+.L640:
+	mov	d0,#7840
+.L292:
+	addih	d0,d0,#7840
+.L641:
+	jeq	d15,d0,.L54
+.L642:
+	lea	a2,[a12]24
+	st.a	[a10],a2
+.L643:
+	movh.a	a4,#@his(.4.str)
+	lea	a4,[a4]@los(.4.str)
+	call	rt_kprintf
+.L54:
+.L53:
+	ld.w	d15,[a12]
+.L644:
+	mov	d0,#7841
+	addih	d0,d0,#7840
+.L645:
+	jne	d15,d0,.L55
+.L646:
+	lea	a2,[a12]24
+	st.a	[a10],a2
+.L647:
+	ld.w	d15,[a12]8
+	mov.d	d0,a12
+.L294:
+	sub	d15,d0
+	add	d15,d15,#-24
+	st.w	[a10]4,d15
+.L648:
+	movh.a	a4,#@his(.5.str)
+	lea	a4,[a4]@los(.5.str)
+	call	rt_kprintf
+.L295:
+	mov.aa	a4,a12
+.L296:
+	call	_memheap_dump_tag
+.L297:
+	movh.a	a4,#@his(.6.str)
+	lea	a4,[a4]@los(.6.str)
+	call	rt_kprintf
+.L649:
+	j	.L56
+.L55:
+	lea	a2,[a12]24
+	st.a	[a10],a2
+.L650:
+	ld.w	d15,[a12]8
+	mov.d	d0,a12
+.L298:
+	sub	d15,d0
+	add	d15,d15,#-24
+	st.w	[a10]4,d15
+.L651:
+	movh.a	a4,#@his(.7.str)
+	lea	a4,[a4]@los(.7.str)
+	call	rt_kprintf
+.L56:
+	ld.a	a12,[a12]8
+.L51:
+	mov.d	d15,a12
+.L299:
+	mov.d	d0,a13
+.L300:
+	jlt.u	d15,d0,.L52
+.L652:
+	lea	a4,[a15]68
+	call	rt_sem_release
+.L301:
+	mov	d2,#0
+.L653:
+	j	.L57
+.L57:
+.L50:
+	ret
+.L182:
+	
+__rt_memheap_dump_function_end:
+	.size	rt_memheap_dump,__rt_memheap_dump_function_end-rt_memheap_dump
+.L118:
+	; End of function
+	
+	.sdecl	'.text.memheap.memheaptrace',code,cluster('memheaptrace')
+	.sect	'.text.memheap.memheaptrace'
+	.align	2
+	
+	.global	memheaptrace
+; Function memheaptrace
+.L79:
+memheaptrace:	.type	func
+	sub.a	a10,#8
+.L302:
+	mov	d4,#7
+	call	rt_object_get_length
+.L303:
+	mov	d8,d2
+.L305:
+	jlt	d8,#1,.L58
+.L190:
+	mul	d4,d8,#4
+	call	rt_malloc
+.L304:
+	mov.aa	a15,a2
+.L308:
+	jnz.a	a15,.L59
+.L658:
+	mov	d2,#0
+.L659:
+	j	.L60
+.L59:
+	call	list_memheap
+.L307:
+	mov	d15,#24
+	st.w	[a10],d15
+.L660:
+	movh.a	a4,#@his(.8.str)
+	lea	a4,[a4]@los(.8.str)
+	call	rt_kprintf
+.L661:
+	mov	d4,#7
+.L662:
+	mov.aa	a4,a15
+.L309:
+	mov	d5,d8
+.L310:
+	call	rt_object_get_pointers
+.L306:
+	mov	d8,d2
+.L311:
+	mov	d9,#0
+.L312:
+	j	.L61
+.L62:
+	mul	d15,d9,#4
+	addsc.a	a2,a15,d15,#0
+	ld.a	a4,[a2]
+	call	rt_memheap_dump
+.L663:
+	add	d9,#1
+.L61:
+	jlt	d9,d8,.L62
+.L664:
+	mov.aa	a4,a15
+.L313:
+	call	rt_free
+.L58:
+	mov	d2,#0
+.L665:
+	j	.L63
+.L63:
+.L60:
+	ret
+.L186:
+	
+__memheaptrace_function_end:
+	.size	memheaptrace,__memheaptrace_function_end-memheaptrace
+.L123:
+	; End of function
+	
+	.sdecl	'.rodata.memheap..1.str',data,rom
+	.sect	'.rodata.memheap..1.str'
+.1.str:	.type	object
+	.size	.1.str,5
+	.byte	37,46,42,115
+	.space	1
+	.sdecl	'.rodata.memheap..2.str',data,rom
+	.sect	'.rodata.memheap..2.str'
+.2.str:	.type	object
+	.size	.2.str,29
+	.byte	10,91,37,46,42,115,93,32
+	.byte	91,48,120,37,48,56,120,32
+	.byte	45,32,48,120,37,48,56,120
+	.byte	93,45,62,10
+	.space	1
+	.sdecl	'.rodata.memheap..3.str',data,rom
+	.sect	'.rodata.memheap..3.str'
+.3.str:	.type	object
+	.size	.3.str,32
+	.byte	45,45,45,45,45,45,45,45
+	.byte	45,45,45,45,45,45,45,45
+	.byte	45,45,45,45,45,45,45,45
+	.byte	45,45,45,45
+	.byte	45,45,10
+	.space	1
+	.sdecl	'.rodata.memheap..4.str',data,rom
+	.sect	'.rodata.memheap..4.str'
+.4.str:	.type	object
+	.size	.4.str,7
+	.byte	48,120,37,48
+	.byte	56,120
+	.space	1
+	.sdecl	'.rodata.memheap..5.str',data,rom
+	.sect	'.rodata.memheap..5.str'
+.5.str:	.type	object
+	.size	.5.str,14
+	.byte	48,120,37,48,56,120,58,32
+	.byte	37,45,56,100
+	.byte	32
+	.space	1
+	.sdecl	'.rodata.memheap..6.str',data,rom
+	.sect	'.rodata.memheap..6.str'
+.6.str:	.type	object
+	.size	.6.str,2
+	.byte	10
+	.space	1
+	.sdecl	'.rodata.memheap..7.str',data,rom
+	.sect	'.rodata.memheap..7.str'
+.7.str:	.type	object
+	.size	.7.str,18
+	.byte	48,120,37,48,56,120,58,32
+	.byte	37,45,56,100,32,60,70,62
+	.byte	10
+	.space	1
+	.sdecl	'.rodata.memheap..8.str',data,rom
+	.sect	'.rodata.memheap..8.str'
+.8.str:	.type	object
+	.size	.8.str,25
+	.byte	109,101,109,104,101,97,112,32
+	.byte	104,101,97,100,101,114,32,115
+	.byte	105,122,101,58,32,37,100,10
+	.space	1
+	.sdecl	'.rodata.name',data,rom,cluster('__fsym___cmd_memheaptrace_name')
+	.sect	'.rodata.name'
+	.global	__fsym___cmd_memheaptrace_name
+__fsym___cmd_memheaptrace_name:	.type	object
+	.size	__fsym___cmd_memheaptrace_name,19
+	.byte	95,95,99,109,100,95,109,101
+	.byte	109,104,101,97,112,116,114,97
+	.byte	99,101
+	.space	1
+	.sdecl	'.rodata.name',data,rom,cluster('__fsym___cmd_memheaptrace_desc')
+	.sect	'.rodata.name'
+	.global	__fsym___cmd_memheaptrace_desc
+__fsym___cmd_memheaptrace_desc:	.type	object
+	.size	__fsym___cmd_memheaptrace_desc,30
+	.byte	100,117,109,112,32,109,101,109
+	.byte	111,114,121,32,116,114,97,99
+	.byte	101,32,105,110,102,111,114,109
+	.byte	97,116,105,111
+	.byte	110
+	.space	1
+	.sdecl	'FSymTab',data,rom,cluster('__fsym___cmd_memheaptrace'),protect
+	.sect	'FSymTab'
+	.global	__fsym___cmd_memheaptrace
+	.align	4
+__fsym___cmd_memheaptrace:	.type	object
+	.size	__fsym___cmd_memheaptrace,12
+	.word	__fsym___cmd_memheaptrace_name,__fsym___cmd_memheaptrace_desc,memheaptrace
+	.calls	'__INDIRECT__','memheaptrace'
+	.calls	'rt_memheap_init','rt_object_init'
+	.calls	'rt_memheap_init','rt_sem_init'
+	.calls	'rt_memheap_detach','rt_sem_detach'
+	.calls	'rt_memheap_detach','rt_object_detach'
+	.calls	'rt_memheap_alloc','rt_sem_take'
+	.calls	'rt_memheap_alloc','rt_set_errno'
+	.calls	'rt_memheap_alloc','rt_sem_release'
+	.calls	'rt_memheap_realloc','rt_memheap_free'
+	.calls	'rt_memheap_realloc','rt_memheap_alloc'
+	.calls	'rt_memheap_realloc','rt_sem_take'
+	.calls	'rt_memheap_realloc','rt_set_errno'
+	.calls	'rt_memheap_realloc','rt_sem_release'
+	.calls	'rt_memheap_realloc','rt_memcpy'
+	.calls	'rt_memheap_free','rt_sem_take'
+	.calls	'rt_memheap_free','rt_set_errno'
+	.calls	'rt_memheap_free','rt_sem_release'
+	.calls	'_memheap_dump_tag','rt_memcpy'
+	.calls	'_memheap_dump_tag','rt_kprintf'
+	.calls	'rt_memheap_dump','rt_kprintf'
+	.calls	'rt_memheap_dump','rt_sem_take'
+	.calls	'rt_memheap_dump','_memheap_dump_tag'
+	.calls	'rt_memheap_dump','rt_sem_release'
+	.calls	'memheaptrace','rt_object_get_length'
+	.calls	'memheaptrace','rt_malloc'
+	.calls	'memheaptrace','list_memheap'
+	.calls	'memheaptrace','rt_kprintf'
+	.calls	'memheaptrace','rt_object_get_pointers'
+	.calls	'memheaptrace','rt_memheap_dump'
+	.calls	'memheaptrace','rt_free'
+	.calls	'rt_memheap_init','',0
+	.calls	'rt_memheap_detach','',0
+	.calls	'rt_memheap_alloc','',0
+	.calls	'rt_memheap_realloc','',0
+	.calls	'rt_memheap_free','',0
+	.calls	'_memheap_dump_tag','',16
+	.calls	'rt_memheap_dump','',16
+	.extern	rt_object_get_length
+	.extern	rt_object_get_pointers
+	.extern	rt_object_init
+	.extern	rt_object_detach
+	.extern	rt_malloc
+	.extern	rt_free
+	.extern	rt_sem_init
+	.extern	rt_sem_detach
+	.extern	rt_sem_take
+	.extern	rt_sem_release
+	.extern	rt_kprintf
+	.extern	rt_set_errno
+	.extern	rt_memcpy
+	.extern	list_memheap
+	.extern	__INDIRECT__
+	.calls	'memheaptrace','',8
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L81:
+	.word	2680
+	.half	3
+	.word	.L82
+	.byte	4
+.L80:
+	.byte	1
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L83
+.L165:
+	.byte	2
+	.byte	'int',0,4,5,3
+	.byte	'rt_object_class_type',0,2,161,3,6,1,4
+	.byte	'RT_Object_Class_Null',0,0,4
+	.byte	'RT_Object_Class_Thread',0,1,4
+	.byte	'RT_Object_Class_Semaphore',0,2,4
+	.byte	'RT_Object_Class_Mutex',0,3,4
+	.byte	'RT_Object_Class_Event',0,4,4
+	.byte	'RT_Object_Class_MailBox',0,5,4
+	.byte	'RT_Object_Class_MessageQueue',0,6,4
+	.byte	'RT_Object_Class_MemHeap',0,7,4
+	.byte	'RT_Object_Class_MemPool',0,8,4
+	.byte	'RT_Object_Class_Device',0,9,4
+	.byte	'RT_Object_Class_Timer',0,10,4
+	.byte	'RT_Object_Class_Module',0,11,4
+	.byte	'RT_Object_Class_Unknown',0,12,4
+	.byte	'RT_Object_Class_Static',0,128,1,0,5
+	.byte	'rt_object_get_length',0,1,44,5
+	.word	211
+	.byte	1,1,1,1,6
+	.byte	'type',0,1,44,52
+	.word	218
+	.byte	0,2
+	.byte	'char',0,1,6,7,8
+	.word	652
+	.byte	8,7,0,2
+	.byte	'unsigned char',0,1,8,9
+	.word	.L314-.L81
+.L314:
+	.byte	10
+	.byte	'rt_list_node',0,2,229,2,8,8,11
+	.byte	'next',0
+	.word	686
+	.byte	4,2,35,0,11
+	.byte	'prev',0
+	.word	686
+	.byte	4,2,35,4,0,10
+	.byte	'rt_object',0,2,131,3,8,20,11
+	.byte	'name',0
+	.word	660
+	.byte	8,2,35,0,11
+	.byte	'type',0
+	.word	669
+	.byte	1,2,35,8,11
+	.byte	'flag',0
+	.word	669
+	.byte	1,2,35,9,11
+	.byte	'list',0
+	.word	691
+	.byte	8,2,35,12,0,9
+	.word	739
+	.byte	12
+	.byte	'rt_object_t',0,2,142,3,27
+	.word	812
+	.byte	9
+	.word	817
+	.byte	5
+	.byte	'rt_object_get_pointers',0,1,45,5
+	.word	211
+	.byte	1,1,1,1,6
+	.byte	'type',0,1,45,54
+	.word	218
+	.byte	6
+	.byte	'pointers',0,1,45,73
+	.word	838
+	.byte	6
+	.byte	'maxlen',0,1,45,87
+	.word	211
+	.byte	0,9
+	.word	739
+	.byte	13
+	.word	652
+.L134:
+	.byte	9
+	.word	929
+	.byte	14
+	.byte	'rt_object_init',0,1,47,6,1,1,1,1,6
+	.byte	'object',0,1,47,47
+	.word	812
+	.byte	6
+	.byte	'type',0,1,48,47
+	.word	218
+	.byte	6
+	.byte	'name',0,1,49,47
+	.word	934
+	.byte	0,14
+	.byte	'rt_object_detach',0,1,50,6,1,1,1,1,6
+	.byte	'object',0,1,50,35
+	.word	817
+	.byte	0,15
+	.byte	'void',0
+.L136:
+	.byte	9
+	.word	1045
+.L138:
+	.byte	2
+	.byte	'unsigned long int',0,4,7,5
+	.byte	'rt_malloc',0,1,252,1,7
+	.word	1051
+	.byte	1,1,1,1,6
+	.byte	'nbytes',0,1,252,1,27
+	.word	1056
+	.byte	0,14
+	.byte	'rt_free',0,1,253,1,6,1,1,1,1,6
+	.byte	'ptr',0,1,253,1,20
+	.word	1051
+	.byte	0
+.L130:
+	.byte	2
+	.byte	'long int',0,4,5
+.L148:
+	.byte	2
+	.byte	'unsigned int',0,4,7,10
+	.byte	'rt_memheap_item',0,2,178,6,8,24,11
+	.byte	'magic',0
+	.word	1160
+	.byte	4,2,35,0,11
+	.byte	'pool_ptr',0
+	.word	.L132-.L81
+	.byte	4,2,35,4,11
+	.byte	'next',0
+	.word	.L140-.L81
+	.byte	4,2,35,8,11
+	.byte	'prev',0
+	.word	.L140-.L81
+	.byte	4,2,35,12,11
+	.byte	'next_free',0
+	.word	.L140-.L81
+	.byte	4,2,35,16,11
+	.byte	'prev_free',0
+	.word	.L140-.L81
+	.byte	4,2,35,20,0
+.L140:
+	.byte	9
+	.word	1176
+	.byte	10
+	.byte	'rt_ipc_object',0,2,185,5,8,28,11
+	.byte	'parent',0
+	.word	739
+	.byte	20,2,35,0,11
+	.byte	'suspend_thread',0
+	.word	691
+	.byte	8,2,35,20,0,2
+	.byte	'unsigned short int',0,2,7,10
+	.byte	'rt_semaphore',0,2,196,5,8,32,11
+	.byte	'parent',0
+	.word	1303
+	.byte	28,2,35,0,11
+	.byte	'value',0
+	.word	1364
+	.byte	2,2,35,28,11
+	.byte	'reserved',0
+	.word	1364
+	.byte	2,2,35,30,0,10
+	.byte	'rt_memheap',0,2,196,6,8,100,11
+	.byte	'parent',0
+	.word	739
+	.byte	20,2,35,0,11
+	.byte	'start_addr',0
+	.word	1051
+	.byte	4,2,35,20,11
+	.byte	'pool_size',0
+	.word	1160
+	.byte	4,2,35,24,11
+	.byte	'available_size',0
+	.word	1160
+	.byte	4,2,35,28,11
+	.byte	'max_used_size',0
+	.word	1160
+	.byte	4,2,35,32,11
+	.byte	'block_list',0
+	.word	1298
+	.byte	4,2,35,36,11
+	.byte	'free_list',0
+	.word	1298
+	.byte	4,2,35,40,11
+	.byte	'free_header',0
+	.word	1176
+	.byte	24,2,35,44,11
+	.byte	'lock',0
+	.word	1386
+	.byte	32,2,35,68,0
+.L132:
+	.byte	9
+	.word	1455
+	.byte	9
+	.word	1386
+	.byte	12
+	.byte	'rt_sem_t',0,2,203,5,30
+	.word	1654
+	.byte	5
+	.byte	'rt_sem_init',0,1,173,2,10
+	.word	1148
+	.byte	1,1,1,1,6
+	.byte	'sem',0,1,173,2,34
+	.word	1659
+	.byte	6
+	.byte	'name',0,1,174,2,34
+	.word	934
+	.byte	6
+	.byte	'value',0,1,175,2,34
+	.word	1160
+	.byte	6
+	.byte	'flag',0,1,176,2,34
+	.word	669
+	.byte	0,9
+	.word	1386
+	.byte	5
+	.byte	'rt_sem_detach',0,1,177,2,10
+	.word	1148
+	.byte	1,1,1,1,6
+	.byte	'sem',0,1,177,2,33
+	.word	1659
+	.byte	0,5
+	.byte	'rt_sem_take',0,1,181,2,10
+	.word	1148
+	.byte	1,1,1,1,6
+	.byte	'sem',0,1,181,2,31
+	.word	1659
+	.byte	6
+	.byte	'time',0,1,181,2,47
+	.word	211
+	.byte	0,5
+	.byte	'rt_sem_release',0,1,183,2,10
+	.word	1148
+	.byte	1,1,1,1,6
+	.byte	'sem',0,1,183,2,34
+	.word	1659
+	.byte	0,14
+	.byte	'rt_kprintf',0,1,132,4,6,1,1,1,1,6
+	.byte	'fmt',0,1,132,4,29
+	.word	934
+	.byte	16,1,132,4,34,0,14
+	.byte	'rt_set_errno',0,1,148,4,6,1,1,1,1,6
+	.byte	'no',0,1,148,4,28
+	.word	1148
+	.byte	0,13
+	.word	1045
+	.byte	9
+	.word	1974
+	.byte	5
+	.byte	'rt_memcpy',0,1,159,4,7
+	.word	1051
+	.byte	1,1,1,1,6
+	.byte	'dest',0,1,159,4,23
+	.word	1051
+	.byte	6
+	.byte	'src',0,1,159,4,41
+	.word	1979
+	.byte	6
+	.byte	'n',0,1,159,4,57
+	.word	1056
+	.byte	0
+.L178:
+	.byte	7,8
+	.word	669
+	.byte	8,7,0
+.L180:
+	.byte	9
+	.word	669
+.L188:
+	.byte	9
+	.word	1649
+	.byte	17
+	.byte	'list_memheap',0,3,219,5,20
+	.word	211
+	.byte	1,1,1,1,18
+	.byte	'__INDIRECT__',0,3,1,1,1,1,1,12
+	.byte	'__size_t',0,3,1,1
+	.word	1160
+	.byte	19,1,9
+	.word	2128
+	.byte	12
+	.byte	'__codeptr',0,3,1,1
+	.word	2130
+	.byte	12
+	.byte	'__intptr_t',0,3,1,1
+	.word	211
+	.byte	12
+	.byte	'__uintptr_t',0,3,1,1
+	.word	1160
+	.byte	12
+	.byte	'rt_int32_t',0,2,68,41
+	.word	211
+	.byte	12
+	.byte	'rt_uint8_t',0,2,69,41
+	.word	669
+	.byte	12
+	.byte	'rt_uint16_t',0,2,70,41
+	.word	1364
+	.byte	12
+	.byte	'rt_uint32_t',0,2,71,41
+	.word	1160
+	.byte	12
+	.byte	'rt_base_t',0,2,83,41
+	.word	1148
+	.byte	12
+	.byte	'rt_ubase_t',0,2,84,41
+	.word	1056
+	.byte	12
+	.byte	'rt_err_t',0,2,86,41
+	.word	1148
+	.byte	12
+	.byte	'rt_tick_t',0,2,88,41
+	.word	1160
+	.byte	12
+	.byte	'rt_size_t',0,2,90,41
+	.word	1056
+	.byte	12
+	.byte	'rt_list_t',0,2,234,2,29
+	.word	691
+	.byte	9
+	.word	.L315-.L81
+.L315:
+	.byte	10
+	.byte	'rt_slist_node',0,2,239,2,8,4,11
+	.byte	'next',0
+	.word	2379
+	.byte	4,2,35,0,0,12
+	.byte	'rt_slist_t',0,2,243,2,30
+	.word	2384
+	.byte	12
+	.byte	'uint16_t',0,4,246,1,41
+	.word	1364
+	.byte	12
+	.byte	'uint32_t',0,4,254,1,41
+	.word	1160
+	.byte	12
+	.byte	'time_t',0,5,44,25
+	.word	1056
+	.byte	12
+	.byte	'fd_mask',0,6,39,17
+	.word	1148
+	.byte	20
+	.word	1148
+	.byte	1,1,9
+	.word	2506
+	.byte	12
+	.byte	'syscall_func',0,7,18,16
+	.word	2513
+	.byte	21,1,1,22
+	.word	211
+	.byte	22
+	.word	1051
+	.byte	0,9
+	.word	2539
+	.byte	12
+	.byte	'rt_isr_handler_t',0,8,73,16
+	.word	2553
+	.byte	7,19
+	.word	652
+	.byte	8,18,0
+.L192:
+	.byte	13
+	.word	2583
+	.byte	7,30
+	.word	652
+	.byte	8,29,0
+.L193:
+	.byte	13
+	.word	2597
+	.byte	10
+	.byte	'finsh_syscall',0,7,21,8,12,11
+	.byte	'name',0
+	.word	934
+	.byte	4,2,35,0,11
+	.byte	'desc',0
+	.word	934
+	.byte	4,2,35,4,11
+	.byte	'func',0
+	.word	2518
+	.byte	4,2,35,8,0
+.L194:
+	.byte	13
+	.word	2611
+	.byte	9
+	.word	2506
+	.byte	0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L82:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,36,0,3,8,11,15,62,15,0,0,3,4,1,3,8,58,15,59,15,57,15,11
+	.byte	15,0,0,4,40,0,3,8,28,13,0,0,5,46,1,3,8,58,15,59,15,57,15,73,19,54,15,39,12,63,12,60,12,0,0,6,5,0,3,8,58
+	.byte	15,59,15,57,15,73,19,0,0,7,1,1,11,15,73,19,0,0,8,33,0,47,15,0,0,9,15,0,73,19,0,0,10,19,1,3,8,58,15,59
+	.byte	15,57,15,11,15,0,0,11,13,0,3,8,73,19,11,15,56,9,0,0,12,22,0,3,8,58,15,59,15,57,15,73,19,0,0,13,38,0,73
+	.byte	19,0,0,14,46,1,3,8,58,15,59,15,57,15,54,15,39,12,63,12,60,12,0,0,15,59,0,3,8,0,0,16,24,0,58,15,59,15,57
+	.byte	15,0,0,17,46,0,3,8,58,15,59,15,57,15,73,19,54,15,39,12,63,12,60,12,0,0,18,46,0,3,8,58,15,59,15,57,15,54
+	.byte	15,63,12,60,12,0,0,19,21,0,54,15,0,0,20,21,0,73,19,54,15,39,12,0,0,21,21,1,54,15,39,12,0,0,22,5,0,73,19
+	.byte	0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L83:
+	.word	.L317-.L316
+.L316:
+	.half	3
+	.word	.L319-.L318
+.L318:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'E:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include',0
+	.byte	'E:\\AURIX-Studio-1.10.2\\tools\\Compilers\\Tasking_1.1r8\\ctc\\include\\',0
+	.byte	'E:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\components\\\\finsh',0
+	.byte	0
+	.byte	'rtthread.h',0,1,0,0
+	.byte	'rtdef.h',0,1,0,0
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0,0,0,0
+	.byte	'stdint.h',0,2,0,0
+	.byte	'time.h',0,2,0,0
+	.byte	'E:\\\\AURIX ZHINENGCHE\\\\Seekfree_TC264_RTThread_Opensource_Library\\\\Libraries\\\\rtthread_libraries\\\\include\\libc\\libc_fdset.h',0
+	.byte	0,0,0
+	.byte	'finsh_api.h',0,3,0,0
+	.byte	'rthw.h',0,1,0,0,0
+.L319:
+.L317:
+	.sdecl	'.debug_info',debug,cluster('rt_memheap_init')
+	.sect	'.debug_info'
+.L84:
+	.word	361
+	.half	3
+	.word	.L85
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L87,.L86
+	.byte	2
+	.word	.L80
+	.byte	3
+	.byte	'rt_memheap_init',0,1,89,10
+	.word	.L130
+	.byte	1,1,1
+	.word	.L65,.L131,.L64
+	.byte	4
+	.byte	'memheap',0,1,89,45
+	.word	.L132,.L133
+	.byte	4
+	.byte	'name',0,1,90,45
+	.word	.L134,.L135
+	.byte	4
+	.byte	'start_addr',0,1,91,45
+	.word	.L136,.L137
+	.byte	4
+	.byte	'size',0,1,92,44
+	.word	.L138,.L139
+	.byte	5
+	.word	.L65,.L131
+	.byte	6
+	.byte	'item',0,1,94,29
+	.word	.L140,.L141
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_memheap_init')
+	.sect	'.debug_abbrev'
+.L85:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_memheap_init')
+	.sect	'.debug_line'
+.L86:
+	.word	.L321-.L320
+.L320:
+	.half	3
+	.word	.L323-.L322
+.L322:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0,0,0,0,0
+.L323:
+	.byte	5,10,7,0,5,2
+	.word	.L65
+	.byte	3,216,0,1,5,40,9
+	.half	.L200-.L65
+	.byte	3,10,1,5,65,9
+	.half	.L196-.L200
+	.byte	1,5,29,9
+	.half	.L195-.L196
+	.byte	3,2,1,5,31,9
+	.half	.L324-.L195
+	.byte	3,1,1,5,29,9
+	.half	.L325-.L324
+	.byte	1,5,38,9
+	.half	.L326-.L325
+	.byte	3,1,1,5,50,9
+	.half	.L327-.L326
+	.byte	1,5,29,9
+	.half	.L328-.L327
+	.byte	1,5,38,9
+	.half	.L329-.L328
+	.byte	3,1,1,5,59,9
+	.half	.L330-.L329
+	.byte	1,5,50,9
+	.half	.L331-.L330
+	.byte	1,5,29,9
+	.half	.L332-.L331
+	.byte	1,5,32,9
+	.half	.L333-.L332
+	.byte	3,3,1,5,41,9
+	.half	.L201-.L333
+	.byte	3,1,1,5,21,9
+	.half	.L334-.L201
+	.byte	1,9
+	.half	.L335-.L334
+	.byte	3,1,1,5,23,9
+	.half	.L336-.L335
+	.byte	3,1,1,5,21,9
+	.half	.L337-.L336
+	.byte	1,5,23,9
+	.half	.L338-.L337
+	.byte	3,1,1,5,21,9
+	.half	.L339-.L338
+	.byte	1,9
+	.half	.L340-.L339
+	.byte	3,1,1,9
+	.half	.L341-.L340
+	.byte	3,1,1,5,24,9
+	.half	.L342-.L341
+	.byte	3,3,1,5,41,9
+	.half	.L343-.L342
+	.byte	3,4,1,5,21,9
+	.half	.L344-.L343
+	.byte	1,9
+	.half	.L345-.L344
+	.byte	3,1,1,5,23,9
+	.half	.L346-.L345
+	.byte	3,1,1,5,21,9
+	.half	.L202-.L346
+	.byte	1,5,23,9
+	.half	.L347-.L202
+	.byte	3,1,1,5,21,9
+	.half	.L348-.L347
+	.byte	1,9
+	.half	.L349-.L348
+	.byte	3,1,1,9
+	.half	.L350-.L349
+	.byte	3,1,1,5,47,9
+	.half	.L351-.L350
+	.byte	3,7,1,5,38,9
+	.half	.L352-.L351
+	.byte	1,5,64,9
+	.half	.L353-.L352
+	.byte	1,5,16,9
+	.half	.L354-.L353
+	.byte	3,127,1,5,22,9
+	.half	.L355-.L354
+	.byte	3,2,1,5,16,9
+	.half	.L356-.L355
+	.byte	1,5,25,9
+	.half	.L357-.L356
+	.byte	3,3,1,5,30,9
+	.half	.L358-.L357
+	.byte	3,3,1,5,41,9
+	.half	.L359-.L358
+	.byte	1,5,21,9
+	.half	.L360-.L359
+	.byte	1,5,30,9
+	.half	.L361-.L360
+	.byte	3,1,1,5,21,9
+	.half	.L362-.L361
+	.byte	1,5,12,9
+	.half	.L363-.L362
+	.byte	3,1,1,5,23,9
+	.half	.L364-.L363
+	.byte	1,5,46,9
+	.half	.L365-.L364
+	.byte	1,5,12,9
+	.half	.L366-.L365
+	.byte	3,1,1,5,46,9
+	.half	.L367-.L366
+	.byte	1,5,16,9
+	.half	.L368-.L367
+	.byte	3,5,1,5,41,9
+	.half	.L203-.L368
+	.byte	3,2,1,5,21,9
+	.half	.L369-.L203
+	.byte	1,9
+	.half	.L370-.L369
+	.byte	3,1,1,9
+	.half	.L371-.L370
+	.byte	3,1,1,9
+	.half	.L372-.L371
+	.byte	3,1,1,5,39,9
+	.half	.L373-.L372
+	.byte	3,2,1,5,21,9
+	.half	.L374-.L373
+	.byte	1,5,26,9
+	.half	.L375-.L374
+	.byte	3,3,1,5,41,9
+	.half	.L376-.L375
+	.byte	1,5,44,9
+	.half	.L377-.L376
+	.byte	1,5,12,9
+	.half	.L204-.L377
+	.byte	3,6,1,5,5,9
+	.half	.L378-.L204
+	.byte	1,5,1,9
+	.half	.L2-.L378
+	.byte	3,1,1,7,9
+	.half	.L88-.L2
+	.byte	0,1,1
+.L321:
+	.sdecl	'.debug_ranges',debug,cluster('rt_memheap_init')
+	.sect	'.debug_ranges'
+.L87:
+	.word	-1,.L65,0,.L88-.L65,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_memheap_detach')
+	.sect	'.debug_info'
+.L89:
+	.word	287
+	.half	3
+	.word	.L90
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L92,.L91
+	.byte	2
+	.word	.L80
+	.byte	3
+	.byte	'rt_memheap_detach',0,1,167,1,10
+	.word	.L130
+	.byte	1,1,1
+	.word	.L67,.L142,.L66
+	.byte	4
+	.byte	'heap',0,1,167,1,47
+	.word	.L132,.L143
+	.byte	5
+	.word	.L67,.L142
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_memheap_detach')
+	.sect	'.debug_abbrev'
+.L90:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_memheap_detach')
+	.sect	'.debug_line'
+.L91:
+	.word	.L380-.L379
+.L379:
+	.half	3
+	.word	.L382-.L381
+.L381:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0,0,0,0,0
+.L382:
+	.byte	5,10,7,0,5,2
+	.word	.L67
+	.byte	3,166,1,1,5,24,9
+	.half	.L207-.L67
+	.byte	3,6,1,5,28,9
+	.half	.L383-.L207
+	.byte	3,1,1,5,12,9
+	.half	.L209-.L383
+	.byte	3,3,1,5,5,9
+	.half	.L384-.L209
+	.byte	1,5,1,9
+	.half	.L3-.L384
+	.byte	3,1,1,7,9
+	.half	.L93-.L3
+	.byte	0,1,1
+.L380:
+	.sdecl	'.debug_ranges',debug,cluster('rt_memheap_detach')
+	.sect	'.debug_ranges'
+.L92:
+	.word	-1,.L67,0,.L93-.L67,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_memheap_alloc')
+	.sect	'.debug_info'
+.L94:
+	.word	403
+	.half	3
+	.word	.L95
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L97,.L96
+	.byte	2
+	.word	.L80
+	.byte	3
+	.byte	'rt_memheap_alloc',0,1,181,1,7
+	.word	.L136
+	.byte	1,1,1
+	.word	.L69,.L144,.L68
+	.byte	4
+	.byte	'heap',0,1,181,1,43
+	.word	.L132,.L145
+	.byte	4
+	.byte	'size',0,1,181,1,59
+	.word	.L138,.L146
+	.byte	5
+	.word	.L69,.L144
+	.byte	6
+	.byte	'result',0,1,183,1,14
+	.word	.L130,.L147
+	.byte	6
+	.byte	'free_size',0,1,184,1,17
+	.word	.L148,.L149
+	.byte	6
+	.byte	'header_ptr',0,1,185,1,29
+	.word	.L140,.L150
+	.byte	5
+	.word	.L151,.L14
+	.byte	6
+	.byte	'new_ptr',0,1,233,1,41
+	.word	.L140,.L152
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_memheap_alloc')
+	.sect	'.debug_abbrev'
+.L95:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_memheap_alloc')
+	.sect	'.debug_line'
+.L96:
+	.word	.L386-.L385
+.L385:
+	.half	3
+	.word	.L388-.L387
+.L387:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0,0,0,0,0
+.L388:
+	.byte	5,7,7,0,5,2
+	.word	.L69
+	.byte	3,180,1,1,5,12,9
+	.half	.L212-.L69
+	.byte	3,10,1,5,5,9
+	.half	.L211-.L212
+	.byte	3,1,1,5,14,7,9
+	.half	.L389-.L211
+	.byte	3,1,1,5,20,9
+	.half	.L4-.L389
+	.byte	3,5,1,5,5,9
+	.half	.L390-.L4
+	.byte	1,5,19,7,9
+	.half	.L391-.L390
+	.byte	3,3,1,5,36,9
+	.half	.L213-.L391
+	.byte	3,3,1,5,45,9
+	.half	.L210-.L213
+	.byte	1,5,9,9
+	.half	.L214-.L210
+	.byte	3,1,1,5,26,7,9
+	.half	.L392-.L214
+	.byte	3,2,1,5,20,9
+	.half	.L215-.L392
+	.byte	3,2,1,5,13,9
+	.half	.L393-.L215
+	.byte	1,5,26,9
+	.half	.L6-.L393
+	.byte	3,4,1,5,37,9
+	.half	.L394-.L6
+	.byte	1,5,65,9
+	.half	.L218-.L394
+	.byte	3,1,1,5,25,9
+	.half	.L9-.L218
+	.byte	3,3,1,5,13,9
+	.half	.L395-.L9
+	.byte	3,1,1,5,40,7,9
+	.half	.L396-.L395
+	.byte	3,3,1,5,34,9
+	.half	.L8-.L396
+	.byte	3,121,1,5,16,9
+	.half	.L397-.L8
+	.byte	1,5,59,7,9
+	.half	.L398-.L397
+	.byte	1,5,9,7,9
+	.half	.L11-.L398
+	.byte	3,12,1,5,36,7,9
+	.half	.L399-.L11
+	.byte	3,5,1,5,54,9
+	.half	.L400-.L399
+	.byte	1,5,13,9
+	.half	.L401-.L400
+	.byte	1,5,55,7,9
+	.half	.L151-.L401
+	.byte	3,6,1,5,62,9
+	.half	.L402-.L151
+	.byte	1,5,52,9
+	.half	.L221-.L402
+	.byte	3,10,1,5,32,9
+	.half	.L403-.L221
+	.byte	1,5,35,9
+	.half	.L404-.L403
+	.byte	3,3,1,5,40,9
+	.half	.L405-.L404
+	.byte	3,7,1,5,52,9
+	.half	.L406-.L405
+	.byte	3,1,1,5,40,9
+	.half	.L407-.L406
+	.byte	1,5,27,9
+	.half	.L408-.L407
+	.byte	3,1,1,5,40,9
+	.half	.L409-.L408
+	.byte	1,9
+	.half	.L410-.L409
+	.byte	3,1,1,5,27,9
+	.half	.L411-.L410
+	.byte	3,3,1,5,62,9
+	.half	.L412-.L411
+	.byte	1,5,50,9
+	.half	.L413-.L412
+	.byte	1,5,27,9
+	.half	.L414-.L413
+	.byte	3,1,1,5,62,9
+	.half	.L415-.L414
+	.byte	1,5,50,9
+	.half	.L416-.L415
+	.byte	1,5,41,9
+	.half	.L417-.L416
+	.byte	3,1,1,5,39,9
+	.half	.L418-.L417
+	.byte	1,5,41,9
+	.half	.L419-.L418
+	.byte	3,1,1,5,39,9
+	.half	.L420-.L419
+	.byte	1,5,42,9
+	.half	.L421-.L420
+	.byte	3,3,1,5,53,9
+	.half	.L422-.L421
+	.byte	1,5,36,9
+	.half	.L423-.L422
+	.byte	1,5,42,9
+	.half	.L424-.L423
+	.byte	3,1,1,5,36,9
+	.half	.L425-.L424
+	.byte	1,5,21,9
+	.half	.L426-.L425
+	.byte	3,1,1,5,32,9
+	.half	.L427-.L426
+	.byte	1,5,55,9
+	.half	.L428-.L427
+	.byte	1,5,21,9
+	.half	.L429-.L428
+	.byte	3,1,1,5,55,9
+	.half	.L430-.L429
+	.byte	1,5,44,9
+	.half	.L431-.L430
+	.byte	3,6,1,5,61,9
+	.half	.L432-.L431
+	.byte	1,5,45,9
+	.half	.L433-.L432
+	.byte	3,1,1,5,38,9
+	.half	.L434-.L433
+	.byte	3,127,1,5,25,9
+	.half	.L435-.L434
+	.byte	3,3,1,5,43,9
+	.half	.L436-.L435
+	.byte	1,5,37,9
+	.half	.L437-.L436
+	.byte	1,5,66,9
+	.half	.L438-.L437
+	.byte	1,5,17,9
+	.half	.L439-.L438
+	.byte	1,5,47,7,9
+	.half	.L440-.L439
+	.byte	3,1,1,5,65,9
+	.half	.L441-.L440
+	.byte	1,5,59,9
+	.half	.L442-.L441
+	.byte	1,5,41,9
+	.half	.L443-.L442
+	.byte	1,5,17,9
+	.half	.L14-.L443
+	.byte	3,127,1,5,44,9
+	.half	.L13-.L14
+	.byte	3,6,1,5,61,9
+	.half	.L444-.L13
+	.byte	1,5,38,9
+	.half	.L445-.L444
+	.byte	1,5,25,9
+	.half	.L446-.L445
+	.byte	3,1,1,5,43,9
+	.half	.L447-.L446
+	.byte	1,5,37,9
+	.half	.L448-.L447
+	.byte	1,5,66,9
+	.half	.L449-.L448
+	.byte	1,5,17,9
+	.half	.L450-.L449
+	.byte	1,5,47,7,9
+	.half	.L451-.L450
+	.byte	3,1,1,5,65,9
+	.half	.L452-.L451
+	.byte	1,5,59,9
+	.half	.L453-.L452
+	.byte	1,5,41,9
+	.half	.L454-.L453
+	.byte	1,5,27,9
+	.half	.L16-.L454
+	.byte	3,9,1,5,62,9
+	.half	.L455-.L16
+	.byte	1,5,50,9
+	.half	.L456-.L455
+	.byte	1,5,27,9
+	.half	.L457-.L456
+	.byte	3,1,1,5,62,9
+	.half	.L458-.L457
+	.byte	1,5,50,9
+	.half	.L459-.L458
+	.byte	1,5,41,9
+	.half	.L460-.L459
+	.byte	3,1,1,5,39,9
+	.half	.L461-.L460
+	.byte	1,5,41,9
+	.half	.L462-.L461
+	.byte	3,1,1,5,39,9
+	.half	.L463-.L462
+	.byte	1,5,51,9
+	.half	.L15-.L463
+	.byte	3,4,1,5,31,9
+	.half	.L464-.L15
+	.byte	1,5,34,9
+	.half	.L465-.L464
+	.byte	3,10,1,5,54,9
+	.half	.L217-.L465
+	.byte	3,9,1,5,13,9
+	.half	.L466-.L217
+	.byte	1,5,30,9
+	.half	.L12-.L466
+	.byte	3,4,1,5,12,9
+	.half	.L5-.L12
+	.byte	3,6,1,5,5,9
+	.half	.L467-.L5
+	.byte	1,5,1,9
+	.half	.L7-.L467
+	.byte	3,1,1,7,9
+	.half	.L98-.L7
+	.byte	0,1,1
+.L386:
+	.sdecl	'.debug_ranges',debug,cluster('rt_memheap_alloc')
+	.sect	'.debug_ranges'
+.L97:
+	.word	-1,.L69,0,.L98-.L69,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_memheap_realloc')
+	.sect	'.debug_info'
+.L99:
+	.word	530
+	.half	3
+	.word	.L100
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L102,.L101
+	.byte	2
+	.word	.L80
+	.byte	3
+	.byte	'rt_memheap_realloc',0,1,210,2,7
+	.word	.L136
+	.byte	1,1,1
+	.word	.L71,.L153,.L70
+	.byte	4
+	.byte	'heap',0,1,210,2,45
+	.word	.L132,.L154
+	.byte	4
+	.byte	'ptr',0,1,210,2,57
+	.word	.L136,.L155
+	.byte	4
+	.byte	'newsize',0,1,210,2,72
+	.word	.L138,.L156
+	.byte	5
+	.word	.L71,.L153
+	.byte	6
+	.byte	'result',0,1,212,2,14
+	.word	.L130,.L157
+	.byte	6
+	.byte	'oldsize',0,1,213,2,15
+	.word	.L138,.L158
+	.byte	6
+	.byte	'header_ptr',0,1,214,2,29
+	.word	.L140,.L159
+	.byte	6
+	.byte	'new_ptr',0,1,215,2,29
+	.word	.L140,.L160
+	.byte	5
+	.word	.L161,.L24
+	.byte	6
+	.byte	'new_ptr',0,1,243,2,15
+	.word	.L136,.L162
+	.byte	6
+	.byte	'next_ptr',0,1,244,2,33
+	.word	.L140,.L163
+	.byte	5
+	.word	.L164,.L27
+	.byte	6
+	.byte	'nextsize',0,1,134,3,24
+	.word	.L165,.L166
+	.byte	0,0,5
+	.word	.L167,.L39
+	.byte	6
+	.byte	'free_ptr',0,1,135,4,33
+	.word	.L140,.L168
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_memheap_realloc')
+	.sect	'.debug_abbrev'
+.L100:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_memheap_realloc')
+	.sect	'.debug_line'
+.L101:
+	.word	.L469-.L468
+.L468:
+	.half	3
+	.word	.L471-.L470
+.L470:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0,0,0,0,0
+.L471:
+	.byte	5,7,7,0,5,2
+	.word	.L71
+	.byte	3,209,2,1,5,5,9
+	.half	.L226-.L71
+	.byte	3,10,1,5,25,7,9
+	.half	.L472-.L226
+	.byte	3,2,1,5,16,9
+	.half	.L223-.L472
+	.byte	3,2,1,5,9,9
+	.half	.L473-.L223
+	.byte	1,5,15,9
+	.half	.L19-.L473
+	.byte	3,3,1,5,5,9
+	.half	.L228-.L19
+	.byte	3,1,1,5,17,7,9
+	.half	.L474-.L228
+	.byte	3,1,1,5,5,9
+	.half	.L21-.L474
+	.byte	3,2,1,5,39,7,9
+	.half	.L475-.L21
+	.byte	3,2,1,5,9,9
+	.half	.L227-.L475
+	.byte	1,5,37,9
+	.half	.L22-.L227
+	.byte	3,5,1,5,15,9
+	.half	.L232-.L22
+	.byte	3,1,1,5,5,9
+	.half	.L234-.L232
+	.byte	3,2,1,5,36,7,9
+	.half	.L161-.L234
+	.byte	3,6,1,5,45,9
+	.half	.L230-.L161
+	.byte	1,5,9,9
+	.half	.L231-.L230
+	.byte	3,1,1,5,26,7,9
+	.half	.L476-.L231
+	.byte	3,2,1,5,20,9
+	.half	.L235-.L476
+	.byte	3,1,1,5,13,9
+	.half	.L477-.L235
+	.byte	1,5,30,9
+	.half	.L25-.L477
+	.byte	3,3,1,5,14,9
+	.half	.L238-.L25
+	.byte	3,6,1,5,24,9
+	.half	.L164-.L238
+	.byte	3,4,1,5,26,9
+	.half	.L242-.L164
+	.byte	3,12,1,5,46,9
+	.half	.L243-.L242
+	.byte	1,5,13,9
+	.half	.L478-.L243
+	.byte	1,5,44,7,9
+	.half	.L479-.L478
+	.byte	3,3,1,5,72,9
+	.half	.L480-.L479
+	.byte	1,5,61,9
+	.half	.L481-.L480
+	.byte	1,5,38,9
+	.half	.L482-.L481
+	.byte	1,5,25,9
+	.half	.L483-.L482
+	.byte	3,1,1,5,43,9
+	.half	.L484-.L483
+	.byte	1,5,37,9
+	.half	.L485-.L484
+	.byte	1,5,66,9
+	.half	.L486-.L485
+	.byte	1,5,17,9
+	.half	.L487-.L486
+	.byte	1,5,47,7,9
+	.half	.L488-.L487
+	.byte	3,1,1,5,65,9
+	.half	.L489-.L488
+	.byte	1,5,59,9
+	.half	.L490-.L489
+	.byte	1,5,41,9
+	.half	.L491-.L490
+	.byte	1,5,25,9
+	.half	.L29-.L491
+	.byte	3,9,1,5,58,9
+	.half	.L492-.L29
+	.byte	1,5,48,9
+	.half	.L493-.L492
+	.byte	1,5,25,9
+	.half	.L494-.L493
+	.byte	3,1,1,5,58,9
+	.half	.L495-.L494
+	.byte	1,5,48,9
+	.half	.L496-.L495
+	.byte	1,5,25,9
+	.half	.L497-.L496
+	.byte	3,1,1,5,48,9
+	.half	.L498-.L497
+	.byte	1,5,38,9
+	.half	.L499-.L498
+	.byte	1,5,25,9
+	.half	.L500-.L499
+	.byte	3,1,1,5,48,9
+	.half	.L501-.L500
+	.byte	1,5,38,9
+	.half	.L502-.L501
+	.byte	1,5,67,9
+	.half	.L503-.L502
+	.byte	3,3,1,5,53,9
+	.half	.L239-.L503
+	.byte	3,9,1,5,33,9
+	.half	.L504-.L239
+	.byte	1,5,36,9
+	.half	.L505-.L504
+	.byte	3,3,1,5,41,9
+	.half	.L506-.L505
+	.byte	3,6,1,5,53,9
+	.half	.L507-.L506
+	.byte	3,1,1,5,41,9
+	.half	.L508-.L507
+	.byte	1,5,27,9
+	.half	.L509-.L508
+	.byte	3,1,1,5,40,9
+	.half	.L510-.L509
+	.byte	1,9
+	.half	.L511-.L510
+	.byte	3,1,1,5,43,9
+	.half	.L512-.L511
+	.byte	3,3,1,5,54,9
+	.half	.L513-.L512
+	.byte	1,5,37,9
+	.half	.L514-.L513
+	.byte	1,5,43,9
+	.half	.L515-.L514
+	.byte	3,1,1,5,37,9
+	.half	.L516-.L515
+	.byte	1,5,21,9
+	.half	.L517-.L516
+	.byte	3,1,1,5,32,9
+	.half	.L518-.L517
+	.byte	1,5,55,9
+	.half	.L519-.L518
+	.byte	1,5,21,9
+	.half	.L520-.L519
+	.byte	3,1,1,5,55,9
+	.half	.L521-.L520
+	.byte	1,5,38,9
+	.half	.L522-.L521
+	.byte	3,6,1,5,17,9
+	.half	.L237-.L522
+	.byte	3,2,1,5,30,9
+	.half	.L27-.L237
+	.byte	3,5,1,5,50,9
+	.half	.L246-.L27
+	.byte	3,3,1,5,17,9
+	.half	.L248-.L246
+	.byte	1,5,9,9
+	.half	.L225-.L248
+	.byte	3,1,1,5,37,7,9
+	.half	.L523-.L225
+	.byte	3,2,1,5,55,7,9
+	.half	.L524-.L523
+	.byte	1,5,65,9
+	.half	.L525-.L524
+	.byte	1,5,55,9
+	.half	.L32-.L525
+	.byte	1,5,29,9
+	.half	.L251-.L32
+	.byte	3,1,1,5,9,9
+	.half	.L31-.L251
+	.byte	3,3,1,5,17,9
+	.half	.L24-.L31
+	.byte	3,4,1,5,35,9
+	.half	.L526-.L24
+	.byte	1,5,5,9
+	.half	.L527-.L526
+	.byte	1,5,9,7,9
+	.half	.L528-.L527
+	.byte	3,1,1,5,32,9
+	.half	.L35-.L528
+	.byte	3,3,1,5,41,9
+	.half	.L256-.L35
+	.byte	1,5,5,9
+	.half	.L255-.L256
+	.byte	3,1,1,5,22,7,9
+	.half	.L529-.L255
+	.byte	3,2,1,5,16,9
+	.half	.L258-.L529
+	.byte	3,2,1,5,9,9
+	.half	.L530-.L258
+	.byte	1,5,43,9
+	.half	.L37-.L530
+	.byte	3,5,1,5,53,9
+	.half	.L531-.L37
+	.byte	1,5,40,9
+	.half	.L261-.L531
+	.byte	3,10,1,5,20,9
+	.half	.L532-.L261
+	.byte	1,5,23,9
+	.half	.L533-.L532
+	.byte	3,2,1,5,28,9
+	.half	.L534-.L533
+	.byte	3,7,1,5,40,9
+	.half	.L535-.L534
+	.byte	3,1,1,5,28,9
+	.half	.L536-.L535
+	.byte	1,5,15,9
+	.half	.L537-.L536
+	.byte	3,1,1,5,28,9
+	.half	.L538-.L537
+	.byte	1,9
+	.half	.L539-.L538
+	.byte	3,1,1,5,10,9
+	.half	.L540-.L539
+	.byte	3,3,1,5,27,9
+	.half	.L167-.L540
+	.byte	3,5,1,5,36,9
+	.half	.L262-.L167
+	.byte	3,1,1,5,55,9
+	.half	.L541-.L262
+	.byte	1,5,53,9
+	.half	.L542-.L541
+	.byte	1,5,30,9
+	.half	.L543-.L542
+	.byte	1,5,17,9
+	.half	.L544-.L543
+	.byte	3,6,1,5,30,9
+	.half	.L545-.L544
+	.byte	1,5,35,9
+	.half	.L546-.L545
+	.byte	3,1,1,5,25,9
+	.half	.L547-.L546
+	.byte	1,5,17,9
+	.half	.L548-.L547
+	.byte	3,3,1,5,50,9
+	.half	.L549-.L548
+	.byte	1,5,40,9
+	.half	.L550-.L549
+	.byte	1,5,17,9
+	.half	.L551-.L550
+	.byte	3,1,1,5,50,9
+	.half	.L552-.L551
+	.byte	1,5,40,9
+	.half	.L263-.L552
+	.byte	1,5,30,9
+	.half	.L39-.L263
+	.byte	3,4,1,5,41,9
+	.half	.L553-.L39
+	.byte	1,5,24,9
+	.half	.L554-.L553
+	.byte	1,5,30,9
+	.half	.L555-.L554
+	.byte	3,1,1,5,24,9
+	.half	.L556-.L555
+	.byte	1,5,9,9
+	.half	.L557-.L556
+	.byte	3,1,1,5,20,9
+	.half	.L558-.L557
+	.byte	1,5,43,9
+	.half	.L559-.L558
+	.byte	1,5,9,9
+	.half	.L560-.L559
+	.byte	3,1,1,5,43,9
+	.half	.L561-.L560
+	.byte	1,5,32,9
+	.half	.L562-.L561
+	.byte	3,6,1,5,51,9
+	.half	.L563-.L562
+	.byte	1,5,49,9
+	.half	.L564-.L563
+	.byte	1,5,26,9
+	.half	.L565-.L564
+	.byte	1,9
+	.half	.L566-.L565
+	.byte	3,3,1,5,5,9
+	.half	.L260-.L566
+	.byte	3,3,1,5,1,9
+	.half	.L20-.L260
+	.byte	3,1,1,7,9
+	.half	.L103-.L20
+	.byte	0,1,1
+.L469:
+	.sdecl	'.debug_ranges',debug,cluster('rt_memheap_realloc')
+	.sect	'.debug_ranges'
+.L102:
+	.word	-1,.L71,0,.L103-.L71,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_memheap_free')
+	.sect	'.debug_info'
+.L104:
+	.word	391
+	.half	3
+	.word	.L105
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L107,.L106
+	.byte	2
+	.word	.L80
+	.byte	3
+	.byte	'rt_memheap_free',0,1,173,4,6,1,1,1
+	.word	.L73,.L169,.L72
+	.byte	4
+	.byte	'ptr',0,1,173,4,28
+	.word	.L136,.L170
+	.byte	5
+	.word	.L73,.L169
+	.byte	6
+	.byte	'result',0,1,175,4,14
+	.word	.L130,.L171
+	.byte	6
+	.byte	'heap',0,1,176,4,24
+	.word	.L132,.L172
+	.byte	6
+	.byte	'header_ptr',0,1,177,4,29
+	.word	.L140,.L173
+	.byte	6
+	.byte	'new_ptr',0,1,177,4,42
+	.word	.L140,.L174
+	.byte	6
+	.byte	'insert_header',0,1,178,4,17
+	.word	.L148,.L175
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_memheap_free')
+	.sect	'.debug_abbrev'
+.L105:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_memheap_free')
+	.sect	'.debug_line'
+.L106:
+	.word	.L568-.L567
+.L567:
+	.half	3
+	.word	.L570-.L569
+.L569:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0,0,0,0,0
+.L570:
+	.byte	5,6,7,0,5,2
+	.word	.L73
+	.byte	3,172,4,1,5,5,9
+	.half	.L268-.L73
+	.byte	3,8,1,5,25,7,9
+	.half	.L571-.L268
+	.byte	1,5,19,9
+	.half	.L41-.L571
+	.byte	3,3,1,5,40,9
+	.half	.L269-.L41
+	.byte	3,3,1,5,19,9
+	.half	.L270-.L269
+	.byte	3,6,1,5,48,9
+	.half	.L572-.L270
+	.byte	1,5,5,9
+	.half	.L573-.L572
+	.byte	1,5,22,7,9
+	.half	.L43-.L573
+	.byte	3,10,1,5,32,9
+	.half	.L271-.L43
+	.byte	3,6,1,5,41,9
+	.half	.L267-.L271
+	.byte	1,5,5,9
+	.half	.L272-.L267
+	.byte	3,1,1,5,22,7,9
+	.half	.L574-.L272
+	.byte	3,2,1,5,9,9
+	.half	.L273-.L574
+	.byte	3,2,1,5,43,9
+	.half	.L44-.L273
+	.byte	3,4,1,5,23,9
+	.half	.L575-.L44
+	.byte	1,5,9,9
+	.half	.L576-.L575
+	.byte	3,2,1,5,29,9
+	.half	.L577-.L576
+	.byte	1,5,26,9
+	.half	.L578-.L577
+	.byte	1,5,10,9
+	.half	.L579-.L578
+	.byte	3,3,1,5,13,9
+	.half	.L580-.L579
+	.byte	3,6,1,5,30,9
+	.half	.L581-.L580
+	.byte	1,5,20,9
+	.half	.L582-.L581
+	.byte	3,3,1,5,46,9
+	.half	.L583-.L582
+	.byte	1,5,34,9
+	.half	.L584-.L583
+	.byte	1,5,20,9
+	.half	.L585-.L584
+	.byte	3,1,1,5,46,9
+	.half	.L586-.L585
+	.byte	1,5,34,9
+	.half	.L587-.L586
+	.byte	1,5,32,9
+	.half	.L588-.L587
+	.byte	3,3,1,5,23,9
+	.half	.L276-.L588
+	.byte	3,2,1,5,10,9
+	.half	.L46-.L276
+	.byte	3,4,1,5,13,9
+	.half	.L589-.L46
+	.byte	3,3,1,5,30,9
+	.half	.L590-.L589
+	.byte	1,5,29,9
+	.half	.L591-.L590
+	.byte	3,3,1,5,16,9
+	.half	.L277-.L591
+	.byte	3,6,1,5,29,9
+	.half	.L592-.L277
+	.byte	1,5,38,9
+	.half	.L593-.L592
+	.byte	3,1,1,5,29,9
+	.half	.L594-.L593
+	.byte	1,5,16,9
+	.half	.L595-.L594
+	.byte	3,3,1,5,48,9
+	.half	.L596-.L595
+	.byte	1,5,39,9
+	.half	.L597-.L596
+	.byte	1,5,16,9
+	.half	.L598-.L597
+	.byte	3,1,1,5,48,9
+	.half	.L599-.L598
+	.byte	1,5,39,9
+	.half	.L278-.L599
+	.byte	1,5,5,9
+	.half	.L47-.L278
+	.byte	3,3,1,5,37,7,9
+	.half	.L600-.L47
+	.byte	3,3,1,5,48,9
+	.half	.L601-.L600
+	.byte	1,5,31,9
+	.half	.L602-.L601
+	.byte	1,5,37,9
+	.half	.L603-.L602
+	.byte	3,1,1,5,31,9
+	.half	.L604-.L603
+	.byte	1,5,13,9
+	.half	.L605-.L604
+	.byte	3,1,1,5,24,9
+	.half	.L606-.L605
+	.byte	1,5,47,9
+	.half	.L607-.L606
+	.byte	1,5,13,9
+	.half	.L608-.L607
+	.byte	3,1,1,5,47,9
+	.half	.L609-.L608
+	.byte	1,5,26,9
+	.half	.L48-.L609
+	.byte	3,12,1,5,1,9
+	.half	.L42-.L48
+	.byte	3,1,1,7,9
+	.half	.L108-.L42
+	.byte	0,1,1
+.L568:
+	.sdecl	'.debug_ranges',debug,cluster('rt_memheap_free')
+	.sect	'.debug_ranges'
+.L107:
+	.word	-1,.L73,0,.L108-.L73,0,0
+	.sdecl	'.debug_info',debug,cluster('_memheap_dump_tag')
+	.sect	'.debug_info'
+.L109:
+	.word	318
+	.half	3
+	.word	.L110
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L112,.L111
+	.byte	2
+	.word	.L80
+	.byte	3
+	.byte	'_memheap_dump_tag',0,1,157,5,13,1,1
+	.word	.L75,.L176,.L74
+	.byte	4
+	.byte	'item',0,1,157,5,55
+	.word	.L140,.L177
+	.byte	5
+	.word	.L75,.L176
+	.byte	6
+	.byte	'name',0,1,159,5,16
+	.word	.L178,.L179
+	.byte	6
+	.byte	'ptr',0,1,160,5,17
+	.word	.L180,.L181
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('_memheap_dump_tag')
+	.sect	'.debug_abbrev'
+.L110:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3,8,58
+	.byte	15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('_memheap_dump_tag')
+	.sect	'.debug_line'
+.L111:
+	.word	.L611-.L610
+.L610:
+	.half	3
+	.word	.L613-.L612
+.L612:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0,0,0,0,0
+.L613:
+	.byte	5,13,7,0,5,2
+	.word	.L75
+	.byte	3,156,5,1,5,30,9
+	.half	.L281-.L75
+	.byte	3,5,1,5,15,9
+	.half	.L283-.L281
+	.byte	3,1,1,5,26,9
+	.half	.L280-.L283
+	.byte	1,5,30,9
+	.half	.L284-.L280
+	.byte	3,1,1,5,20,9
+	.half	.L285-.L284
+	.byte	3,1,1,5,42,9
+	.half	.L614-.L285
+	.byte	1,5,26,9
+	.half	.L286-.L614
+	.byte	3,2,1,5,43,9
+	.half	.L615-.L286
+	.byte	1,5,16,9
+	.half	.L616-.L615
+	.byte	1,5,1,9
+	.half	.L617-.L616
+	.byte	3,1,1,7,9
+	.half	.L113-.L617
+	.byte	0,1,1
+.L611:
+	.sdecl	'.debug_ranges',debug,cluster('_memheap_dump_tag')
+	.sect	'.debug_ranges'
+.L112:
+	.word	-1,.L75,0,.L113-.L75,0,0
+	.sdecl	'.debug_info',debug,cluster('rt_memheap_dump')
+	.sect	'.debug_info'
+.L114:
+	.word	321
+	.half	3
+	.word	.L115
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L117,.L116
+	.byte	2
+	.word	.L80
+	.byte	3
+	.byte	'rt_memheap_dump',0,1,170,5,5
+	.word	.L165
+	.byte	1,1,1
+	.word	.L77,.L182,.L76
+	.byte	4
+	.byte	'heap',0,1,170,5,40
+	.word	.L132,.L183
+	.byte	5
+	.word	.L77,.L182
+	.byte	6
+	.byte	'item',0,1,172,5,29
+	.word	.L140,.L184
+	.byte	6
+	.byte	'end',0,1,172,5,36
+	.word	.L140,.L185
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_memheap_dump')
+	.sect	'.debug_abbrev'
+.L115:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_memheap_dump')
+	.sect	'.debug_line'
+.L116:
+	.word	.L619-.L618
+.L618:
+	.half	3
+	.word	.L621-.L620
+.L620:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0,0,0,0,0
+.L621:
+	.byte	5,5,7,0,5,2
+	.word	.L77
+	.byte	3,169,5,1,9
+	.half	.L289-.L77
+	.byte	3,4,1,5,33,7,9
+	.half	.L622-.L289
+	.byte	1,5,26,9
+	.half	.L623-.L622
+	.byte	1,5,50,9
+	.half	.L49-.L623
+	.byte	3,3,1,5,67,9
+	.half	.L624-.L49
+	.byte	1,5,25,9
+	.half	.L625-.L624
+	.byte	3,1,1,5,9,9
+	.half	.L626-.L625
+	.byte	1,5,55,9
+	.half	.L627-.L626
+	.byte	1,5,74,9
+	.half	.L628-.L627
+	.byte	1,5,68,9
+	.half	.L629-.L628
+	.byte	1,5,16,9
+	.half	.L630-.L629
+	.byte	3,127,1,9
+	.half	.L631-.L630
+	.byte	3,2,1,5,23,9
+	.half	.L632-.L631
+	.byte	3,3,1,5,32,9
+	.half	.L633-.L632
+	.byte	1,5,16,9
+	.half	.L634-.L633
+	.byte	3,1,1,5,57,9
+	.half	.L290-.L634
+	.byte	3,2,1,5,76,9
+	.half	.L635-.L290
+	.byte	1,5,70,9
+	.half	.L636-.L635
+	.byte	1,5,88,9
+	.half	.L637-.L636
+	.byte	1,5,48,9
+	.half	.L291-.L637
+	.byte	3,3,1,5,13,9
+	.half	.L52-.L291
+	.byte	3,2,1,5,47,9
+	.half	.L638-.L52
+	.byte	1,5,55,9
+	.half	.L639-.L638
+	.byte	1,5,77,9
+	.half	.L640-.L639
+	.byte	1,5,74,9
+	.half	.L641-.L640
+	.byte	1,5,39,7,9
+	.half	.L642-.L641
+	.byte	3,1,1,5,24,9
+	.half	.L643-.L642
+	.byte	1,5,17,9
+	.half	.L53-.L643
+	.byte	3,2,1,5,46,9
+	.half	.L644-.L53
+	.byte	1,5,9,9
+	.half	.L645-.L644
+	.byte	1,5,50,7,9
+	.half	.L646-.L645
+	.byte	3,2,1,5,55,9
+	.half	.L647-.L646
+	.byte	1,5,24,9
+	.half	.L648-.L647
+	.byte	1,5,31,9
+	.half	.L295-.L648
+	.byte	3,1,1,5,24,9
+	.half	.L297-.L295
+	.byte	3,1,1,5,74,9
+	.half	.L649-.L297
+	.byte	3,126,1,5,51,9
+	.half	.L55-.L649
+	.byte	3,6,1,5,56,9
+	.half	.L650-.L55
+	.byte	1,5,24,9
+	.half	.L651-.L650
+	.byte	1,5,20,9
+	.half	.L56-.L651
+	.byte	3,3,1,5,24,9
+	.half	.L51-.L56
+	.byte	3,112,1,5,44,9
+	.half	.L299-.L51
+	.byte	1,5,48,9
+	.half	.L300-.L299
+	.byte	1,5,26,7,9
+	.half	.L652-.L300
+	.byte	3,18,1,5,12,9
+	.half	.L301-.L652
+	.byte	3,2,1,5,5,9
+	.half	.L653-.L301
+	.byte	1,5,1,9
+	.half	.L50-.L653
+	.byte	3,1,1,7,9
+	.half	.L118-.L50
+	.byte	0,1,1
+.L619:
+	.sdecl	'.debug_ranges',debug,cluster('rt_memheap_dump')
+	.sect	'.debug_ranges'
+.L117:
+	.word	-1,.L77,0,.L118-.L77,0,0
+	.sdecl	'.debug_info',debug,cluster('memheaptrace')
+	.sect	'.debug_info'
+.L119:
+	.word	332
+	.half	3
+	.word	.L120
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1
+	.word	.L122,.L121
+	.byte	2
+	.word	.L80
+	.byte	3
+	.byte	'memheaptrace',0,1,211,5,5
+	.word	.L165
+	.byte	1,1,1
+	.word	.L79,.L186,.L78
+	.byte	4
+	.word	.L79,.L186
+	.byte	5
+	.byte	'count',0,1,213,5,9
+	.word	.L165,.L187
+	.byte	5
+	.byte	'heaps',0,1,214,5,25
+	.word	.L188,.L189
+	.byte	4
+	.word	.L190,.L58
+	.byte	5
+	.byte	'index',0,1,218,5,13
+	.word	.L165,.L191
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('memheaptrace')
+	.sect	'.debug_abbrev'
+.L120:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,11,1,17,1,18,1,0,0,5,52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('memheaptrace')
+	.sect	'.debug_line'
+.L121:
+	.word	.L655-.L654
+.L654:
+	.half	3
+	.word	.L657-.L656
+.L656:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0,0,0,0,0
+.L657:
+	.byte	5,5,7,0,5,2
+	.word	.L79
+	.byte	3,210,5,1,5,38,9
+	.half	.L302-.L79
+	.byte	3,2,1,5,15,9
+	.half	.L303-.L302
+	.byte	1,5,5,9
+	.half	.L305-.L303
+	.byte	3,3,1,5,75,7,9
+	.half	.L190-.L305
+	.byte	3,5,1,5,15,9
+	.half	.L304-.L190
+	.byte	1,5,9,9
+	.half	.L308-.L304
+	.byte	3,1,1,5,38,7,9
+	.half	.L658-.L308
+	.byte	1,5,31,9
+	.half	.L659-.L658
+	.byte	1,5,21,9
+	.half	.L59-.L659
+	.byte	3,2,1,5,49,9
+	.half	.L307-.L59
+	.byte	3,2,1,5,20,9
+	.half	.L660-.L307
+	.byte	1,5,40,9
+	.half	.L661-.L660
+	.byte	3,1,1,5,86,9
+	.half	.L662-.L661
+	.byte	1,5,15,9
+	.half	.L306-.L662
+	.byte	1,5,20,9
+	.half	.L311-.L306
+	.byte	3,1,1,5,38,9
+	.half	.L312-.L311
+	.byte	1,5,34,9
+	.half	.L62-.L312
+	.byte	3,2,1,5,45,9
+	.half	.L663-.L62
+	.byte	3,126,1,5,38,9
+	.half	.L61-.L663
+	.byte	1,5,17,7,9
+	.half	.L664-.L61
+	.byte	3,5,1,5,12,9
+	.half	.L58-.L664
+	.byte	3,3,1,5,5,9
+	.half	.L665-.L58
+	.byte	1,5,1,9
+	.half	.L60-.L665
+	.byte	3,1,1,7,9
+	.half	.L123-.L60
+	.byte	0,1,1
+.L655:
+	.sdecl	'.debug_ranges',debug,cluster('memheaptrace')
+	.sect	'.debug_ranges'
+.L122:
+	.word	-1,.L79,0,.L123-.L79,0,0
+	.sdecl	'.debug_info',debug,cluster('__fsym___cmd_memheaptrace_name')
+	.sect	'.debug_info'
+.L124:
+	.word	256
+	.half	3
+	.word	.L125
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L80
+	.byte	3
+	.byte	'__fsym___cmd_memheaptrace_name',0,3,238,5,1
+	.word	.L192
+	.byte	1,5,3
+	.word	__fsym___cmd_memheaptrace_name
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('__fsym___cmd_memheaptrace_name')
+	.sect	'.debug_abbrev'
+.L125:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('__fsym___cmd_memheaptrace_desc')
+	.sect	'.debug_info'
+.L126:
+	.word	256
+	.half	3
+	.word	.L127
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L80
+	.byte	3
+	.byte	'__fsym___cmd_memheaptrace_desc',0,3,238,5,1
+	.word	.L193
+	.byte	1,5,3
+	.word	__fsym___cmd_memheaptrace_desc
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('__fsym___cmd_memheaptrace_desc')
+	.sect	'.debug_abbrev'
+.L127:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('__fsym___cmd_memheaptrace')
+	.sect	'.debug_info'
+.L128:
+	.word	251
+	.half	3
+	.word	.L129
+	.byte	4,1
+	.byte	'../Libraries/rtthread_libraries/src/memheap.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'E:\\AURIX ZHINENGCHE\\Seekfree_TC264_RTThread_Opensource_Library\\Debug\\',0,12,1,2
+	.word	.L80
+	.byte	3
+	.byte	'__fsym___cmd_memheaptrace',0,3,238,5,1
+	.word	.L194
+	.byte	1,5,3
+	.word	__fsym___cmd_memheaptrace
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('__fsym___cmd_memheaptrace')
+	.sect	'.debug_abbrev'
+.L129:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_loc',debug,cluster('_memheap_dump_tag')
+	.sect	'.debug_loc'
+.L74:
+	.word	-1,.L75,0,.L279-.L75
+	.half	2
+	.byte	138,0
+	.word	.L279-.L75,.L176-.L75
+	.half	2
+	.byte	138,16
+	.word	.L176-.L75,.L176-.L75
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L177:
+	.word	-1,.L75,0,.L280-.L75
+	.half	1
+	.byte	100
+	.word	.L281-.L75,.L282-.L75
+	.half	1
+	.byte	111
+	.word	0,0
+.L179:
+	.word	-1,.L75,0,.L176-.L75
+	.half	2
+	.byte	145,120
+	.word	0,0
+.L181:
+	.word	-1,.L75,.L283-.L75,.L284-.L75
+	.half	1
+	.byte	101
+	.word	.L285-.L75,.L286-.L75
+	.half	1
+	.byte	101
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('memheaptrace')
+	.sect	'.debug_loc'
+.L187:
+	.word	-1,.L79,.L303-.L79,.L304-.L79
+	.half	1
+	.byte	82
+	.word	.L305-.L79,.L306-.L79
+	.half	1
+	.byte	88
+	.word	.L310-.L79,.L306-.L79
+	.half	1
+	.byte	85
+	.word	.L306-.L79,.L62-.L79
+	.half	1
+	.byte	82
+	.word	.L311-.L79,.L58-.L79
+	.half	1
+	.byte	88
+	.word	0,0
+.L189:
+	.word	-1,.L79,.L304-.L79,.L307-.L79
+	.half	1
+	.byte	98
+	.word	.L308-.L79,.L58-.L79
+	.half	1
+	.byte	111
+	.word	.L309-.L79,.L306-.L79
+	.half	1
+	.byte	100
+	.word	.L313-.L79,.L58-.L79
+	.half	1
+	.byte	100
+	.word	0,0
+.L191:
+	.word	-1,.L79,.L312-.L79,.L58-.L79
+	.half	1
+	.byte	89
+	.word	0,0
+.L78:
+	.word	-1,.L79,0,.L302-.L79
+	.half	2
+	.byte	138,0
+	.word	.L302-.L79,.L186-.L79
+	.half	2
+	.byte	138,8
+	.word	.L186-.L79,.L186-.L79
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_memheap_alloc')
+	.sect	'.debug_loc'
+.L149:
+	.word	-1,.L69,.L213-.L69,.L5-.L69
+	.half	1
+	.byte	88
+	.word	0,0
+.L150:
+	.word	-1,.L69,.L218-.L69,.L5-.L69
+	.half	1
+	.byte	108
+	.word	.L219-.L69,.L220-.L69
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L145:
+	.word	-1,.L69,0,.L210-.L69
+	.half	1
+	.byte	100
+	.word	.L212-.L69,.L144-.L69
+	.half	1
+	.byte	111
+	.word	0,0
+.L152:
+	.word	-1,.L69,.L221-.L69,.L13-.L69
+	.half	1
+	.byte	101
+	.word	0,0
+.L147:
+	.word	-1,.L69,.L214-.L69,.L215-.L69
+	.half	1
+	.byte	82
+	.word	.L216-.L69,.L215-.L69
+	.half	1
+	.byte	84
+	.word	.L6-.L69,.L217-.L69
+	.half	1
+	.byte	82
+	.word	.L12-.L69,.L5-.L69
+	.half	1
+	.byte	82
+	.word	0,0
+.L68:
+	.word	-1,.L69,0,.L144-.L69
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L146:
+	.word	-1,.L69,0,.L211-.L69
+	.half	1
+	.byte	84
+	.word	.L211-.L69,.L144-.L69
+	.half	1
+	.byte	89
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_memheap_detach')
+	.sect	'.debug_loc'
+.L143:
+	.word	-1,.L67,0,.L206-.L67
+	.half	1
+	.byte	100
+	.word	.L207-.L67,.L142-.L67
+	.half	1
+	.byte	111
+	.word	.L208-.L67,.L209-.L67
+	.half	1
+	.byte	100
+	.word	0,0
+.L66:
+	.word	-1,.L67,0,.L142-.L67
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_memheap_dump')
+	.sect	'.debug_loc'
+.L185:
+	.word	-1,.L77,.L291-.L77,.L50-.L77
+	.half	1
+	.byte	109
+	.word	.L52-.L77,.L292-.L77
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L300-.L77,.L301-.L77
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L183:
+	.word	-1,.L77,0,.L288-.L77
+	.half	1
+	.byte	100
+	.word	.L289-.L77,.L182-.L77
+	.half	1
+	.byte	111
+	.word	0,0
+.L184:
+	.word	-1,.L77,.L290-.L77,.L50-.L77
+	.half	1
+	.byte	108
+	.word	.L52-.L77,.L293-.L77
+	.half	1
+	.byte	95
+	.word	.L294-.L77,.L295-.L77
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L296-.L77,.L297-.L77
+	.half	1
+	.byte	100
+	.word	.L298-.L77,.L56-.L77
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L299-.L77,.L50-.L77
+	.half	1
+	.byte	95
+	.word	0,0
+.L76:
+	.word	-1,.L77,0,.L287-.L77
+	.half	2
+	.byte	138,0
+	.word	.L287-.L77,.L182-.L77
+	.half	2
+	.byte	138,16
+	.word	.L182-.L77,.L182-.L77
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_memheap_free')
+	.sect	'.debug_loc'
+.L173:
+	.word	-1,.L73,.L270-.L73,.L42-.L73
+	.half	1
+	.byte	110
+	.word	.L275-.L73,.L276-.L73
+	.half	1
+	.byte	81
+	.word	0,0
+.L172:
+	.word	-1,.L73,.L271-.L73,.L42-.L73
+	.half	1
+	.byte	109
+	.word	0,0
+.L175:
+	.word	-1,.L73,.L269-.L73,.L42-.L73
+	.half	1
+	.byte	88
+	.word	0,0
+.L174:
+	.word	-1,.L73,.L277-.L73,.L278-.L73
+	.half	1
+	.byte	111
+	.word	0,0
+.L170:
+	.word	-1,.L73,0,.L267-.L73
+	.half	1
+	.byte	100
+	.word	.L268-.L73,.L169-.L73
+	.half	1
+	.byte	108
+	.word	0,0
+.L171:
+	.word	-1,.L73,.L272-.L73,.L273-.L73
+	.half	1
+	.byte	82
+	.word	.L274-.L73,.L273-.L73
+	.half	1
+	.byte	84
+	.word	.L44-.L73,.L42-.L73
+	.half	1
+	.byte	82
+	.word	0,0
+.L72:
+	.word	-1,.L73,0,.L169-.L73
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_memheap_init')
+	.sect	'.debug_loc'
+.L141:
+	.word	-1,.L65,.L201-.L65,.L202-.L65
+	.half	1
+	.byte	98
+	.word	.L203-.L65,.L204-.L65
+	.half	1
+	.byte	98
+	.word	0,0
+.L133:
+	.word	-1,.L65,0,.L195-.L65
+	.half	1
+	.byte	100
+	.word	.L197-.L65,.L131-.L65
+	.half	1
+	.byte	111
+	.word	0,0
+.L135:
+	.word	-1,.L65,0,.L195-.L65
+	.half	1
+	.byte	101
+	.word	.L198-.L65,.L131-.L65
+	.half	1
+	.byte	108
+	.word	.L205-.L65,.L204-.L65
+	.half	1
+	.byte	101
+	.word	0,0
+.L64:
+	.word	-1,.L65,0,.L131-.L65
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L139:
+	.word	-1,.L65,0,.L196-.L65
+	.half	1
+	.byte	84
+	.word	.L200-.L65,.L131-.L65
+	.half	1
+	.byte	88
+	.word	0,0
+.L137:
+	.word	-1,.L65,0,.L195-.L65
+	.half	1
+	.byte	102
+	.word	.L199-.L65,.L131-.L65
+	.half	1
+	.byte	109
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_memheap_realloc')
+	.sect	'.debug_loc'
+.L168:
+	.word	-1,.L71,.L262-.L71,.L263-.L71
+	.half	1
+	.byte	98
+	.word	.L264-.L71,.L39-.L71
+	.half	1
+	.byte	81
+	.word	0,0
+.L159:
+	.word	-1,.L71,.L232-.L71,.L20-.L71
+	.half	1
+	.byte	109
+	.word	.L233-.L71,.L231-.L71
+	.half	1
+	.byte	81
+	.word	.L24-.L71,.L255-.L71
+	.half	1
+	.byte	81
+	.word	0,0
+.L154:
+	.word	-1,.L71,0,.L222-.L71
+	.half	1
+	.byte	100
+	.word	.L224-.L71,.L225-.L71
+	.half	1
+	.byte	111
+	.word	.L19-.L71,.L227-.L71
+	.half	1
+	.byte	100
+	.word	.L22-.L71,.L230-.L71
+	.half	1
+	.byte	100
+	.word	.L247-.L71,.L248-.L71
+	.half	1
+	.byte	100
+	.word	.L24-.L71,.L256-.L71
+	.half	1
+	.byte	100
+	.word	.L24-.L71,.L20-.L71
+	.half	1
+	.byte	111
+	.word	0,0
+.L160:
+	.word	-1,.L71,.L261-.L71,.L260-.L71
+	.half	1
+	.byte	101
+	.word	.L265-.L71,.L260-.L71
+	.half	1
+	.byte	81
+	.word	0,0
+.L162:
+	.word	-1,.L71,.L248-.L71,.L250-.L71
+	.half	1
+	.byte	98
+	.word	.L225-.L71,.L24-.L71
+	.half	1
+	.byte	111
+	.word	.L250-.L71,.L251-.L71
+	.half	1
+	.byte	100
+	.word	.L254-.L71,.L24-.L71
+	.half	1
+	.byte	98
+	.word	0,0
+.L156:
+	.word	-1,.L71,0,.L223-.L71
+	.half	1
+	.byte	84
+	.word	.L19-.L71,.L228-.L71
+	.half	1
+	.byte	84
+	.word	.L228-.L71,.L20-.L71
+	.half	1
+	.byte	88
+	.word	.L229-.L71,.L227-.L71
+	.half	1
+	.byte	84
+	.word	.L249-.L71,.L248-.L71
+	.half	1
+	.byte	84
+	.word	0,0
+.L163:
+	.word	-1,.L71,.L238-.L71,.L239-.L71
+	.half	1
+	.byte	101
+	.word	.L240-.L71,.L241-.L71
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L239-.L71,.L244-.L71
+	.half	1
+	.byte	100
+	.word	.L27-.L71,.L246-.L71
+	.half	1
+	.byte	101
+	.word	0,0
+.L166:
+	.word	-1,.L71,.L242-.L71,.L243-.L71
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L158:
+	.word	-1,.L71,.L234-.L71,.L20-.L71
+	.half	1
+	.byte	89
+	.word	0,0
+.L155:
+	.word	-1,.L71,0,.L222-.L71
+	.half	1
+	.byte	101
+	.word	.L226-.L71,.L153-.L71
+	.half	1
+	.byte	108
+	.word	.L222-.L71,.L223-.L71
+	.half	1
+	.byte	100
+	.word	.L19-.L71,.L227-.L71
+	.half	1
+	.byte	101
+	.word	.L22-.L71,.L231-.L71
+	.half	1
+	.byte	101
+	.word	.L245-.L71,.L27-.L71
+	.half	1
+	.byte	98
+	.word	.L252-.L71,.L251-.L71
+	.half	1
+	.byte	101
+	.word	.L253-.L71,.L31-.L71
+	.half	1
+	.byte	100
+	.word	.L24-.L71,.L257-.L71
+	.half	1
+	.byte	101
+	.word	.L257-.L71,.L35-.L71
+	.half	1
+	.byte	98
+	.word	.L35-.L71,.L255-.L71
+	.half	1
+	.byte	101
+	.word	.L266-.L71,.L20-.L71
+	.half	1
+	.byte	98
+	.word	0,0
+.L157:
+	.word	-1,.L71,.L231-.L71,.L235-.L71
+	.half	1
+	.byte	82
+	.word	.L236-.L71,.L235-.L71
+	.half	1
+	.byte	84
+	.word	.L25-.L71,.L237-.L71
+	.half	1
+	.byte	82
+	.word	.L27-.L71,.L246-.L71
+	.half	1
+	.byte	82
+	.word	.L255-.L71,.L258-.L71
+	.half	1
+	.byte	82
+	.word	.L259-.L71,.L258-.L71
+	.half	1
+	.byte	84
+	.word	.L37-.L71,.L260-.L71
+	.half	1
+	.byte	82
+	.word	0,0
+.L70:
+	.word	-1,.L71,0,.L153-.L71
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L666:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('rt_memheap_init')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L666,.L65,.L131-.L65
+	.sdecl	'.debug_frame',debug,cluster('rt_memheap_detach')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L666,.L67,.L142-.L67
+	.sdecl	'.debug_frame',debug,cluster('rt_memheap_alloc')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L666,.L69,.L144-.L69
+	.sdecl	'.debug_frame',debug,cluster('rt_memheap_realloc')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L666,.L71,.L153-.L71
+	.sdecl	'.debug_frame',debug,cluster('rt_memheap_free')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L666,.L73,.L169-.L73
+	.sdecl	'.debug_frame',debug,cluster('_memheap_dump_tag')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L666,.L75,.L176-.L75
+	.byte	4
+	.word	(.L279-.L75)/2
+	.byte	19,16,22,26,3,19,138,16,4
+	.word	(.L176-.L279)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('rt_memheap_dump')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L666,.L77,.L182-.L77
+	.byte	4
+	.word	(.L287-.L77)/2
+	.byte	19,16,22,26,3,19,138,16,4
+	.word	(.L182-.L287)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('memheaptrace')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L666,.L79,.L186-.L79
+	.byte	4
+	.word	(.L302-.L79)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L186-.L302)/2
+	.byte	19,0,8,26,0,0
+	; Module end
